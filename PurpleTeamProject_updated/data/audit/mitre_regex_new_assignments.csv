@@ -1,0 +1,64 @@
+Record_ID,Title,Technique_ID,Previous_Character,Previous_Character_Type,Technique_Field
+22,Stored CSRF (via Stored XSS),T1530,n,lowercase,T1059.007 – JavaScript ExecutionT1530 – Data from Local System
+24,CSRF via XMLHttpRequest (Using CORS Misconfig),T1059.007,m,lowercase,T1530 – Data from Local SystemT1059.007 – JavaScript Execution
+25,CSRF in JSON/REST API via Browser Auto-Request,T1059.007,m,lowercase,T1530 – Data from Local SystemT1059.007 – JavaScript Execution
+26,CSRF on JSON/REST API Using Auto-Sent Cookies,T1059.007,m,lowercase,T1530 – Data from Local SystemT1059.007 – JavaScript Execution
+27,Hybrid App CSRF (Mobile or SPA Attack),T1530,n,lowercase,T1059.007 – JavaScript ExecutionT1530 – Data from Local System
+33,Insecure Password Reset,T1203,n,lowercase,T1589.002 – Email Address EnumerationT1203 – Exploitation for Privilege Escalation
+36,Broken Multi-Factor Authentication,T1556.004,e,lowercase,T1110 – Brute ForceT1556.004 – MFA Bypass
+37,Bypassing Authentication Logic Flaws,T1203,s,lowercase,T1078 – Valid AccountsT1203 – Exploitation for Client Execution
+278,NTLM Relay (No Cracking Needed) via SMB to SMB,T1557.002,g,lowercase,T1557.001 – LLMNR/NBT-NS PoisoningT1557.002 – NTLM RelayT1003 – OS Credential Dumping
+278,NTLM Relay (No Cracking Needed) via SMB to SMB,T1003,y,lowercase,T1557.001 – LLMNR/NBT-NS PoisoningT1557.002 – NTLM RelayT1003 – OS Credential Dumping
+279,Brute-Force VPN Login Portal (SSL VPN / OpenVPN),T1190,g,lowercase,T1110.001 – Brute Force: Password GuessingT1190 – Exploit Public-Facing Application
+280,IKE Aggressive Mode Hash Extraction (IPSec VPN),T1110.003,g,lowercase,T1040 – Network SniffingT1110.003 – Brute Force: Password CrackingT1190 – Exploit Public-Facing Application
+280,IKE Aggressive Mode Hash Extraction (IPSec VPN),T1190,g,lowercase,T1040 – Network SniffingT1110.003 – Brute Force: Password CrackingT1190 – Exploit Public-Facing Application
+281,PPTP VPN MS-CHAPv2 Cracking,T1110.003,g,lowercase,T1040 – Network SniffingT1110.003 – Password CrackingT1133 – External Remote Services
+281,PPTP VPN MS-CHAPv2 Cracking,T1133,g,lowercase,T1040 – Network SniffingT1110.003 – Password CrackingT1133 – External Remote Services
+282,Credential Reuse from Breaches,T1110.004,s,lowercase,T1078 – Valid AccountsT1110.004 – Credential StuffingT1133 – External Remote Services
+282,Credential Reuse from Breaches,T1133,g,lowercase,T1078 – Valid AccountsT1110.004 – Credential StuffingT1133 – External Remote Services
+283,MITM VPN Credentials via Rogue AP,T1078,i,lowercase,T1557.003 – Adversary-in-the-Middle: Rogue Wi-FiT1078 – Valid AccountsT1040 – Network Sniffing
+283,MITM VPN Credentials via Rogue AP,T1040,s,lowercase,T1557.003 – Adversary-in-the-Middle: Rogue Wi-FiT1078 – Valid AccountsT1040 – Network Sniffing
+284,Phishing for VPN Credentials,T1556.004,k,lowercase,T1566.002 – Phishing: Spearphishing LinkT1556.004 – Credential PhishingT1078 – Valid Accounts
+284,Phishing for VPN Credentials,T1078,g,lowercase,T1566.002 – Phishing: Spearphishing LinkT1556.004 – Credential PhishingT1078 – Valid Accounts
+285,VPN Config File Leaks (with embedded creds),T1078,s,lowercase,T1552.001 – Unsecured Credentials in FilesT1078 – Valid AccountsT1555.003 – Credentials from Web Services
+285,VPN Config File Leaks (with embedded creds),T1555.003,s,lowercase,T1552.001 – Unsecured Credentials in FilesT1078 – Valid AccountsT1555.003 – Credentials from Web Services
+286,Weak VPN Certificate / Key Cracking,T1555.003,s,lowercase,T1552 – Unsecured CredentialsT1555.003 – Credentials from Web ServicesT1110.002 – Brute Force: Password Cracking
+286,Weak VPN Certificate / Key Cracking,T1110.002,s,lowercase,T1552 – Unsecured CredentialsT1555.003 – Credentials from Web ServicesT1110.002 – Brute Force: Password Cracking
+287,Exploit Known VPN Vulnerabilities,T1552,n,lowercase,T1190 – Exploit Public-Facing ApplicationT1552 – Unsecured CredentialsT1078 – Valid Accounts
+287,Exploit Known VPN Vulnerabilities,T1078,s,lowercase,T1190 – Exploit Public-Facing ApplicationT1552 – Unsecured CredentialsT1078 – Valid Accounts
+288,MAC Spoofing (MAC Bypass),T1586,g,lowercase,T1595 – Active ScanningT1586 – Compromise InfrastructureT1557 – Man-in-the-Middle
+288,MAC Spoofing (MAC Bypass),T1557,e,lowercase,T1595 – Active ScanningT1586 – Compromise InfrastructureT1557 – Man-in-the-Middle
+289,Session Hijacking (Switch Port Stealing),T1586.001,g,lowercase,T1557.002 – ARP SpoofingT1586.001 – MAC Address SpoofingT1040 – Network Sniffing
+289,Session Hijacking (Switch Port Stealing),T1040,g,lowercase,T1557.002 – ARP SpoofingT1586.001 – MAC Address SpoofingT1040 – Network Sniffing
+292,Exploit Weak EAP Protocols (EAP-MD5),T1040,k,lowercase,T1557.002 – Network Sniffing (EAP Hash Capture)T1110 – Brute Force / Dictionary AttackT1040 – Network Traffic Capture
+293,WEP Cracking (Legacy Encryption),T1557.002,e,lowercase,T1040 – Network Traffic CaptureT1557.002 – ARP Spoofing / InjectionT1003 – Credential Access (if credentials intercepted post-access)
+293,WEP Cracking (Legacy Encryption),T1003,n,lowercase,T1040 – Network Traffic CaptureT1557.002 – ARP Spoofing / InjectionT1003 – Credential Access (if credentials intercepted post-access)
+294,WPA/WPA2 Handshake Capture + Offline Cracking,T1110.001,e,lowercase,T1040 – Network Traffic CaptureT1110.001 – Brute Force: Password GuessingT1557 – Man-in-the-Middle
+294,WPA/WPA2 Handshake Capture + Offline Cracking,T1557,g,lowercase,T1040 – Network Traffic CaptureT1110.001 – Brute Force: Password GuessingT1557 – Man-in-the-Middle
+295,Evil Twin Attack (Fake AP + Captive Portal),T1110,e,lowercase,T1557.002 – Man-in-the-MiddleT1110 – Brute Force (Credential Harvesting via Fake Login)T1185 – Browser Session Hijacking
+296,PMKID Attack (No Client Needed),T1110.001,e,lowercase,T1040 – Network Traffic CaptureT1110.001 – Brute Force (Dictionary Attack)T1557 – Man-in-the-Middle
+297,WPS PIN Brute Force (Pixie Dust Attack),T1110.004,e,lowercase,T1557 – Man-in-the-MiddleT1110.004 – Credential Cracking (Offline via PIN RNG flaws)T1040 – Network Traffic Capture
+300,OSPF Route Injection (Fake LSA),T1565.001,e,lowercase,T1557.002 – Adversary-in-the-MiddleT1565.001 – Network Traffic ManipulationT1040 – Network Sniffing
+300,OSPF Route Injection (Fake LSA),T1040,n,lowercase,T1557.002 – Adversary-in-the-MiddleT1565.001 – Network Traffic ManipulationT1040 – Network Sniffing
+301,OSPF Spoofed Router ID / LSA Flood,T1557.002,e,lowercase,T1498 – Network Denial of ServiceT1557.002 – Adversary-in-the-Middle via RoutingT1565.001 – Network Traffic Manipulation
+301,OSPF Spoofed Router ID / LSA Flood,T1565.001,g,lowercase,T1498 – Network Denial of ServiceT1557.002 – Adversary-in-the-Middle via RoutingT1565.001 – Network Traffic Manipulation
+302,OSPF Authentication Bypass,T1565.001,g,lowercase,T1557.002 – Adversary-in-the-Middle via RoutingT1565.001 – Network Traffic Manipulation
+303,BGP Prefix Hijacking,T1584,n,lowercase,T1565.001 – Network Traffic ManipulationT1584 – Compromise InfrastructureT1583.004 – Hijack Network Traffic Flow
+303,BGP Prefix Hijacking,T1583.004,e,lowercase,T1565.001 – Network Traffic ManipulationT1584 – Compromise InfrastructureT1583.004 – Hijack Network Traffic Flow
+304,BGP Route Flapping / Session Reset,T1583.004,n,lowercase,T1498.003 – Application Layer DoST1565.001 – Network Traffic ManipulationT1583.004 – Hijack Network Traffic
+305,Man-in-the-Middle via BGP Manipulation,T1583.004,n,lowercase,T1565.001 – Network Traffic ManipulationT1583.004 – Network Infrastructure Hijack
+306,Replay / Reflect OSPF Packets,T1565.001,r,lowercase,T1557.002 – Adversary-in-the-Middle via Routing<brT1565.001 – Network Traffic Manipulation
+307,BGP Backdoor Route Injection (Inside ISP),T1583.004,r,lowercase,T1565.001 – Network Traffic Manipulation<brT1583.004 – Network Infrastructure Hijack
+308,BlueKeep (CVE-2019-0708),T1203,r,lowercase,T1210 – Exploitation of Remote Services<brT1203 – Exploitation for Client Execution
+309,PrintNightmare (CVE-2021-34527),T1203,r,lowercase,T1548.002 – Abuse Elevation Control Mechanism<brT1203 – Exploitation for Privilege Escalation
+310,MS08-067 (NetAPI Exploit),T1068,r,lowercase,T1210 – Exploitation of Remote Services<brT1068 – Exploitation for Privilege Escalation
+311,Zerologon (CVE-2020-1472),T1068,r,lowercase,T1557.003 – Netlogon Spoofing<brT1068 – Exploitation for Privilege Escalation
+312,PetitPotam + NTLM Relay (CVE-2021-36942),T1557.002,r,lowercase,T1557.001 – LLMNR/NBT-NS Poisoning<brT1557.002 – SMB/NTLM Relay<brT1003.004 – ADCS Abuse
+312,PetitPotam + NTLM Relay (CVE-2021-36942),T1003.004,r,lowercase,T1557.001 – LLMNR/NBT-NS Poisoning<brT1557.002 – SMB/NTLM Relay<brT1003.004 – ADCS Abuse
+317,Windows Kernel Exploit – EternalBlue + Shellcode (MS17-010),T1068,s,lowercase,T1210 – Exploitation of Remote ServicesT1068 – Privilege Escalation via Kernel Exploit
+318,Kernel Stack/Heap Overflow Exploits,T1203,n,lowercase,T1068 – Exploitation for Privilege EscalationT1203 – Exploitation for Client Execution
+320,"Driver Exploits (Windows) – Capcom.sys, dbutil_2_3.sys",T1211,n,lowercase,T1068 – Exploitation for Privilege EscalationT1211 – Exploitation of Signed Binary
+321,Writable /etc/passwd or /etc/shadow (Linux),T1552.004,n,lowercase,"T1068 – Exploitation for Privilege EscalationT1552.004 – Unsecured Credentials: /etc/passwd, /etc/shadow"
+408,secretsdump.py (Impacket),T1003.002,c,lowercase,T1003.006 – OS Credential Dumping: DCSyncT1003.002 – SAM
+428,Man‑in‑the‑Middle or Sniffed VNC,T1557.001,g,lowercase,T1040 – Network SniffingT1557.001 – Adversary-in-the-Middle: Lateral Tool Transfer
+435,Malicious App Installation via .desktop File,T1548.001,e,lowercase,T1204.001 – User Execution: Malicious FileT1548.001 – Abuse Elevation Control Mechanism

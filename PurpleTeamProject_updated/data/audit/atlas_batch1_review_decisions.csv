@@ -1,0 +1,14 @@
+Record_ID,Selected_ATLAS_ID,Selected_ATLAS_Name,Human_Review_Status,Review_Rationale,Reviewer,Review_Date
+952,AML.T0020,Training Data Poisoning,VERIFIED,Training labels are deliberately modified to influence model training.,Preliminary AI-assisted review,2026-11-07
+953,AML.T0020,Training Data Poisoning,VERIFIED,Trigger-bearing samples are injected during training.,Preliminary AI-assisted review,2026-11-07
+954,AML.T0020,Training Data Poisoning,VERIFIED,Noisy or corrupted samples are introduced into training data.,Preliminary AI-assisted review,2026-11-07
+955,AML.T0020,Training Data Poisoning,VERIFIED,Training samples are manipulated while retaining apparently legitimate labels.,Preliminary AI-assisted review,2026-11-07
+956,AML.T0020,Training Data Poisoning,VERIFIED,Targeted model behavior is induced through poisoned training data.,Preliminary AI-assisted review,2026-11-07
+957,AML.T0020,Training Data Poisoning,PLAUSIBLE_NEEDS_REVIEW,Gradient interference is described as a training-data poisoning mechanism; exact mechanism needs further review.,Preliminary AI-assisted review,2026-11-07
+960,AML.T0020,Training Data Poisoning,VERIFIED,Training labels are manipulated over time in a continual-learning process.,Preliminary AI-assisted review,2026-11-07
+961,AML.T0020,Training Data Poisoning,PLAUSIBLE_NEEDS_REVIEW,Metadata is manipulated as a model input feature; confirm whether the attack is training-stage poisoning.,Preliminary AI-assisted review,2026-11-07
+964,AML.T0020,Training Data Poisoning,PLAUSIBLE_NEEDS_REVIEW,Conflicting multimodal training signals are introduced; confirm the precise poisoning mechanism.,Preliminary AI-assisted review,2026-11-07
+965,AML.T0020,Training Data Poisoning,PLAUSIBLE_NEEDS_REVIEW,Adversarial samples are injected during training to distort learned representations.,Preliminary AI-assisted review,2026-11-07
+967,AML.T0020,Training Data Poisoning,VERIFIED,Federated-learning clients submit manipulated training labels.,Preliminary AI-assisted review,2026-11-07
+969,AML.T0018.000,Poison AI Model,PLAUSIBLE_NEEDS_REVIEW,Pretrained model poisoning may involve model manipulation or supply-chain compromise; exact mechanism needs review.,Preliminary AI-assisted review,2026-11-07
+971,AML.T0020,Training Data Poisoning,PLAUSIBLE_NEEDS_REVIEW,The augmentation pipeline is compromised to manipulate training samples or labels.,Preliminary AI-assisted review,2026-11-07

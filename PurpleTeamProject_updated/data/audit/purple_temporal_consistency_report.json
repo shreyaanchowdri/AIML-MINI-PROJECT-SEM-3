@@ -1,0 +1,35 @@
+{
+    "joined_records": 10000,
+    "checks": {
+        "event_before_detection": 10000,
+        "detection_before_response": 10000,
+        "event_log_timestamp_equal": 10000,
+        "event_network_timestamp_equal": 10000,
+        "detection_metric_exact_match": 10000,
+        "response_metric_exact_match": 10000,
+        "response_id_equals_event_id": 10000,
+        "log_id_equals_event_id": 10000,
+        "traffic_id_equals_event_id": 10000,
+        "metric_id_equals_event_id": 10000
+    },
+    "calculated_detection_seconds": {
+        "min": 30.0,
+        "max": 300.0,
+        "mean": 165.967
+    },
+    "calculated_response_seconds": {
+        "min": 10.0,
+        "max": 200.0,
+        "mean": 105.4133
+    },
+    "detection_metric_difference": {
+        "min": 0.0,
+        "max": 0.0,
+        "mean_absolute": 0.0
+    },
+    "response_metric_difference": {
+        "min": 0.0,
+        "max": 0.0,
+        "mean_absolute": 0.0
+    }
+}

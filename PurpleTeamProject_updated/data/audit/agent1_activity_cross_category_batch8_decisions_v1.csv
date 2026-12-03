@@ -1,0 +1,31 @@
+Attack_Type,Proposed_Activity_Class,Decision_Type,Human_Approval,Training_Eligibility,Review_Basis
+Protocol Misuse,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,All representative scenarios describe deliberate misuse of protocols for unauthorized actions or evasion.
+Signal Replay,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,All scenarios describe replaying captured signals to manipulate devices or conceal security failures.
+Task Scheduler Abuse,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,All scenarios describe scheduled-task persistence for malicious execution.
+Physical Social Engineering,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,All scenarios describe physical deception or placement of malicious artifacts to gain access or compromise victims.
+Privilege Abuse,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,All scenarios describe abusing privileged access or privileged binaries.
+Privilege Escalation / Persistence,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,All scenarios describe hijacking startup or scheduled execution mechanisms for elevated execution and persistence.
+Prompt Injection,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,All scenarios describe adversarial prompts or content intended to manipulate model behavior or disclose information.
+Protocol Fuzzing,PENDING_CONTEXT_VALIDATION,MIXED_REQUIRES_DECOMPOSITION,PENDING,NOT_APPROVED,Two scenarios describe protocol fuzzing; the third describes CCSDS penetration testing. Separate vulnerability discovery from security assessment.
+RF Replay,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,All scenarios describe replaying wireless or RF signals to manipulate vehicle or device behavior.
+Responsible Disclosure,PENDING_CONTEXT_VALIDATION,MIXED_REQUIRES_DECOMPOSITION,PENDING,NOT_APPROVED,Two scenarios describe vulnerability reporting; one describes vulnerability discovery during fuzzing. Separate disclosure from discovery.
+Signal Spoofing,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,All scenarios describe generating false wireless or GPS signals to manipulate device behavior or location.
+Wireless Downgrade,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,All scenarios describe forcing weaker firmware or wireless authentication configurations.
+Wireless Exploit,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,All scenarios describe exploiting wireless connectivity or update mechanisms to compromise systems.
+API Key Exposure,SUPPORTING_OR_UNDETERMINED_ACTIVITY,CONTEXT_VALIDATION_REQUIRED,PENDING,NOT_APPROVED,Scenarios describe exposed credentials and resulting unauthorized access; the label does not establish one specific actor activity.
+Account Takeover,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe compromising trusted package-maintainer accounts to distribute malicious updates.
+ActiveX Shell Execution,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe using ActiveX and scripting interfaces to execute operating-system commands.
+Alternate Data Stream (ADS) Abuse,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe hiding and executing malicious payloads through NTFS alternate data streams.
+Archive Extraction Path Traversal,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe exploiting unsafe archive extraction paths to write outside intended directories.
+Artifact Tampering,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe malicious modification or substitution of build artifacts and verification material.
+Audio-Based Exploit,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe malicious audio or ultrasonic command injection against vehicle infotainment systems.
+BLE Spoofing,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe impersonating legitimate Bluetooth Low Energy devices or proximity signals.
+Beacon Spoofing,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe broadcasting deceptive wireless beacons to mislead devices or disrupt coordination.
+Bluetooth Eavesdropping,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe intercepting Bluetooth communications.
+Bluetooth Exploitation,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe exploiting insecure Bluetooth connectivity or proximity verification.
+Buffer Overflow,SECURITY_RESEARCH_AND_VULNERABILITY_DISCOVERY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe crash triage and binary analysis to investigate input-handling vulnerabilities.
+Build Artifact Poisoning,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe malicious modification or substitution of generated or repository artifacts.
+Build System Abuse,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe exploiting build-system weaknesses to introduce malicious services or image layers.
+CAN Injection,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe injecting unauthorized CAN messages to manipulate vehicle functions.
+CFG Bypass,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe exploiting indirect-call control-flow weaknesses to bypass Control Flow Guard.
+CORS Abuse,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe exploiting permissive cross-origin access to expose sensitive information or tokens.

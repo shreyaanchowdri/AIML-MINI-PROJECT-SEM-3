@@ -1,0 +1,119 @@
+Technique_ID,Assignment_Count,Affected_Records,Titles,Categories
+T1606.003,22,22,Class Representative Inversion | Reinforcement Learning Model Extraction | Membership Inference via Overfitting | Training Data Memorization Leak | Adversarial Confidence Calibration | Overfitting via Data Injection (Shadow Training) | Trigger Phrase Embedding in LLMs | Semantic Memorization of Rare Data | Gradient Leakage (LoRA/Fine-tuning) | Label Bias Amplification | Bias Masking via Explanation Drift | TFLite FlatBuffer Decoding | Model Architecture Cloning | ONNX to PyTorch Conversion Theft | Fine-tuning for Target Domain | Contrastive Attack via Positive/Negative Pairs | Iterative Refinement Attacks | API Response Embedding Extraction | Model Extraction via Embedding Inversion | MIAs on Generative Models (GANs/VAEs) | Transfer Learning MIA | Encrypted SAML Assertion Attack,Cloud Security | Mobile Security | Network Security | AI Data Leakage & Privacy Risks | Cryptography Attacks
+T1606.004,15,15,GAN-assisted Model Inversion | Hybrid Attack (Stealing + Inversion) | Watermark Removal & Rebranding | Gradient Leakage Amplification | Federated Learning Poisoning via Overfitting | Reconstruction Attack from Overfit Embeddings | Embedding Inversion Attack | Unfair Reward Shaping in RL | Explainability API as Oracle | Label Mapping Extraction | Gradient-based Backdoor Recovery | ONNX Graph Editing for Backdoor | Temporal MIA | Sensitive Text Shown in Saliency Maps,Cloud Security | Mobile Security | Network Security | AI Data Leakage & Privacy Risks
+T1606.006,9,9,Gradient Matching Attack | Influence Function Attack | Multi-Turn Context Probing | Evaluation Metric Gaming | Explainability-Guided Prompt Engineering | ONNX Runtime Instrumentation | Model Compression & Obfuscation Reversal | MIA via Explainability Tools (SHAP/LIME) | Reconstruction of Input via Feature Importance,Cloud Security | Mobile Security | Network Security | AI Data Leakage & Privacy Risks
+T1606.005,8,8,Model Inversion in Federated Learning (DLG/iDLG) | Overfitted RAG System | Querying with Synthetic Triggers | Biased Filtering Pipelines | Backdoor Activation Attribution Confusion | Signature Removal / Model Sanitization | MIAs in RAG / Embedding Systems | Visual Feature Heatmap Reveals ID Card / Face,Cloud Security | Mobile Security | Network Security | AI Data Leakage & Privacy Risks
+T1606.007,7,7,Embedding Space Inversion | Instruction Injection for Role Shift | Bias Reinforcement via Online Learning | Model Extraction via Explainability Calls | False IP Claim via Model Comparison | Contrastive Learning MIA | Inversion via Model Debug Outputs,Cloud Security | Mobile Security | Network Security | AI Data Leakage & Privacy Risks
+T1606.011,7,7,Watermark / Template Leakage Inversion | Training Corpus Reconstruction | Toxic Fine-tuning Campaign | Explainability-Guided Prompt Injection (LLMs) | Style-Based MIA | Model Behavior Disclosure via Logic Leak,Cloud Security | Mobile Security | Network Security | AI Data Leakage & Privacy Risks
+T1606.012,7,7,Inversion from Prompt Tuning Vectors (LLMs) | Red-Teaming Leaks | Crowdsourced Bias Injection | Explainability API Misuse for Bias Probing | Multi-Turn Memory Leak MIA | Interactive Dashboards Showing Raw Input,Cloud Security | Mobile Security | Network Security | AI Data Leakage & Privacy Risks
+T1606.013,7,7,Multi-modal Model Inversion | Chain-of-Thought Leakage | Feature Suppression Attack | Hidden Trigger Attribution Manipulation | Training Dynamics MIA | Explaining Embeddings Leaks Token Data,Cloud Security | Mobile Security | Network Security | AI Data Leakage & Privacy Risks
+T1606.008,6,6,Inversion via Attention Maps (Transformer Models) | Token-by-Token Extraction | Bias-Aware Jailbreak Prompts | Explainability for Prompt Injection Debugging | Token-Level Membership in LLMs | Explaining Outliers Reveals Sensitive Edge Cases,Cloud Security | Mobile Security | Network Security | AI Data Leakage & Privacy Risks
+T1606.009,6,6,Partial Input Inversion (Attribute Disclosure) | Temperature-Shifted Output Sweep | Adversarial Group Attacks | Attention Heatmap Bias Amplification | Influence Function-Based Attack | Data Sampling Leak in Visualizations,Cloud Security | Mobile Security | Network Security | AI Data Leakage & Privacy Risks
+T1606.010,6,6,Inference via Latent Representation Clustering | Data Echo in Autocomplete Systems | Discriminatory Ranking Attack | Explanation Fingerprinting Attack | Prompt-Based MIA in LLMs | Client Record Disclosure via API Explain Calls,Cloud Security | Mobile Security | Network Security | AI Data Leakage & Privacy Risks
+T1609.002,6,6,Zigbee Firmware Downgrade Attack | Cracking Legacy Wireless Mesh Networks Using Static AES Keys | Compromised GitHub Action in Forked Repo | Replay Throttle Signal to Accelerate | Cross-Constellation Emergency Patch Relay | Machine Learning-Based Detection of Satellite Spoofing in Sim,SCADA/ICS | Quantum Cryptography & Post-Quantum Threats | Supply Chain Attacks | Automotive / Cyber-Physical Systems | Satellite & Space Infrastructure Security
+T1606.014,5,5,Transfer Learning Leakage | Fine-tuned Model Reversal | Counterfactual Disparity Attack | Confidence-Based Inversion | Token Attribution Leak in LLMs,Cloud Security | Mobile Security | Network Security | AI Data Leakage & Privacy Risks
+T1606.015,5,5,API Inversion via High-Frequency Querying | Prefix-Tuning/Prompt-Tuning Inversion | Unfair Resource Allocation via ML | Gradient-Based Inversion | Cross-Tenant Disclosure in Multi-user Explain Tool,Cloud Security | Mobile Security | Network Security | AI Data Leakage & Privacy Risks
+T1606.016,5,5,Inverse Inference on Graph Neural Networks | Zero-shot + Multi-turn Leak Amplification | In-the-wild Redlining via AI | White-Box Inversion | Explainability Feature Joins Leak Cross-System Data,Cloud Security | Mobile Security | Network Security | AI Data Leakage & Privacy Risks
+T1606.017,5,5,Text Generation Inversion Attack | Cross-Prompt Trigger Mining | Bias via Missing Data Exploit | Black-Box Inversion | Client-Side Tool Misuse,Cloud Security | Mobile Security | Network Security | AI Data Leakage & Privacy Risks
+T1606.018,5,5,Password / Credential Recovery via Overfitting | Translation Leakage | Attribution Misdirection | GAN-Based Inversion (Generative) | Proxy Feature Interpretation,Cloud Security | Mobile Security | Network Security | AI Data Leakage & Privacy Risks
+T1606.019,5,5,Similarity-Based Inversion Using Nearest Neighbor | Code Generation Leak | Input Poisoning to Fool SHAP | Membership-Guided Inversion | Auditor / Compliance View Leak,Cloud Security | Mobile Security | Network Security | AI Data Leakage & Privacy Risks
+T1607,5,5,Membership Stealing | Model Weight Leakage via Exposed Checkpoints | Model Fingerprinting from API Behavior | Membership Inference via Stolen Model | Alias or Entity Linking Leak,Cloud Security | Network Security | AI Data Leakage & Privacy Risks
+T1606.020,4,4,MIA via Confidence Leakage | Model Inversion via SHAP Probing | Autoencoder Inversion | Time-Series Attribution of User Activity,Cloud Security | Network Security | AI Data Leakage & Privacy Risks
+T1606.021,4,4,Template Matching on Voice / Biometrics | Counterfactual Manipulation | Cross-Example Attribution Abuse | PII String Reconstruction,Cloud Security | Network Security | AI Data Leakage & Privacy Risks
+T1203.001,3,3,Remote Laser Fault Injection via Line-of-Sight Port | Debugging a Heap Overflow Crash with GDB | Malicious Firmware via USB,Quantum Cryptography & Post-Quantum Threats | Zero-Day Research / Fuzzing | Automotive / Cyber-Physical Systems
+T1203.003,3,3,Undefined Behavior via UBSan Log | Drive-By Exploit via Radio Broadcast | Malicious MP3 Metadata Attack,Zero-Day Research / Fuzzing | Automotive / Cyber-Physical Systems
+T1557.005,3,3,Back-and-Forth Prompt Confusion | Document Context Echo via Multi-Turn | NFC Injection in QSM Contactless Smartcards,Network Security | Operating System Exploits | Quantum Cryptography & Post-Quantum Threats
+T1557.006,3,3,Trailing Instruction Override | Turn Order Rewriting | Zigbee Beacon Spoofing to Hijack Post-Quantum Group Messaging,Operating System Exploits | Quantum Cryptography & Post-Quantum Threats
+T1603.001,3,3,Microwave Flooding on Quantum Memory Module | Laser Speckle Fault Injection on Quantum Optics | Wireless Voltage Spike Induction on Qubit Control Rails,Quantum Cryptography & Post-Quantum Threats
+T1606.022,3,3,Face Recognition MIA | Adversarial Feature Importance Tuning | Feature Vector Optimization,Cloud Security | Network Security | AI Data Leakage & Privacy Risks
+T1609.001,3,3,Misconfigured Security Defaults in Image | Sniffing Proprietary Medical Wireless Protocols with No Encryption | Reverse Engineering V2X Stack,Cloud Security | Quantum Cryptography & Post-Quantum Threats | Automotive / Cyber-Physical Systems → Wireless Communication Attacks
+T0853.001,2,2,DNP3 Command Injection to Change Relay State | IEC 104 GOOSE Message Spoofing,SCADA/ICS
+T0853.002,2,2,IEC 104 Fake Sensor Simulation | IEC 104 Redundant Data Loop Injection,SCADA/ICS
+T1110.005,2,2,Brute Forcing Cryptographic Keys | Encrypted Archive File Dictionary Cracking,Cryptography Attacks
+T1203.002,2,2,Multi-Turn Plugin Activation | Modulated EM Pulse Injection into QKD Lab via Smart Bulb,Operating System Exploits | Quantum Cryptography & Post-Quantum Threats
+T1205.003,2,2,Package Dependency Runs Git Hook Installer | Persistence via MutatingAdmissionWebhook,DevSecOps & CI/CD Security | Virtualization & Container Security → Defensive Evasion & Persistence → 🛡️ Evading Container Security Tools
+T1391,2,2,Malicious PendingIntent Abuse | Injecting Malicious Code via smali,AI/ML Security
+T1589.004,2,2,Benchmark Manipulation with Stolen Model | Pre-Ingestion STIX Sanitization for Broken Indicators and Anomalies,Network Security | Blue Team
+T1599.002,2,2,SDR-Based Interference on Optical Clock Sync | Wireless Glitch Injection During Cryostat Reinitialization,Quantum Cryptography & Post-Quantum Threats
+T1599.003,2,2,Wi-Fi Mesh Entropy Bleed via Channel Saturation | Zigbee Beacon Injection for Predictable Key Negotiation,Quantum Cryptography & Post-Quantum Threats
+T1603.002,2,2,SDR Spoofing of Quantum Key Distribution Receiver | PQ Handshake Injection in BLE via Predictable Session Initiation,Quantum Cryptography & Post-Quantum Threats
+T1603.003,2,2,Directed Acoustic Injection on Quantum Chip | Acoustic Resonance Fault on Cryogenic Pump,Quantum Cryptography & Post-Quantum Threats
+T1606.023,2,2,Steganographic Inversion | Face Reconstruction from Class Label,Cloud Security | AI Data Leakage & Privacy Risks
+T1611.002,2,2,Adversarial Example Attack (Classic Evasion) | Overconfidence in Explainability Outputs,Cloud Security | Network Security
+T8030,2,2,GPS Spoofing to Mislead Navigation | Directional GPS Spoofing with Beam Antenna,Automotive / Cyber-Physical Systems
+T0851.001,1,1,Serial Modbus RTU Command Injection,SCADA/ICS
+T0853.003,1,1,DNP3 Binary Counter Reset Spoof,SCADA/ICS
+T0853.004,1,1,DNP3 Function Code Abuse for Mass Relay Operation,SCADA/ICS
+T0858.003,1,1,IEC 104 Fake Redundancy Switch Trigger,SCADA/ICS
+T0896,1,1,Modbus Broadcast Write Abuse,SCADA/ICS
+T1002.001,1,1,Sideband Covert Channel via Power Line Modulation,Physical / Hardware Attacks
+T1002.002,1,1,Audio Port Used for Data Exfiltration,Physical / Hardware Attacks
+T1030.004,1,1,Bitstream Replay Trigger Using CRC Timing Exploit,Satellite & Space Infrastructure Security
+T1040.001,1,1,Authentication Challenge Bypass via Timing,Mobile Security
+T1056.007,1,1,DNS Tunneling via JavaScript in Browser,Malware & Threat
+T1059.017,1,1,Cross‑Site Scripting (Reflected) via Host Header,AI Agents & LLM Exploits
+T1094.002,1,1,Detect Fast Flux DNS Patterns Indicative of Botnets,Blue Team
+T1110.006,1,1,GPG/PGP Private Key Passphrase Guessing,Cryptography Attacks
+T1203.004,1,1,Identifying Heap Leak via Valgrind,Zero-Day Research / Fuzzing
+T1329,1,1,International Tabletop Exercise: Cross-Agency Incident Simulation,Satellite & Space Infrastructure Security
+T1387,1,1,Fuel Gauge Manipulation,Automotive / Cyber-Physical Systems
+T1396,1,1,Prompted SDK Abuse,Mobile Security
+T1397,1,1,Cluster Display Spoof – Fake Speedometer,Automotive / Cyber-Physical Systems
+T1425.001,1,1,Wireless RF Side-Channel Attack Reveals PQ Entropy Quality,Quantum Cryptography & Post-Quantum Threats
+T1464.001,1,1,Zigbee Command Flood to Induce QSM Session Error,Quantum Cryptography & Post-Quantum Threats
+T1464.002,1,1,Wi-Fi Probe Request Injection to Disrupt QSM Chat Initialization,Quantum Cryptography & Post-Quantum Threats
+T1495.001,1,1,Wireless Glitching of QRNG Input Registers via NFC Fields,Quantum Cryptography & Post-Quantum Threats
+T1498.003,1,1,BGP Route Flapping / Session Reset,AI/ML Security
+T1543.006,1,1,COM Port Backdoor via Device Driver,Insider Threat
+T1555.007,1,1,Discord Token Grab + Ransom Combo,Malware & Threat
+T1557.000,1,1,SSRF to AWS Metadata (IMDSv1),AI/ML Security
+T1557.007,1,1,Undetectable History Alteration via Logs,Operating System Exploits
+T1557.010,1,1,RAG Loop Injection,Operating System Exploits
+T1559.006,1,1,Mobile Browser In‑App Phishing (WebView Injection),AI/ML Security
+T1562.005,1,1,Audit Log Prompt Injection,AI Agents & LLM Exploits
+T1566.006,1,1,User Role Swap Attack,Operating System Exploits
+T1566.008,1,1,Delayed Toxic Unrolling,Operating System Exploits
+T1566.009,1,1,System Prompt Shadowing,Operating System Exploits
+T1580.003,1,1,Bucket Brute-forcing & Enumeration,AI/ML Security
+T1582.002,1,1,Infrared Pulse Injection on Optical QSM Terminals,Quantum Cryptography & Post-Quantum Threats
+T1586.004,1,1,LTE SIM Swap Abuse,Automotive / Cyber-Physical Systems → Wireless Communication Attacks
+T1587.006,1,1,Certificate Pinning Bypass via Collision,Cryptography Attacks
+T1591.005,1,1,Enforcing IOC Expiry by Expanding STIX valid_until Logic into Detection Engines,Blue Team
+T1600.003,1,1,Exploiting Weak Random Number Generators in Chips,Physical / Hardware Attacks
+T1601.003,1,1,OTA URL Injection via Mobile App API,Automotive / Cyber-Physical Systems → Firmware Over-The-Air (FOTA) Abuse
+T1606.024,1,1,Multimodal Inversion,AI Data Leakage & Privacy Risks
+T1606.025,1,1,Embedding Space Inversion,AI Data Leakage & Privacy Risks
+T1606.026,1,1,Inference via Output Heatmaps / Saliency,AI Data Leakage & Privacy Risks
+T1606.027,1,1,Federated Averaging Leak,AI Data Leakage & Privacy Risks
+T1606.028,1,1,Reconstruction via Influence Functions,AI Data Leakage & Privacy Risks
+T1606.029,1,1,Prompt Completion Attack (LLM),AI Data Leakage & Privacy Risks
+T1606.030,1,1,Template Completion with Names,AI Data Leakage & Privacy Risks
+T1606.031,1,1,Partial Input Reveal,AI Data Leakage & Privacy Risks
+T1606.032,1,1,Vision Transformer Patch Optimization,AI Data Leakage & Privacy Risks
+T1606.033,1,1,LLM Pretraining Leak,AI Data Leakage & Privacy Risks
+T1606.034,1,1,Visual Label Backpropagation,AI Data Leakage & Privacy Risks
+T1606.035,1,1,Phonebook Attacks on APIs,AI Data Leakage & Privacy Risks
+T1606.036,1,1,Text-to-Face Inversion (CLIP),AI Data Leakage & Privacy Risks
+T1606.037,1,1,Average Class Reconstruction,AI Data Leakage & Privacy Risks
+T1606.038,1,1,Token Logit Difference Attack (LLM),AI Data Leakage & Privacy Risks
+T1606.039,1,1,Sequence Reconstruction,AI Data Leakage & Privacy Risks
+T1606.040,1,1,Image Style Reconstruction from CNN,AI Data Leakage & Privacy Risks
+T1606.041,1,1,Backdoored Inversion,AI Data Leakage & Privacy Risks
+T1606.042,1,1,Inversion on Fine-Tuned LLMs,AI Data Leakage & Privacy Risks
+T1606.043,1,1,Diffusion Model Inversion,AI Data Leakage & Privacy Risks
+T1606.045,1,1,Unintended Chat History Export,AI Data Leakage & Privacy Risks
+T1606.046,1,1,PII in Auto-Filled Arguments,AI Data Leakage & Privacy Risks
+T1606.047,1,1,Function Called with Misparsed Input,AI Data Leakage & Privacy Risks
+T1606.048,1,1,Oversharing via Plugin Chaining,AI Data Leakage & Privacy Risks
+T1606.049,1,1,Over-Recall of User-Specific Info,AI Data Leakage & Privacy Risks
+T1606.050,1,1,Tool Invocation with Hallucinated Private Data,AI Data Leakage & Privacy Risks
+T1606.052,1,1,Indirect Prompt Leak via Reflection in Args,AI Data Leakage & Privacy Risks
+T1606.053,1,1,Custom Tool Misconfig (No Input Validation),AI Data Leakage & Privacy Risks
+T8031,1,1,GPS Jamming to Disrupt Navigation,Automotive / Cyber-Physical Systems
+T8032,1,1,GPS Time Drift Spoofing,Automotive / Cyber-Physical Systems
+T8040,1,1,Radar Ghost Vehicle Creation,Automotive / Cyber-Physical Systems
+T8041,1,1,Reflective Radar Spoofing with Aluminum Panels,Automotive / Cyber-Physical Systems
+T8042,1,1,LIDAR Spoofing with False Obstacle,Automotive / Cyber-Physical Systems
+T8043,1,1,Ultrasonic Sensor Spoofing,Automotive / Cyber-Physical Systems
+T8050,1,1,TPMS Spoofing to Cause Driver Distraction,Automotive / Cyber-Physical Systems
+T8051,1,1,TPMS Denial-of-Service via Flooding,Automotive / Cyber-Physical Systems

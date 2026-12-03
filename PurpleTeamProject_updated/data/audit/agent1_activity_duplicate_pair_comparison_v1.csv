@@ -1,0 +1,81 @@
+Duplicate_Group,Record_ID_1,Record_ID_2,Field,Value_1,Value_2,Values_Identical,Review_Status
+EXACT_001,9198,9592,Title,USB Creates Hidden Admin User,USB Creates Hidden Admin User,True,PENDING_MANUAL_REVIEW
+EXACT_001,9198,9592,Category,Red Team,Red Team,True,PENDING_MANUAL_REVIEW
+EXACT_001,9198,9592,Attack_Type,Privilege Escalation,Privilege Escalation,True,PENDING_MANUAL_REVIEW
+EXACT_001,9198,9592,Scenario_Description,"On plug-in, USB auto-types command to create a hidden local administrator account for persistent access.","On plug-in, USB auto-types command to create a hidden local administrator account for persistent access.",True,PENDING_MANUAL_REVIEW
+EXACT_001,9592,9198,Title,USB Creates Hidden Admin User,USB Creates Hidden Admin User,True,PENDING_MANUAL_REVIEW
+EXACT_001,9592,9198,Category,Red Team,Red Team,True,PENDING_MANUAL_REVIEW
+EXACT_001,9592,9198,Attack_Type,Privilege Escalation,Privilege Escalation,True,PENDING_MANUAL_REVIEW
+EXACT_001,9592,9198,Scenario_Description,"On plug-in, USB auto-types command to create a hidden local administrator account for persistent access.","On plug-in, USB auto-types command to create a hidden local administrator account for persistent access.",True,PENDING_MANUAL_REVIEW
+EXACT_002,12438,12448,Title,Detecting WMI Lateral Execution,Detecting WMI Lateral Execution,True,PENDING_MANUAL_REVIEW
+EXACT_002,12438,12448,Category,DFIR,DFIR,True,PENDING_MANUAL_REVIEW
+EXACT_002,12438,12448,Attack_Type,Lateral Movement,Lateral Movement,True,PENDING_MANUAL_REVIEW
+EXACT_002,12438,12448,Scenario_Description,Attacker uses WMI to execute commands on remote systems without dropping files,Attacker uses WMI to execute commands on remote systems without dropping files,True,PENDING_MANUAL_REVIEW
+EXACT_002,12448,12438,Title,Detecting WMI Lateral Execution,Detecting WMI Lateral Execution,True,PENDING_MANUAL_REVIEW
+EXACT_002,12448,12438,Category,DFIR,DFIR,True,PENDING_MANUAL_REVIEW
+EXACT_002,12448,12438,Attack_Type,Lateral Movement,Lateral Movement,True,PENDING_MANUAL_REVIEW
+EXACT_002,12448,12438,Scenario_Description,Attacker uses WMI to execute commands on remote systems without dropping files,Attacker uses WMI to execute commands on remote systems without dropping files,True,PENDING_MANUAL_REVIEW
+EXACT_003,12440,12450,Title,RDP Movement Correlation with Firewall Logs,RDP Movement Correlation with Firewall Logs,True,PENDING_MANUAL_REVIEW
+EXACT_003,12440,12450,Category,DFIR,DFIR,True,PENDING_MANUAL_REVIEW
+EXACT_003,12440,12450,Attack_Type,Lateral Movement,Lateral Movement,True,PENDING_MANUAL_REVIEW
+EXACT_003,12440,12450,Scenario_Description,RDP connections are used by attacker to pivot internally,RDP connections are used by attacker to pivot internally,True,PENDING_MANUAL_REVIEW
+EXACT_003,12450,12440,Title,RDP Movement Correlation with Firewall Logs,RDP Movement Correlation with Firewall Logs,True,PENDING_MANUAL_REVIEW
+EXACT_003,12450,12440,Category,DFIR,DFIR,True,PENDING_MANUAL_REVIEW
+EXACT_003,12450,12440,Attack_Type,Lateral Movement,Lateral Movement,True,PENDING_MANUAL_REVIEW
+EXACT_003,12450,12440,Scenario_Description,RDP connections are used by attacker to pivot internally,RDP connections are used by attacker to pivot internally,True,PENDING_MANUAL_REVIEW
+EXACT_004,12457,12467,Title,Tracing RDP Lateral Movement via Event Logs,Tracing RDP Lateral Movement via Event Logs,True,PENDING_MANUAL_REVIEW
+EXACT_004,12457,12467,Category,DFIR,DFIR,True,PENDING_MANUAL_REVIEW
+EXACT_004,12457,12467,Attack_Type,RDP-Based Lateral Movement,RDP-Based Lateral Movement,True,PENDING_MANUAL_REVIEW
+EXACT_004,12457,12467,Scenario_Description,Lateral movement is performed using Remote Desktop Protocol between internal systems,Lateral movement is performed using Remote Desktop Protocol between internal systems,True,PENDING_MANUAL_REVIEW
+EXACT_004,12467,12457,Title,Tracing RDP Lateral Movement via Event Logs,Tracing RDP Lateral Movement via Event Logs,True,PENDING_MANUAL_REVIEW
+EXACT_004,12467,12457,Category,DFIR,DFIR,True,PENDING_MANUAL_REVIEW
+EXACT_004,12467,12457,Attack_Type,RDP-Based Lateral Movement,RDP-Based Lateral Movement,True,PENDING_MANUAL_REVIEW
+EXACT_004,12467,12457,Scenario_Description,Lateral movement is performed using Remote Desktop Protocol between internal systems,Lateral movement is performed using Remote Desktop Protocol between internal systems,True,PENDING_MANUAL_REVIEW
+EXACT_005,12437,12447,Title,Mapping PsExec Activity Across Subnet,Mapping PsExec Activity Across Subnet,True,PENDING_MANUAL_REVIEW
+EXACT_005,12437,12447,Category,DFIR,DFIR,True,PENDING_MANUAL_REVIEW
+EXACT_005,12437,12447,Attack_Type,Lateral Movement,Lateral Movement,True,PENDING_MANUAL_REVIEW
+EXACT_005,12437,12447,Scenario_Description,Red teamer moves laterally using PsExec from a compromised Windows machine,Red teamer moves laterally using PsExec from a compromised Windows machine,True,PENDING_MANUAL_REVIEW
+EXACT_005,12447,12437,Title,Mapping PsExec Activity Across Subnet,Mapping PsExec Activity Across Subnet,True,PENDING_MANUAL_REVIEW
+EXACT_005,12447,12437,Category,DFIR,DFIR,True,PENDING_MANUAL_REVIEW
+EXACT_005,12447,12437,Attack_Type,Lateral Movement,Lateral Movement,True,PENDING_MANUAL_REVIEW
+EXACT_005,12447,12437,Scenario_Description,Red teamer moves laterally using PsExec from a compromised Windows machine,Red teamer moves laterally using PsExec from a compromised Windows machine,True,PENDING_MANUAL_REVIEW
+EXACT_006,12435,12445,Title,Tracing SMB Lateral Movement with Zeek,Tracing SMB Lateral Movement with Zeek,True,PENDING_MANUAL_REVIEW
+EXACT_006,12435,12445,Category,DFIR,DFIR,True,PENDING_MANUAL_REVIEW
+EXACT_006,12435,12445,Attack_Type,Lateral Movement,Lateral Movement,True,PENDING_MANUAL_REVIEW
+EXACT_006,12435,12445,Scenario_Description,Attacker uses SMB to propagate malware across internal systems,Attacker uses SMB to propagate malware across internal systems,True,PENDING_MANUAL_REVIEW
+EXACT_006,12445,12435,Title,Tracing SMB Lateral Movement with Zeek,Tracing SMB Lateral Movement with Zeek,True,PENDING_MANUAL_REVIEW
+EXACT_006,12445,12435,Category,DFIR,DFIR,True,PENDING_MANUAL_REVIEW
+EXACT_006,12445,12435,Attack_Type,Lateral Movement,Lateral Movement,True,PENDING_MANUAL_REVIEW
+EXACT_006,12445,12435,Scenario_Description,Attacker uses SMB to propagate malware across internal systems,Attacker uses SMB to propagate malware across internal systems,True,PENDING_MANUAL_REVIEW
+EXACT_007,12442,12452,Title,Tracking Internal Pivot with NetFlow,Tracking Internal Pivot with NetFlow,True,PENDING_MANUAL_REVIEW
+EXACT_007,12442,12452,Category,DFIR,DFIR,True,PENDING_MANUAL_REVIEW
+EXACT_007,12442,12452,Attack_Type,Lateral Movement,Lateral Movement,True,PENDING_MANUAL_REVIEW
+EXACT_007,12442,12452,Scenario_Description,"A threat actor moves laterally using credentialed access, visible via NetFlow","A threat actor moves laterally using credentialed access, visible via NetFlow",True,PENDING_MANUAL_REVIEW
+EXACT_007,12452,12442,Title,Tracking Internal Pivot with NetFlow,Tracking Internal Pivot with NetFlow,True,PENDING_MANUAL_REVIEW
+EXACT_007,12452,12442,Category,DFIR,DFIR,True,PENDING_MANUAL_REVIEW
+EXACT_007,12452,12442,Attack_Type,Lateral Movement,Lateral Movement,True,PENDING_MANUAL_REVIEW
+EXACT_007,12452,12442,Scenario_Description,"A threat actor moves laterally using credentialed access, visible via NetFlow","A threat actor moves laterally using credentialed access, visible via NetFlow",True,PENDING_MANUAL_REVIEW
+EXACT_008,12460,12470,Title,Detecting SMB Enumeration Before Lateral Movement,Detecting SMB Enumeration Before Lateral Movement,True,PENDING_MANUAL_REVIEW
+EXACT_008,12460,12470,Category,DFIR,DFIR,True,PENDING_MANUAL_REVIEW
+EXACT_008,12460,12470,Attack_Type,Reconnaissance,Reconnaissance,True,PENDING_MANUAL_REVIEW
+EXACT_008,12460,12470,Scenario_Description,Attacker enumerates shared resources via SMB to plan lateral movement,Attacker enumerates shared resources via SMB to plan lateral movement,True,PENDING_MANUAL_REVIEW
+EXACT_008,12470,12460,Title,Detecting SMB Enumeration Before Lateral Movement,Detecting SMB Enumeration Before Lateral Movement,True,PENDING_MANUAL_REVIEW
+EXACT_008,12470,12460,Category,DFIR,DFIR,True,PENDING_MANUAL_REVIEW
+EXACT_008,12470,12460,Attack_Type,Reconnaissance,Reconnaissance,True,PENDING_MANUAL_REVIEW
+EXACT_008,12470,12460,Scenario_Description,Attacker enumerates shared resources via SMB to plan lateral movement,Attacker enumerates shared resources via SMB to plan lateral movement,True,PENDING_MANUAL_REVIEW
+EXACT_009,12461,12471,Title,Tracing Lateral Movement via WMI Commands,Tracing Lateral Movement via WMI Commands,True,PENDING_MANUAL_REVIEW
+EXACT_009,12461,12471,Category,DFIR,DFIR,True,PENDING_MANUAL_REVIEW
+EXACT_009,12461,12471,Attack_Type,WMI-Based Lateral Movement,WMI-Based Lateral Movement,True,PENDING_MANUAL_REVIEW
+EXACT_009,12461,12471,Scenario_Description,Attacker uses WMI to execute commands remotely without file drops,Attacker uses WMI to execute commands remotely without file drops,True,PENDING_MANUAL_REVIEW
+EXACT_009,12471,12461,Title,Tracing Lateral Movement via WMI Commands,Tracing Lateral Movement via WMI Commands,True,PENDING_MANUAL_REVIEW
+EXACT_009,12471,12461,Category,DFIR,DFIR,True,PENDING_MANUAL_REVIEW
+EXACT_009,12471,12461,Attack_Type,WMI-Based Lateral Movement,WMI-Based Lateral Movement,True,PENDING_MANUAL_REVIEW
+EXACT_009,12471,12461,Scenario_Description,Attacker uses WMI to execute commands remotely without file drops,Attacker uses WMI to execute commands remotely without file drops,True,PENDING_MANUAL_REVIEW
+EXACT_010,2246,2249,Title,LLM Orchestrator Running as Root,LLM Orchestrator Running as Root,True,PENDING_MANUAL_REVIEW
+EXACT_010,2246,2249,Category,Cloud Security,Cloud Security,True,PENDING_MANUAL_REVIEW
+EXACT_010,2246,2249,Attack_Type,Privilege Escalation,Privilege Escalation,True,PENDING_MANUAL_REVIEW
+EXACT_010,2246,2249,Scenario_Description,"An AI orchestrator or LangChain/agent server is run with root/admin privileges. If any vulnerability is exploited, attacker gains full system control.","An AI orchestrator or LangChain/agent server is run with root/admin privileges. If any vulnerability is exploited, attacker gains full system control.",True,PENDING_MANUAL_REVIEW
+EXACT_010,2249,2246,Title,LLM Orchestrator Running as Root,LLM Orchestrator Running as Root,True,PENDING_MANUAL_REVIEW
+EXACT_010,2249,2246,Category,Cloud Security,Cloud Security,True,PENDING_MANUAL_REVIEW
+EXACT_010,2249,2246,Attack_Type,Privilege Escalation,Privilege Escalation,True,PENDING_MANUAL_REVIEW
+EXACT_010,2249,2246,Scenario_Description,"An AI orchestrator or LangChain/agent server is run with root/admin privileges. If any vulnerability is exploited, attacker gains full system control.","An AI orchestrator or LangChain/agent server is run with root/admin privileges. If any vulnerability is exploited, attacker gains full system control.",True,PENDING_MANUAL_REVIEW

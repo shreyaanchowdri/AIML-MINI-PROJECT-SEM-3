@@ -1,0 +1,229 @@
+Normalization_Candidate,Variant_Count,Total_Records,Original_Labels
+arxiv | mitre,4,7,"ArXiv, MITRE || Arxiv, MITRE || MITRE, ArXiv || MITRE, Arxiv"
+anthropic | openai | owasp,4,6,"Anthropic, OWASP, OpenAI || Anthropic, OpenAI, OWASP || OpenAI, Anthropic, OWASP || OpenAI, OWASP, Anthropic"
+real-world inspired,3,12,Real-World Inspired || Real-world Inspired || Real-world inspired
+mitre | research papers,3,9,"MITRE, Research Papers || Research Papers, MITRE || Research papers, MITRE"
+jwt.io | owasp,3,7,"OWASP, JWT.io || OWASP, jwt.io || jwt.io, OWASP"
+kali docs | mitre att&ck | owasp,3,7,"Kali Docs, OWASP, MITRE ATT&CK || MITRE ATT&CK, OWASP, Kali Docs || OWASP, MITRE ATT&CK, Kali Docs"
+npm docs,3,6,NPM Docs || npm Docs || npm docs
+bugcrowd | owasp,3,5,"Bugcrowd, OWASP || OWASP, BugCrowd || OWASP, Bugcrowd"
+mitre | owasp | sans,3,5,"OWASP, MITRE, SANS || OWASP, SANS, MITRE || SANS, OWASP, MITRE"
+cisco | mitre | owasp,3,3,"Cisco, OWASP, MITRE || MITRE, Cisco, OWASP || OWASP, Cisco, MITRE"
+cryptopals | owasp,3,3,"Cryptopals, OWASP || OWASP, CryptoPals || OWASP, Cryptopals"
+hacktricks | microsoft docs | mitre att&ck | red team notes,3,3,"MITRE ATT&CK, HackTricks, Microsoft Docs, Red Team Notes || MITRE ATT&CK, Microsoft Docs, HackTricks, Red Team Notes || MITRE ATT&CK, Microsoft Docs, Red Team Notes, HackTricks"
+mitre | owasp,2,384,"MITRE, OWASP || OWASP, MITRE"
+mitre att&ck | owasp,2,240,"MITRE ATT&CK, OWASP || OWASP, MITRE ATT&CK"
+research papers,2,63,Research Papers || Research papers
+owasp | sans,2,55,"OWASP, SANS || SANS, OWASP"
+owasp | portswigger,2,41,"OWASP, PortSwigger || PortSwigger, OWASP"
+langchain | owasp,2,38,"LangChain, OWASP || OWASP, LangChain"
+hackerone | owasp,2,33,"HackerOne, OWASP || OWASP, HackerOne"
+research,2,31,Research || research
+mitre | sans,2,27,"MITRE, SANS || SANS, MITRE"
+hackerone,2,25,HackerOne || hackerone
+mitre | red canary,2,20,"MITRE, Red Canary || Red Canary, MITRE"
+langchain docs | owasp,2,19,"LangChain Docs, OWASP || OWASP, LangChain Docs"
+anthropic | openai,2,17,"Anthropic, OpenAI || OpenAI, Anthropic"
+fireeye | mitre,2,16,"FireEye, MITRE || MITRE, FireEye"
+aws security | mitre att&ck,2,15,"AWS Security, MITRE ATT&CK || MITRE ATT&CK, AWS Security"
+cisa | mitre,2,15,"CISA, MITRE || MITRE, CISA"
+hacktricks | owasp,2,15,"HackTricks, OWASP || OWASP, HackTricks"
+exploitdb | mitre,2,14,"ExploitDB, MITRE || MITRE, ExploitDB"
+hashicorp docs,2,12,HashiCorp Docs || Hashicorp Docs
+mitre | red team notes,2,12,"MITRE, Red Team Notes || Red Team Notes, MITRE"
+nist | owasp,2,12,"NIST, OWASP || OWASP, NIST"
+anthropic | owasp,2,11,"Anthropic, OWASP || OWASP, Anthropic"
+hackerone reports,2,11,HackerOne Reports || HackerOne reports
+microsoft docs | mitre,2,11,"MITRE, Microsoft Docs || Microsoft Docs, MITRE"
+mitre | owasp ai top 10,2,11,"MITRE, OWASP AI Top 10 || OWASP AI Top 10, MITRE"
+owasp | portswigger labs,2,11,"OWASP, PortSwigger Labs || PortSwigger Labs, OWASP"
+bug bounty reports,2,10,Bug Bounty Reports || Bug bounty reports
+microsoft | mitre,2,10,"MITRE, Microsoft || Microsoft, MITRE"
+openai docs | owasp,2,9,"OWASP, OpenAI Docs || OpenAI Docs, OWASP"
+blackhat | owasp,2,8,"BlackHat, OWASP || OWASP, BlackHat"
+defcon | owasp,2,8,"DEFCON, OWASP || OWASP, DEFCON"
+github | owasp,2,8,"GitHub, OWASP || OWASP, GitHub"
+internal lab,2,8,Internal Lab || Internal lab
+research lab,2,8,Research Lab || Research lab
+anthropic red team | owasp,2,7,"Anthropic Red Team, OWASP || OWASP, Anthropic Red Team"
+cisa | owasp,2,7,"CISA, OWASP || OWASP, CISA"
+consensys | openzeppelin,2,7,"ConsenSys, OpenZeppelin || OpenZeppelin, ConsenSys"
+docker docs | owasp,2,7,"Docker Docs, OWASP || OWASP, Docker Docs"
+ethereum security best practices | mitre att&ck | owasp,2,7,"Ethereum Security Best Practices, OWASP, MITRE ATT&CK || OWASP, Ethereum Security Best Practices, MITRE ATT&CK"
+exploitdb | gtfobins,2,7,"ExploitDB, GTFOBins || GTFOBins, ExploitDB"
+gtfobins | owasp,2,7,"GTFOBins, OWASP || OWASP, GTFOBins"
+https://www.blackhat.com,2,7,https://www.blackhat.com || https://www.blackhat.com/
+mitre | red team labs,2,7,"MITRE, Red Team Labs || Red Team Labs, MITRE"
+openai red team | owasp,2,7,"OWASP, OpenAI Red Team || OpenAI Red Team, OWASP"
+academic research,2,6,Academic Research || Academic research
+anthropic | openai red team,2,6,"Anthropic, OpenAI Red Team || OpenAI Red Team, Anthropic"
+bugcrowd | hackerone,2,6,"Bugcrowd, HackerOne || HackerOne, Bugcrowd"
+hak5 | mitre,2,6,"Hak5, MITRE || MITRE, Hak5"
+malwarebytes labs,2,6,MalwareBytes Labs || Malwarebytes Labs
+mitre att&ck | sans,2,6,"MITRE ATT&CK, SANS || SANS, MITRE ATT&CK"
+mitre | nist,2,6,"MITRE, NIST || NIST, MITRE"
+mitre | offensive security,2,6,"MITRE, Offensive Security || Offensive Security, MITRE"
+real case,2,6,Real Case || Real case
+deepmind | openai,2,5,"DeepMind, OpenAI || OpenAI, DeepMind"
+docker docs | mitre,2,5,"Docker Docs, MITRE || MITRE, Docker Docs"
+gpt-4 red team | owasp,2,5,"GPT-4 Red Team, OWASP || OWASP, GPT-4 Red Team"
+gtfobins | mitre,2,5,"GTFOBins, MITRE || MITRE, GTFOBins"
+https://attack.mitre.org/techniques/t1543/003,2,5,https://attack.mitre.org/techniques/T1543/003 || https://attack.mitre.org/techniques/T1543/003/
+juice shop | owasp,2,5,"Juice Shop, OWASP || OWASP, Juice Shop"
+mitre atlas | owasp,2,5,"MITRE ATLAS, OWASP || OWASP, MITRE ATLAS"
+mitre | owasp ml top 10,2,5,"MITRE, OWASP ML Top 10 || OWASP ML Top 10, MITRE"
+mitre | sysinternals,2,5,"MITRE, Sysinternals || Sysinternals, MITRE"
+openzeppelin | solidity docs,2,5,"OpenZeppelin, Solidity Docs || Solidity Docs, OpenZeppelin"
+openzeppelin | trail of bits,2,5,"OpenZeppelin, Trail of Bits || Trail of Bits, OpenZeppelin"
+sans dfir poster,2,5,SANS DFIR Poster || SANS DFIR poster
+acunetix | mitre att&ck | owasp | portswigger web security academy,2,4,"OWASP, MITRE ATT&CK, Acunetix, PortSwigger Web Security Academy || OWASP, MITRE ATT&CK, PortSwigger Web Security Academy, Acunetix"
+bettercap docs | owasp,2,4,"Bettercap Docs, OWASP || OWASP, Bettercap Docs"
+def con car hacking village,2,4,DEF CON Car Hacking Village || DEF CON car hacking village
+empire docs | mitre,2,4,"Empire Docs, MITRE || MITRE, Empire Docs"
+flask docs | owasp,2,4,"Flask Docs, OWASP || OWASP, Flask Docs"
+google,2,4,Google || google
+hackerone reports | owasp,2,4,"HackerOne Reports, OWASP || OWASP, HackerOne Reports"
+hacktricks | mitre att&ck | red team field manual | windows internals,2,4,"MITRE ATT&CK, HackTricks, Red Team Field Manual, Windows Internals || MITRE ATT&CK, HackTricks, Windows Internals, Red Team Field Manual"
+https://aflplus.plus/docs,2,4,https://aflplus.plus/docs || https://aflplus.plus/docs/
+https://attack.mitre.org/techniques/t1189,2,4,https://attack.mitre.org/techniques/T1189 || https://attack.mitre.org/techniques/T1189/
+https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger,2,4,https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger || https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/
+https://honggfuzz.dev,2,4,https://honggfuzz.dev || https://honggfuzz.dev/
+ics labs,2,4,ICS Labs || ICS labs
+internal testing,2,4,Internal Testing || Internal testing
+lolbas project | mitre,2,4,"LOLBAS Project, MITRE || MITRE, LOLBAS Project"
+malwarebytes blog,2,4,MalwareBytes Blog || Malwarebytes Blog
+microsoft docs | owasp,2,4,"Microsoft Docs, OWASP || OWASP, Microsoft Docs"
+mitre att&ck | red teams,2,4,"MITRE ATT&CK, Red Teams || Red Teams, MITRE ATT&CK"
+mitre | paperswithcode,2,4,"MITRE, PapersWithCode || PapersWithCode, MITRE"
+mitre | specterops,2,4,"MITRE, SpecterOps || SpecterOps, MITRE"
+red team labs,2,4,Red Team Labs || Red team labs
+red team sim,2,4,Red Team Sim || Red team sim
+research blogs,2,4,Research Blogs || Research blogs
+academic papers,2,3,Academic Papers || Academic papers
+autogen | langchain,2,3,"AutoGen, LangChain || LangChain, AutoGen"
+autogpt | langchain,2,3,"AutoGPT, LangChain || LangChain, AutoGPT"
+automotive labs,2,3,Automotive Labs || Automotive labs
+bugcrowd reports,2,3,BugCrowd Reports || Bugcrowd Reports
+cert | mitre,2,3,"CERT, MITRE || MITRE, CERT"
+cert | owasp,2,3,"CERT, OWASP || OWASP, CERT"
+chainabuse | owasp,2,3,"Chainabuse, OWASP || OWASP, Chainabuse"
+cisco docs | mitre att&ck,2,3,"Cisco Docs, MITRE ATT&CK || MITRE ATT&CK, Cisco Docs"
+consensys | trail of bits,2,3,"ConsenSys, Trail of Bits || Trail of Bits, ConsenSys"
+crowdstrike blog,2,3,CrowdStrike Blog || Crowdstrike Blog
+deepeval labs | owasp,2,3,"DeepEval Labs, OWASP || OWASP, DeepEval Labs"
+deepmind | owasp,2,3,"DeepMind, OWASP || OWASP, DeepMind"
+defcon car hacking village,2,3,DEFCON Car Hacking Village || DEFCON car hacking village
+defcon | mitre,2,3,"DEFCON, MITRE || MITRE, DEFCON"
+ethereum.org | owasp,2,3,"Ethereum.org, OWASP || OWASP, Ethereum.org"
+github | hackerone,2,3,"GitHub, HackerOne || HackerOne, GitHub"
+graphqlmap | owasp,2,3,"OWASP, GraphQLmap || OWASP, graphqlmap"
+gtfobins | hacktricks,2,3,"GTFOBins, HackTricks || HackTricks, GTFOBins"
+https://attack.mitre.org/techniques/t1539,2,3,https://attack.mitre.org/techniques/T1539 || https://attack.mitre.org/techniques/T1539/
+hugging face | mitre,2,3,"Hugging Face, MITRE || MITRE, Hugging Face"
+internal research,2,3,Internal Research || Internal research
+jfrog | snyk,2,3,"JFrog, Snyk || Snyk, JFrog"
+jwt.io | portswigger,2,3,"JWT.io, PortSwigger || jwt.io, PortSwigger"
+lab scenario,2,3,Lab Scenario || Lab scenario
+lab test,2,3,Lab Test || Lab test
+langchain | openai,2,3,"LangChain, OpenAI || OpenAI, LangChain"
+langchain | openai docs,2,3,"LangChain, OpenAI Docs || OpenAI Docs, LangChain"
+linkedin security | mitre,2,3,"LinkedIn Security, MITRE || MITRE, LinkedIn Security"
+llm red team | owasp,2,3,"LLM Red Team, OWASP || OWASP, LLM Red Team"
+metamask docs | owasp,2,3,"Metamask Docs, OWASP || OWASP, MetaMask Docs"
+microsoft docs | sans,2,3,"Microsoft Docs, SANS || SANS, Microsoft Docs"
+microsoft | owasp,2,3,"Microsoft, OWASP || OWASP, Microsoft"
+mitre | openai,2,3,"MITRE, OpenAI || OpenAI, MITRE"
+mitre | owasp mobile,2,3,"MITRE, OWASP Mobile || OWASP Mobile, MITRE"
+mitre | owasp top 10,2,3,"MITRE, OWASP Top 10 || OWASP Top 10, MITRE"
+mitre | owasp | snyk,2,3,"Snyk, MITRE, OWASP || Snyk, OWASP, MITRE"
+mitre | rapid7,2,3,"MITRE, Rapid7 || Rapid7, MITRE"
+nist ai rmf | owasp,2,3,"NIST AI RMF, OWASP || OWASP, NIST AI RMF"
+openzeppelin | owasp,2,3,"OWASP, OpenZeppelin || OpenZeppelin, OWASP"
+ot red team,2,3,OT Red Team || OT red team
+owasp | python docs,2,3,"OWASP, Python Docs || Python Docs, OWASP"
+owasp | red team notes,2,3,"OWASP, Red Team Notes || Red Team Notes, OWASP"
+owasp | tensorflow docs,2,3,"OWASP, TensorFlow Docs || TensorFlow Docs, OWASP"
+pypi research,2,3,PyPI Research || PyPI research
+reverse engineering forums,2,3,Reverse Engineering Forums || Reverse engineering forums
+security conference demos,2,3,Security Conference Demos || Security conference demos
+aircrack-ng docs | owasp,2,2,"OWASP, Aircrack-ng Docs || aircrack-ng Docs, OWASP"
+anthropic | langchain docs,2,2,"Anthropic, LangChain Docs || LangChain Docs, Anthropic"
+anthropic | mitre | openai,2,2,"Anthropic, OpenAI, MITRE || OpenAI, Anthropic, MITRE"
+apache docs | owasp,2,2,"Apache Docs, OWASP || OWASP, Apache Docs"
+arxiv | mitre | openai,2,2,"OpenAI, Arxiv, MITRE || arXiv, OpenAI, MITRE"
+arxiv | mlsec,2,2,"Arxiv, MLSEC || MLSec, ArXiv"
+arxiv | nips,2,2,"Arxiv, NIPS || NIPS, ArXiv"
+autosec papers,2,2,AutoSec Papers || AutoSec papers
+aws docs | hackerone,2,2,"AWS Docs, HackerOne || HackerOne, AWS Docs"
+blackhat | mitre,2,2,"BlackHat, MITRE || MITRE, BlackHat"
+bubblemaps | rugdoc,2,2,"RugDoc, Bubblemaps || Rugdoc, Bubblemaps"
+bug bounty,2,2,Bug Bounty || Bug bounty
+ccc | mitre,2,2,"CCC, MITRE || MITRE, CCC"
+ccc | owasp,2,2,"CCC, OWASP || OWASP, CCC"
+cisa | mitre | owasp,2,2,"MITRE, CISA, OWASP || MITRE, OWASP, CISA"
+cloudflare | mitre,2,2,"Cloudflare, MITRE || MITRE, Cloudflare"
+cryptanalysis labs | nist,2,2,"Cryptanalysis Labs, NIST || NIST, Cryptanalysis Labs"
+crypto101 | owasp,2,2,"Crypto101, OWASP || OWASP, Crypto101"
+cve databases | mitre att&ck,2,2,"CVE Databases, MITRE ATT&CK || MITRE ATT&CK, CVE Databases"
+cvpr | mitre | owasp,2,2,"CVPR, MITRE, OWASP || MITRE, OWASP, CVPR"
+deepmind | neurips | openai,2,2,"DeepMind, OpenAI, NeurIPS || OpenAI, DeepMind, NeurIPS"
+def con ai | owasp,2,2,"DEF CON AI, OWASP || OWASP, DEF CON AI"
+defcon iot village,2,2,DEFCON IoT Village || Defcon IoT Village
+docker docs | sysdig,2,2,"Docker Docs, Sysdig || Sysdig, Docker Docs"
+dockerhub | github,2,2,"DockerHub, GitHub || dockerhub, github"
+educational case,2,2,Educational Case || Educational case
+ethereum docs | owasp,2,2,"Ethereum Docs, OWASP || OWASP, Ethereum Docs"
+exploit-db | owasp,2,2,"Exploit-DB, OWASP || OWASP, Exploit-DB"
+field lab,2,2,Field Lab || Field lab
+github docs | hackerone,2,2,"GitHub Docs, HackerOne || HackerOne, GitHub Docs"
+github docs | slack docs,2,2,"GitHub Docs, Slack Docs || Slack Docs, GitHub Docs"
+github docs | stripe docs,2,2,"GitHub Docs, Stripe Docs || Stripe Docs, GitHub Docs"
+github issues | owasp,2,2,"GitHub Issues, OWASP || OWASP, GitHub Issues"
+github pocs,2,2,GitHub POCs || GitHub PoCs
+github | research,2,2,"GitHub, Research || Research, GitHub"
+google ai | ml privacy papers,2,2,"Google AI, ML Privacy Papers || ML Privacy Papers, Google AI"
+google research | mitre,2,2,"Google Research, MITRE || MITRE, Google Research"
+gtfobins | hacktricks | linux man pages | mitre att&ck,2,2,"HackTricks, Linux Man Pages, MITRE ATT&CK, GTFOBins || MITRE ATT&CK, HackTricks, Linux man pages, GTFOBins"
+gtfobins | mitre att&ck,2,2,"GTFOBins, MITRE ATT&CK || MITRE ATT&CK, GTFOBins"
+gtfobins | redhat,2,2,"GTFOBins, RedHat || RedHat, GTFOBins"
+hacker101 | owasp,2,2,"Hacker101, OWASP || OWASP, Hacker101"
+hacktricks | mitre att&ck | owasp | red team notes,2,2,"MITRE ATT&CK, OWASP, HackTricks, Red Team Notes || MITRE ATT&CK, Red Team Notes, OWASP, HackTricks"
+hacktricks | red team notes | sans | tryhackme,2,2,"TryHackMe, HackTricks, Red Team Notes, SANS || TryHackMe, HackTricks, SANS, Red Team Notes"
+hak5 docs | mitre,2,2,"Hak5 Docs, MITRE || MITRE, Hak5 Docs"
+haveibeenpwned | owasp,2,2,"HaveIBeenPwned, OWASP || OWASP, HaveIBeenPwned"
+https://aflplus.plus/docs/afl-cmin,2,2,https://aflplus.plus/docs/afl-cmin || https://aflplus.plus/docs/afl-cmin/
+https://attack.mitre.org/techniques/t1040,2,2,https://attack.mitre.org/techniques/T1040 || https://attack.mitre.org/techniques/T1040/
+https://attack.mitre.org/techniques/t1078/004,2,2,https://attack.mitre.org/techniques/T1078/004 || https://attack.mitre.org/techniques/T1078/004/
+https://attack.mitre.org/techniques/t1110/001,2,2,https://attack.mitre.org/techniques/T1110/001 || https://attack.mitre.org/techniques/T1110/001/
+https://opengarages.org,2,2,https://openGarages.org || https://opengarages.org
+https://sourceware.org/gdb,2,2,https://sourceware.org/gdb || https://sourceware.org/gdb/
+huggingface | openai,2,2,"HuggingFace, OpenAI || OpenAI, HuggingFace"
+huggingface | paperswithcode,2,2,"HuggingFace, PapersWithCode || HuggingFace, Paperswithcode"
+ics testbeds,2,2,ICS Testbeds || ICS testbeds
+impacket | mitre,2,2,"Impacket, MITRE || MITRE, Impacket"
+internal test,2,2,Internal Test || Internal test
+jeep hack demo,2,2,Jeep Hack Demo || Jeep Hack demo
+jwt.io docs | owasp,2,2,"OWASP, JWT.io Docs || OWASP, jwt.io Docs"
+jwt.io | owasp jwt guide,2,2,"OWASP JWT Guide, jwt.io || jwt.io, OWASP JWT Guide"
+lab-based,2,2,Lab-Based || Lab-based
+langchain docs | openai forum,2,2,"LangChain Docs, OpenAI Forum || OpenAI Forum, LangChain Docs"
+langchain docs | owasp ai,2,2,"LangChain Docs, OWASP AI || OWASP AI, LangChain Docs"
+langchain github | owasp,2,2,"LangChain GitHub, OWASP || OWASP, LangChain GitHub"
+langchain | owasp | sans,2,2,"OWASP, LangChain, SANS || OWASP, SANS, LangChain"
+mastering bitcoin | mitre,2,2,"MITRE, Mastering Bitcoin || Mastering Bitcoin, MITRE"
+mitre att&ck | owasp ai,2,2,"MITRE ATT&CK, OWASP AI || OWASP AI, MITRE ATT&CK"
+mitre att&ck | owasp m10,2,2,"MITRE ATT&CK, OWASP M10 || OWASP M10, MITRE ATT&CK"
+mitre att&ck | owasp ml top 10,2,2,"MITRE ATT&CK, OWASP ML Top 10 || OWASP ML Top 10, MITRE ATT&CK"
+mitre | palo alto,2,2,"MITRE, Palo Alto || Palo Alto, MITRE"
+mitre | tensorflow docs,2,2,"MITRE, TensorFlow Docs || TensorFlow Docs, MITRE"
+mitre | windows docs,2,2,"MITRE, Windows Docs || Windows Docs, MITRE"
+mozilla add-on team,2,2,Mozilla Add-On Team || Mozilla Add-on Team
+obfuscator.io,2,2,Obfuscator.io || obfuscator.io
+openai | owasp llm top 10,2,2,"OWASP LLM Top 10, OpenAI || OpenAI, OWASP LLM Top 10"
+owasp | redis docs,2,2,"OWASP, Redis Docs || Redis Docs, OWASP"
+owasp | rfc 7231,2,2,"OWASP, RFC 7231 || RFC 7231, OWASP"
+physical security lab,2,2,Physical Security Lab || Physical security lab
+real attack,2,2,Real Attack || Real attack
+real-world malware case,2,2,Real-World Malware Case || Real-world malware case
+real-world research,2,2,Real-World Research || Real-world research
+reverse engineering blogs,2,2,Reverse Engineering Blogs || Reverse engineering blogs

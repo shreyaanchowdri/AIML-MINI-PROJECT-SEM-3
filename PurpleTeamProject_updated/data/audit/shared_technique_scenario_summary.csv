@@ -1,0 +1,8 @@
+Technique_ID,Primary_Record_Count,Secondary_Event_Count,Primary_Category_Count,Primary_Attack_Type_Count,Primary_Scenario_Count
+T1021,31,1454,14,29,29
+T1059,239,1435,25,213,234
+T1071,73,1417,23,67,69
+T1133,27,1401,11,26,26
+T1190,196,1443,31,171,191
+T1486,51,1429,12,39,50
+T1566,69,1421,16,63,68

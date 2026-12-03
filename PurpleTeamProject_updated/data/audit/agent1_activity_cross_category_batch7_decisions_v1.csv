@@ -1,0 +1,31 @@
+Attack_Type,Proposed_Activity_Class,Decision_Type,Human_Approval,Training_Eligibility,Review_Basis
+Server-Side Request Forgery (SSRF),OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Representative scenarios consistently describe SSRF exploitation.
+Use-After-Free,SECURITY_RESEARCH_AND_VULNERABILITY_DISCOVERY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,"Samples focus on crash analysis, fuzzing, and memory-safety vulnerability identification."
+Power Side-Channel,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Samples describe extracting cryptographic secrets through power measurements.
+Type Confusion,SECURITY_RESEARCH_AND_VULNERABILITY_DISCOVERY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Samples focus on fuzzing and identifying type-confusion vulnerabilities.
+Registry Abuse,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Samples describe persistence through Windows registry modification.
+Stack Overflow,SECURITY_RESEARCH_AND_VULNERABILITY_DISCOVERY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Samples focus on crash triage and vulnerability classification.
+window.opener Abuse,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Samples consistently describe browser tab manipulation for phishing.
+CAN Bus Injection,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Samples describe replay or injection of vehicle-control messages.
+Denial of Service (DoS),OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Samples describe resource exhaustion and service disruption.
+Firmware Tampering,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Samples describe unauthorized firmware modification and persistence.
+Memory Dump,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Samples describe extracting device memory or stored secrets through physical access.
+Network Protocol Fuzzing,SECURITY_RESEARCH_AND_VULNERABILITY_DISCOVERY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Samples describe controlled protocol fuzzing in research environments.
+Null Pointer Dereference,SECURITY_RESEARCH_AND_VULNERABILITY_DISCOVERY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Samples focus on reproducing and analyzing null-pointer crashes.
+Power Fault Injection,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Samples describe deliberate physical fault injection to bypass security checks.
+Registry Poisoning,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Samples describe malicious container image or registry manipulation.
+Thermal Side-Channel,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Samples describe inferring sensitive information from thermal emissions.
+Acoustic Side-Channel Attack,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Samples describe acoustic information leakage and cryptanalysis.
+Argument-Based Fuzzing,SECURITY_RESEARCH_AND_VULNERABILITY_DISCOVERY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Samples describe fuzzing command-line argument parsers.
+Data Poisoning,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Samples describe malicious data or pipeline manipulation.
+Firmware Downgrade,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Samples describe unauthorized rollback to vulnerable firmware or cryptographic configurations.
+Firmware Downgrade Attack,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Samples consistently describe firmware rollback exploitation.
+Fleet Monitoring,DEFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Samples describe centralized telemetry monitoring and threat detection.
+HID Injection,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Samples describe malicious HID device or keyboard input injection.
+Identity Spoofing,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Samples describe impersonating legitimate network or industrial identities.
+Initial Access,PENDING_CONTEXT_VALIDATION,MIXED_REQUIRES_DECOMPOSITION,PENDING,NOT_APPROVED,"Samples include attack simulation, initial compromise, and forensic reconstruction."
+Log Tampering,PENDING_CONTEXT_VALIDATION,MIXED_REQUIRES_DECOMPOSITION,PENDING,NOT_APPROVED,"Samples include offensive log deletion, log injection, and defensive integrity preservation."
+Misconfigured Logging,SUPPORTING_OR_UNDETERMINED_ACTIVITY,CONTEXT_VALIDATION_REQUIRED,PENDING,NOT_APPROVED,"Samples describe configuration weaknesses and credential exposure, not one clear actor activity."
+Obfuscation,PENDING_CONTEXT_VALIDATION,MIXED_REQUIRES_DECOMPOSITION,PENDING,NOT_APPROVED,"Samples include insider encoding, attacker evasion, and defensive malware detection."
+Optical Fault Injection,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Samples describe deliberate laser-induced physical fault injection.
+Optical Side-Channel,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Samples describe extracting information from optical emissions or leakage.

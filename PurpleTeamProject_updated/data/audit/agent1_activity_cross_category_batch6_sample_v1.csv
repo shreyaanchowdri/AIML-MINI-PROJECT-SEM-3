@@ -1,0 +1,61 @@
+Attack_Type,Label_Record_Count,Original_Category_Count,ID,Original_Category,Title,Scenario_Description
+API Abuse,8,7,10004,Blue Team,Detect Credential Stuffing via OAuth Consent Reuse,Attacker reuses stolen consent tokens across multiple tenants
+API Abuse,8,7,10771,Virtualization & Container Security → Defensive Evasion & Persistence → 🛡️ Evading Container Security Tools,Exploiting Unsecured kubelet API for File Access,Access pod/container files via open Kubelet read-only API
+Social Engineering,7,7,10002,Blue Team,Alert on Sudden Surge of Calendar Sharing Invites,Mass calendar invites sent with embedded phishing or scam links
+Social Engineering,7,7,11749,Supply Chain Attacks → Dependency Confusion,Fake GitHub Repo Hosting Lookalike Package Linked in README,"A malicious GitHub repo mimics a legitimate one, but links to an attacker-controlled package in the README, tricking developers into pip install or npm install."
+Supply Chain Attack,7,6,10719,Virtualization & Container Security → Defensive Evasion & Persistence → 🛡️ Evading Container Security Tools,Failure to Validate Image Signatures,Unsigned images from registry could be replaced or tampered
+Supply Chain Attack,7,6,13752,Satellite & Space Infrastructure Security,Malware-Laced Firmware in Uplink Controller,Tampered firmware update pre-installed in a third-party uplink controller.
+Authentication Bypass,8,5,13389,Automotive / Cyber-Physical Systems → Wireless Communication Attacks,Bluetooth Pairing Attack via Forced PIN Reuse,Force IVI systems to re-pair with known PINs or reuse previously paired credentials.
+Authentication Bypass,8,5,2225,Cloud Security,Default Passwords in LangChain Plugins,"Some LangChain tools and plugins ship with default credentials (e.g., “admin:admin”) that are never changed, letting attackers log in and misuse internal tools."
+Browser Extension Abuse,6,5,11347,Browser Security → Cookie Theft & Session Hijacking,JWT Theft via Malicious Extension Injecting Content Script,Extension silently reads tokens from localStorage or sessionStorage in background
+Browser Extension Abuse,6,5,11381,Browser Security → Cookie Theft & Session Hijacking,JWT Theft via Compromised Browser Plugin Sync,"Plugin syncs data to cloud without encryption, exposing tokens"
+Protocol Abuse,6,5,13276,Automotive / Cyber-Physical Systems,UDS 0x27 Access Attempt,Try accessing secure ECU functions using UDS SecurityAccess (0x27)
+Protocol Abuse,6,5,13285,Automotive / Cyber-Physical Systems,Custom Diagnostic Session Creation,Create undocumented diagnostic session types to access restricted ECU functionality.
+SIM Swap,8,4,13381,Automotive / Cyber-Physical Systems → Wireless Communication Attacks,LTE SIM Swap Attack on Vehicle,Attacker fraudulently ports telematics SIM to gain control of backend-connected vehicle.
+SIM Swap,8,4,13482,Automotive / Cyber-Physical Systems → Firmware Over-The-Air (FOTA) Abuse,FOTA Abuse Using SIM Swap Attack,"Replace SIM tied to vehicle, register rogue OTA service."
+Sandbox Escape,5,4,12979,Zero-Day Research / Fuzzing → Exploit Development,Crafting a Sandbox Escape via Type Confusion,Bug hunter targets a browser sandbox and uses type confusion for escape.
+Sandbox Escape,5,4,13000,Zero-Day Research / Fuzzing → Exploit Development,Sandbox Escape via COM Object Abuse,Attacker uses vulnerable COM object to execute outside browser sandbox.
+Supply Chain Compromise,5,4,13420,Automotive / Cyber-Physical Systems → Wireless Communication Attacks,Malicious Bluetooth Firmware Update,Attacker delivers malicious Bluetooth firmware to IVI system via OTA or USB update.
+Supply Chain Compromise,5,4,13494,Automotive / CPS → Firmware Over-The-Air (FOTA) Abuse,Injecting Malicious Bootloader via FOTA Proxy,Adversary intercepts FOTA and replaces bootloader firmware with backdoored version to persist across updates.
+Command Injection,4,4,12978,Zero-Day Research / Fuzzing → Exploit Development,Exploit Using Argument Injection in Web Server,"Exploiter fuzzes CGI scripts, discovers argument injection leading to remote shell."
+Command Injection,4,4,13536,Automotive / Cyber-Physical Systems → Vehicle Control Manipulation,Emergency Brake Activation,Force emergency brake application by faking obstacle detection
+Credential Exposure,4,4,10136,DevSecOps & CI/CD Security,AWS Key Exposed in Public GitHub Repository,Developer accidentally commits AWS credentials to a public repo.
+Credential Exposure,4,4,2239,Cloud Security,Hardcoded Admin Credentials in Localhost Agent,Developer embeds admin username and password directly in source code or config → attacker accesses via logs or reverse.
+Firmware Exploit,4,4,13257,Automotive / Cyber-Physical Systems,OTA Exploit via Manufacturer API,Poorly secured OTA API abused to push malicious firmware remotely.
+Firmware Exploit,4,4,13403,Automotive / Cyber-Physical Systems → Wireless Communication Attacks,V2X Firmware Downgrade,Force a downgrade of V2X firmware to a known vulnerable version via OTA.
+Remote Code Execution,4,4,12998,Zero-Day Research / Fuzzing → Exploit Development,PoC for SMBv3 RCE,Attacker creates minimal SMB packet triggering RCE in vulnerable SMBv3 server.
+Remote Code Execution,4,4,13418,Automotive / Cyber-Physical Systems → Wireless Communication Attacks,BlueBorne Attack on Head Unit,Adversary exploits Bluetooth stack flaw to gain code execution on the IVI system.
+Denial of Service,4,4,10055,Blue Team,Detect DNS Request Floods for Denial of Service,Attackers generate large volumes of DNS queries to overwhelm DNS servers
+Denial of Service,4,4,13397,Automotive / Cyber-Physical Systems → Wireless Communication Attacks,Bluetooth L2CAP Flood,Send malformed L2CAP frames over Bluetooth Classic to crash IVI system.
+Passive Recon,4,4,10029,Blue Team,Alert on Frequent Use of kubectl Logs for Passive Recon,Adversary continuously fetches logs from multiple pods to map app behavior
+Passive Recon,4,4,5645,IoT / Embedded Devices,BLE Long Range Scan Surveillance,Using high-gain antennas to scan BLE advertisements from distant locations for tracking.
+Local Privilege Escalation,7,3,10702,Virtualization & Container Security → Defensive Evasion & Persistence → 🛡️ Evading Container Security Tools,Shared Docker Group Grants Root Privileges,User in docker group can control daemon and escalate to root
+Local Privilege Escalation,7,3,2485,Operating System Exploits,Misordered Auth Flow,"Application performs sensitive action (like opening a root-only file) before checking the UID of the user, allowing an attacker to access protected resources."
+Integer Overflow,6,3,12870,Zero-Day Research / Fuzzing → Reverse Engineering the Binary,Debugging Integer Overflow in Argument Parser,"Argument parser accepts extremely large value, causing logic error in loop control"
+Integer Overflow,6,3,12909,Zero-Day Research / Fuzzing → Vulnerability Classification,Integer Overflow in File Decompression Utility,Crashes in a decompression tool caused by malformed archive headers with large values.
+Wireless Recon,5,3,5292,SCADA/ICS,Zigbee Hidden Endpoint Enumeration,Attacker uncovers hidden endpoints and unsupported clusters by brute forcing cluster IDs.
+Wireless Recon,5,3,5300,SCADA/ICS,Zigbee Hidden OTA Firmware Endpoint Enumeration,Attacker scans for OTA update clusters and endpoints to identify firmware update paths for later abuse.
+Race Condition,5,3,12843,Zero-Day Research / Fuzzing,Reproduce Race Condition Triggered by Fuzzer,Fuzzing identified a race condition; reproduced and analyzed in debugger
+Race Condition,5,3,12911,Zero-Day Research / Fuzzing → Vulnerability Classification,Race Condition in File Encryption Tool,Tool crashes during simultaneous access by multiple threads.
+Session Hijack,4,3,5663,IoT / Embedded Devices,Session Hijacking via Poor Token Handling,A cloud API uses predictable or static session tokens that attackers can reuse to impersonate legitimate users.
+Session Hijack,4,3,6372,Insider Threat,Stealing OAuth Tokens via Browser Sync,Insider uses browser sync to steal OAuth tokens from a shared browser profile.
+Denial-of-Service,4,3,13201,Automotive / Cyber-Physical Systems → CAN Bus Injection,Continuous CAN Flooding Attack,Flooding the CAN bus with junk data to overload ECU processors and slow communication.
+Denial-of-Service,4,3,13211,Automotive / Cyber-Physical Systems → CAN Bus Injection,Continuous CAN Flooding Attack,Flooding the CAN bus with junk data to overload ECU processors and slow communication.
+Reverse Engineering,4,3,13266,Automotive / CPS,Static Analysis of Extracted Firmware in Ghidra,Reverse engineer dumped ECU firmware using Ghidra to find vulnerabilities
+Reverse Engineering,4,3,13273,Automotive / CPS,Extracting Symbol Information from Debug Builds,Attacker finds debug firmware image containing symbol info that helps reverse engineering
+LIDAR Spoofing,4,3,13337,Automotive / Cyber-Physical Systems,Custom LIDAR Spoofer Using IR LED,Emit fake LIDAR reflections using IR LEDs to simulate objects
+LIDAR Spoofing,4,3,13346,Automotive / CPS → Sensor Spoofing & Physical Layer Attacks,LIDAR Spoofing with Reflective Objects,An attacker uses reflective material to simulate non-existent vehicles or obstacles in front of the car.
+Radar Spoofing,4,3,13338,Automotive / Cyber-Physical Systems,Radar Ghost Injection,Trick vehicle radar into detecting a ghost object (car)
+Radar Spoofing,4,3,13348,Automotive / CPS → Sensor Spoofing & Physical Layer Attacks,Radar Spoofing with RF Reflections,An attacker manipulates radar signals using reflectors to simulate moving vehicles.
+Session Hijacking,3,3,3022,Web Application Security,Session Fixation,"The attacker sets or sends a predefined session ID, and forces the victim to use it, so attacker can hijack the session after login."
+Session Hijacking,3,3,5703,IoT / Embedded Devices,Token Reuse Across Sessions Due to Missing Expiry Checks,"The cloud API accepts long-expired tokens, enabling old session hijacks."
+Scripting Abuse,3,3,12216,DFIR,Anomalous PowerShell Timeline Activity Detection,Detects attacker use of PowerShell via abnormal usage patterns in timeline
+Scripting Abuse,3,3,5185,SCADA/ICS,Exploit of PLC Script Execution Environment,PLC allows custom scripts in Python/Lua for advanced control. Attacker uploads malicious script via exposed file share.
+Data Tampering,3,3,5317,SCADA/ICS,OPC UA Node Injection Attack,Injecting a new unauthorized variable (Node) into the OPC UA server address space to trick operators.
+Data Tampering,3,3,5706,IoT / Embedded Devices,GraphQL Mutation Allows Bulk Data Injection,An insecure mutation lets attackers inject multiple records in a single unauthenticated GraphQL call.
+Downgrade Attack,3,3,13495,Automotive / CPS → Firmware Over-The-Air (FOTA) Abuse,Downgrade-to-Exploit on Infotainment System via OTA,Attacker forces OTA system to install older version of infotainment firmware with known RCE flaw.
+Downgrade Attack,3,3,5648,IoT / Embedded Devices,Zigbee Device Firmware Downgrade,Push an older vulnerable firmware to a Zigbee device that accepts unsigned updates.
+Remote Command Execution,3,3,10108,Blue Team,WinRM Remote Execution and Script Transfer,Emulate attacker abuse of WinRM for executing PowerShell scripts remotely
+Remote Command Execution,3,3,5661,IoT / Embedded Devices,Cloud Command Injection via Insecure API Parameter,"A smart thermostat’s cloud API fails to sanitize command input, enabling attackers to inject system-level commands."
+Cache Poisoning,3,3,10838,Virtualization & Container Security → Defensive Evasion & Persistence → 🛡️ Evading Container Security Tools,GitHub Actions Cache Used for Secret Replay,An attacker uploads an artifact with sensitive tokens to GitHub cache and reuses it across builds.
+Cache Poisoning,3,3,11742,Supply Chain Attacks → Dependency Confusion,Injected Malicious Package via GitHub Actions Cache Poisoning,"A malicious package is injected by manipulating GitHub Actions’ caching mechanism, allowing compromised package versions to persist across workflows and be reused inadvertently."

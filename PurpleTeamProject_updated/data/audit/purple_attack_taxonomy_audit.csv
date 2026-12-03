@@ -1,0 +1,8 @@
+Technique_ID,Dataset_Category,Official_Tactics,Assessment,Record_Count
+T1021,Lateral Movement,Lateral Movement,VALID_TACTIC,1454
+T1059,Execution,Execution,VALID_TACTIC,1435
+T1071,Command and Control,Command and Control,VALID_TACTIC,1417
+T1133,Persistence,Initial Access; Persistence,VALID_TACTIC,1401
+T1190,Initial Access,Initial Access,VALID_TACTIC,1443
+T1486,Impact,Impact,VALID_TACTIC,1429
+T1566,Phishing,Initial Access,TAXONOMY_MISMATCH,1421

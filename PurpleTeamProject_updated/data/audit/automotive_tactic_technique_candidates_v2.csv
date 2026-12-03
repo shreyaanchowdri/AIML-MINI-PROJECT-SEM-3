@@ -1,0 +1,116 @@
+Record_ID,Scenario_Title,Original_Tactic,Candidate_Rank,Candidate_Technique_ID,Candidate_Technique_Name,Source_Catalogue,Lexical_Similarity,Review_Status
+13114,Physical OBD-II Port Sniffing,TA0001: Initial Access,1,T1509,Non-Standard Port,Mobile,0.053,UNVERIFIED_CANDIDATE
+13114,Physical OBD-II Port Sniffing,TA0001: Initial Access,2,T1458,Replication Through Removable Media,Mobile,0.0481,UNVERIFIED_CANDIDATE
+13114,Physical OBD-II Port Sniffing,TA0001: Initial Access,3,T0842,Network Sniffing,ICS,0.0459,UNVERIFIED_CANDIDATE
+13114,Physical OBD-II Port Sniffing,TA0001: Initial Access,4,T0887,Wireless Sniffing,ICS,0.0446,UNVERIFIED_CANDIDATE
+13114,Physical OBD-II Port Sniffing,TA0001: Initial Access,5,T1040,Network Sniffing,Enterprise,0.0406,UNVERIFIED_CANDIDATE
+13134,Exploiting OBD-II Firmware Update Routine,TA0001: Initial Access,1,T1693.001,System Firmware,ICS,0.1234,UNVERIFIED_CANDIDATE
+13134,Exploiting OBD-II Firmware Update Routine,TA0001: Initial Access,2,T0800,Activate Firmware Update Mode,ICS,0.1172,UNVERIFIED_CANDIDATE
+13134,Exploiting OBD-II Firmware Update Routine,TA0001: Initial Access,3,T1693,Modify Firmware,ICS,0.0763,UNVERIFIED_CANDIDATE
+13134,Exploiting OBD-II Firmware Update Routine,TA0001: Initial Access,4,T1542.001,System Firmware,Enterprise,0.0682,UNVERIFIED_CANDIDATE
+13134,Exploiting OBD-II Firmware Update Routine,TA0001: Initial Access,5,T1542.002,Component Firmware,Enterprise,0.0663,UNVERIFIED_CANDIDATE
+13136,Gaining Telematics Root Shell via Serial UART,TA0001: Initial Access,1,T1695.001,Serial COM,ICS,0.0644,UNVERIFIED_CANDIDATE
+13136,Gaining Telematics Root Shell via Serial UART,TA0001: Initial Access,2,T1021.008,Direct Cloud VM Connections,Enterprise,0.042,UNVERIFIED_CANDIDATE
+13136,Gaining Telematics Root Shell via Serial UART,TA0001: Initial Access,3,T1546.004,Unix Shell Configuration Modification,Enterprise,0.0327,UNVERIFIED_CANDIDATE
+13136,Gaining Telematics Root Shell via Serial UART,TA0001: Initial Access,4,T1623.001,Unix Shell,Mobile,0.0319,UNVERIFIED_CANDIDATE
+13136,Gaining Telematics Root Shell via Serial UART,TA0001: Initial Access,5,T1509,Non-Standard Port,Mobile,0.0298,UNVERIFIED_CANDIDATE
+13144,Exploiting Head Unit Browser,TA0001: Initial Access,1,T1203,Exploitation for Client Execution,Enterprise,0.069,UNVERIFIED_CANDIDATE
+13144,Exploiting Head Unit Browser,TA0001: Initial Access,2,T1456,Drive-By Compromise,Mobile,0.0543,UNVERIFIED_CANDIDATE
+13144,Exploiting Head Unit Browser,TA0001: Initial Access,3,T1185,Browser Session Hijacking,Enterprise,0.0513,UNVERIFIED_CANDIDATE
+13144,Exploiting Head Unit Browser,TA0001: Initial Access,4,T1189,Drive-by Compromise,Enterprise,0.0502,UNVERIFIED_CANDIDATE
+13144,Exploiting Head Unit Browser,TA0001: Initial Access,5,T1588.006,Vulnerabilities,Enterprise,0.0425,UNVERIFIED_CANDIDATE
+13145,Abuse of Diagnostic Firmware Upload,TA0005: Defense Evasion,1,T1693.001,System Firmware,ICS,0.0909,UNVERIFIED_CANDIDATE
+13145,Abuse of Diagnostic Firmware Upload,TA0005: Defense Evasion,2,T0800,Activate Firmware Update Mode,ICS,0.0753,UNVERIFIED_CANDIDATE
+13145,Abuse of Diagnostic Firmware Upload,TA0005: Defense Evasion,3,T1542.001,System Firmware,Enterprise,0.0707,UNVERIFIED_CANDIDATE
+13145,Abuse of Diagnostic Firmware Upload,TA0005: Defense Evasion,4,T1542.002,Component Firmware,Enterprise,0.069,UNVERIFIED_CANDIDATE
+13145,Abuse of Diagnostic Firmware Upload,TA0005: Defense Evasion,5,T0845,Program Upload,ICS,0.0637,UNVERIFIED_CANDIDATE
+13146,Bluetooth Stack Overflow in Infotainment,TA0001: Initial Access,1,T1011.001,Exfiltration Over Bluetooth,Enterprise,0.0826,UNVERIFIED_CANDIDATE
+13146,Bluetooth Stack Overflow in Infotainment,TA0001: Initial Access,2,T1658,Exploitation for Client Execution,Mobile,0.0626,UNVERIFIED_CANDIDATE
+13146,Bluetooth Stack Overflow in Infotainment,TA0001: Initial Access,3,T1055,Process Injection,Enterprise,0.0469,UNVERIFIED_CANDIDATE
+13146,Bluetooth Stack Overflow in Infotainment,TA0001: Initial Access,4,T1053.005,Scheduled Task,Enterprise,0.0439,UNVERIFIED_CANDIDATE
+13146,Bluetooth Stack Overflow in Infotainment,TA0001: Initial Access,5,T1421,System Network Connections Discovery,Mobile,0.0364,UNVERIFIED_CANDIDATE
+13147,Exploiting Wi-Fi Tethered Device Trust,TA0006: Credential Access,1,T1422.002,Wi-Fi Discovery,Mobile,0.1759,UNVERIFIED_CANDIDATE
+13147,Exploiting Wi-Fi Tethered Device Trust,TA0006: Credential Access,2,T1695.003,Wi-Fi,ICS,0.1583,UNVERIFIED_CANDIDATE
+13147,Exploiting Wi-Fi Tethered Device Trust,TA0006: Credential Access,3,T1016.002,Wi-Fi Discovery,Enterprise,0.1258,UNVERIFIED_CANDIDATE
+13147,Exploiting Wi-Fi Tethered Device Trust,TA0006: Credential Access,4,T1669,Wi-Fi Networks,Enterprise,0.1114,UNVERIFIED_CANDIDATE
+13147,Exploiting Wi-Fi Tethered Device Trust,TA0006: Credential Access,5,T1421,System Network Connections Discovery,Mobile,0.0982,UNVERIFIED_CANDIDATE
+13148,Remote Telematics Over GSM Injection,TA0011: Command and Control,1,T1636.004,SMS Messages,Mobile,0.0466,UNVERIFIED_CANDIDATE
+13148,Remote Telematics Over GSM Injection,TA0011: Command and Control,2,T1137.005,Outlook Rules,Enterprise,0.0381,UNVERIFIED_CANDIDATE
+13148,Remote Telematics Over GSM Injection,TA0011: Command and Control,3,T1137.003,Outlook Forms,Enterprise,0.0333,UNVERIFIED_CANDIDATE
+13148,Remote Telematics Over GSM Injection,TA0011: Command and Control,4,T1205.002,Socket Filters,Enterprise,0.0295,UNVERIFIED_CANDIDATE
+13148,Remote Telematics Over GSM Injection,TA0011: Command and Control,5,T0834,Native API,ICS,0.029,UNVERIFIED_CANDIDATE
+13149,Wired Ethernet Port Exposure,TA0001: Initial Access,1,T1695.002,Ethernet,ICS,0.0745,UNVERIFIED_CANDIDATE
+13149,Wired Ethernet Port Exposure,TA0001: Initial Access,2,T1695.001,Serial COM,ICS,0.0696,UNVERIFIED_CANDIDATE
+13149,Wired Ethernet Port Exposure,TA0001: Initial Access,3,T0819,Exploit Public-Facing Application,ICS,0.0492,UNVERIFIED_CANDIDATE
+13149,Wired Ethernet Port Exposure,TA0001: Initial Access,4,T0885,Commonly Used Port,ICS,0.0463,UNVERIFIED_CANDIDATE
+13149,Wired Ethernet Port Exposure,TA0001: Initial Access,5,T1693.002,Module Firmware,ICS,0.0458,UNVERIFIED_CANDIDATE
+13150,NFC Key Emulation Bypass,TA0006: Credential Access,1,T1573.002,Asymmetric Cryptography,Enterprise,0.0303,UNVERIFIED_CANDIDATE
+13150,NFC Key Emulation Bypass,TA0006: Credential Access,2,T1644,Out of Band Data,Mobile,0.0299,UNVERIFIED_CANDIDATE
+13150,NFC Key Emulation Bypass,TA0006: Credential Access,3,T1048.002,Exfiltration Over Asymmetric Encrypted Non-C2 Protocol,Enterprise,0.0297,UNVERIFIED_CANDIDATE
+13150,NFC Key Emulation Bypass,TA0006: Credential Access,4,T1552.004,Private Keys,Enterprise,0.0273,UNVERIFIED_CANDIDATE
+13150,NFC Key Emulation Bypass,TA0006: Credential Access,5,T1521.002,Asymmetric Cryptography,Mobile,0.0256,UNVERIFIED_CANDIDATE
+13151,Android Auto Privilege Escalation,TA0005: Defense Evasion,1,T1176,Software Extensions,Enterprise,0.0546,UNVERIFIED_CANDIDATE
+13151,Android Auto Privilege Escalation,TA0005: Defense Evasion,2,T1420,File and Directory Discovery,Mobile,0.0468,UNVERIFIED_CANDIDATE
+13151,Android Auto Privilege Escalation,TA0005: Defense Evasion,3,T0890,Exploitation for Privilege Escalation,ICS,0.0431,UNVERIFIED_CANDIDATE
+13151,Android Auto Privilege Escalation,TA0005: Defense Evasion,4,T1642,Endpoint Denial of Service,Mobile,0.0424,UNVERIFIED_CANDIDATE
+13151,Android Auto Privilege Escalation,TA0005: Defense Evasion,5,T1078.003,Local Accounts,Enterprise,0.0418,UNVERIFIED_CANDIDATE
+13152,Malicious Firmware Update over USB,TA0040: Impact,1,T1693.001,System Firmware,ICS,0.1392,UNVERIFIED_CANDIDATE
+13152,Malicious Firmware Update over USB,TA0040: Impact,2,T0800,Activate Firmware Update Mode,ICS,0.1389,UNVERIFIED_CANDIDATE
+13152,Malicious Firmware Update over USB,TA0040: Impact,3,T1693,Modify Firmware,ICS,0.0866,UNVERIFIED_CANDIDATE
+13152,Malicious Firmware Update over USB,TA0040: Impact,4,T1052.001,Exfiltration over USB,Enterprise,0.077,UNVERIFIED_CANDIDATE
+13152,Malicious Firmware Update over USB,TA0040: Impact,5,T1542.001,System Firmware,Enterprise,0.0711,UNVERIFIED_CANDIDATE
+13153,Voice Assistant Exploitation,TA0001: Initial Access,1,T1566.004,Spearphishing Voice,Enterprise,0.0744,UNVERIFIED_CANDIDATE
+13153,Voice Assistant Exploitation,TA0001: Initial Access,2,T1598.004,Spearphishing Voice,Enterprise,0.0689,UNVERIFIED_CANDIDATE
+13153,Voice Assistant Exploitation,TA0001: Initial Access,3,T1684,Social Engineering,Enterprise,0.0662,UNVERIFIED_CANDIDATE
+13153,Voice Assistant Exploitation,TA0001: Initial Access,4,T1660,Phishing,Mobile,0.0543,UNVERIFIED_CANDIDATE
+13153,Voice Assistant Exploitation,TA0001: Initial Access,5,T1516,Input Injection,Mobile,0.0479,UNVERIFIED_CANDIDATE
+13154,OBD-II Based ECU Configuration Dump,TA0001: Initial Access,1,T1573,Encrypted Channel,Enterprise,0.0573,UNVERIFIED_CANDIDATE
+13154,OBD-II Based ECU Configuration Dump,TA0001: Initial Access,2,T1521,Encrypted Channel,Mobile,0.054,UNVERIFIED_CANDIDATE
+13154,OBD-II Based ECU Configuration Dump,TA0001: Initial Access,3,T1602.002,Network Device Configuration Dump,Enterprise,0.0483,UNVERIFIED_CANDIDATE
+13154,OBD-II Based ECU Configuration Dump,TA0001: Initial Access,4,T1480.001,Environmental Keying,Enterprise,0.0258,UNVERIFIED_CANDIDATE
+13154,OBD-II Based ECU Configuration Dump,TA0001: Initial Access,5,T1003,OS Credential Dumping,Enterprise,0.0249,UNVERIFIED_CANDIDATE
+13155,Telematics API Credential Reuse,TA0001: Initial Access,1,T1552.007,Container API,Enterprise,0.0413,UNVERIFIED_CANDIDATE
+13155,Telematics API Credential Reuse,TA0001: Initial Access,2,T1078.002,Domain Accounts,Enterprise,0.0385,UNVERIFIED_CANDIDATE
+13155,Telematics API Credential Reuse,TA0001: Initial Access,3,T1078.003,Local Accounts,Enterprise,0.0373,UNVERIFIED_CANDIDATE
+13155,Telematics API Credential Reuse,TA0001: Initial Access,4,T1694.002,Hardcoded Credentials,ICS,0.0342,UNVERIFIED_CANDIDATE
+13155,Telematics API Credential Reuse,TA0001: Initial Access,5,T1552.001,Credentials In Files,Enterprise,0.0331,UNVERIFIED_CANDIDATE
+13156,Reverse Tethering via Infotainment USB Debug,TA0005: Defense Evasion,1,T1052.001,Exfiltration over USB,Enterprise,0.0721,UNVERIFIED_CANDIDATE
+13156,Reverse Tethering via Infotainment USB Debug,TA0005: Defense Evasion,2,T1091,Replication Through Removable Media,Enterprise,0.0361,UNVERIFIED_CANDIDATE
+13156,Reverse Tethering via Infotainment USB Debug,TA0005: Defense Evasion,3,T1458,Replication Through Removable Media,Mobile,0.0335,UNVERIFIED_CANDIDATE
+13156,Reverse Tethering via Infotainment USB Debug,TA0005: Defense Evasion,4,T1052,Exfiltration Over Physical Medium,Enterprise,0.0329,UNVERIFIED_CANDIDATE
+13156,Reverse Tethering via Infotainment USB Debug,TA0005: Defense Evasion,5,T1622,Debugger Evasion,Enterprise,0.0318,UNVERIFIED_CANDIDATE
+13157,GSM Backdoor via SMS Trigger,TA0001: Initial Access,1,T1636.004,SMS Messages,Mobile,0.0647,UNVERIFIED_CANDIDATE
+13157,GSM Backdoor via SMS Trigger,TA0001: Initial Access,2,T1137.005,Outlook Rules,Enterprise,0.055,UNVERIFIED_CANDIDATE
+13157,GSM Backdoor via SMS Trigger,TA0001: Initial Access,3,T1624,Event Triggered Execution,Mobile,0.0517,UNVERIFIED_CANDIDATE
+13157,GSM Backdoor via SMS Trigger,TA0001: Initial Access,4,T1582,SMS Control,Mobile,0.0476,UNVERIFIED_CANDIDATE
+13157,GSM Backdoor via SMS Trigger,TA0001: Initial Access,5,T1643,Generate Traffic from Victim,Mobile,0.0443,UNVERIFIED_CANDIDATE
+13158,Wi-Fi SSID Spoofing for Infotainment Hijack,TA0001: Initial Access,1,T1422.002,Wi-Fi Discovery,Mobile,0.1167,UNVERIFIED_CANDIDATE
+13158,Wi-Fi SSID Spoofing for Infotainment Hijack,TA0001: Initial Access,2,T1695.003,Wi-Fi,ICS,0.1051,UNVERIFIED_CANDIDATE
+13158,Wi-Fi SSID Spoofing for Infotainment Hijack,TA0001: Initial Access,3,T1557.004,Evil Twin,Enterprise,0.0987,UNVERIFIED_CANDIDATE
+13158,Wi-Fi SSID Spoofing for Infotainment Hijack,TA0001: Initial Access,4,T1016.002,Wi-Fi Discovery,Enterprise,0.0848,UNVERIFIED_CANDIDATE
+13158,Wi-Fi SSID Spoofing for Infotainment Hijack,TA0001: Initial Access,5,T1669,Wi-Fi Networks,Enterprise,0.0691,UNVERIFIED_CANDIDATE
+13159,OBD-II Based Replay Attack for Remote Start,TA0001: Initial Access,1,T1212,Exploitation for Credential Access,Enterprise,0.0721,UNVERIFIED_CANDIDATE
+13159,OBD-II Based Replay Attack for Remote Start,TA0001: Initial Access,2,T0838,Modify Alarm Settings,ICS,0.0332,UNVERIFIED_CANDIDATE
+13159,OBD-II Based Replay Attack for Remote Start,TA0001: Initial Access,3,T1059.002,AppleScript,Enterprise,0.0285,UNVERIFIED_CANDIDATE
+13159,OBD-II Based Replay Attack for Remote Start,TA0001: Initial Access,4,T1688,Safe Mode Boot,Enterprise,0.0283,UNVERIFIED_CANDIDATE
+13159,OBD-II Based Replay Attack for Remote Start,TA0001: Initial Access,5,T1692,Unauthorized Message,ICS,0.0245,UNVERIFIED_CANDIDATE
+13160,Bluetooth Stack Overflow in Infotainment,TA0001: Initial Access,1,T1011.001,Exfiltration Over Bluetooth,Enterprise,0.0902,UNVERIFIED_CANDIDATE
+13160,Bluetooth Stack Overflow in Infotainment,TA0001: Initial Access,2,T1658,Exploitation for Client Execution,Mobile,0.0659,UNVERIFIED_CANDIDATE
+13160,Bluetooth Stack Overflow in Infotainment,TA0001: Initial Access,3,T1053.005,Scheduled Task,Enterprise,0.0389,UNVERIFIED_CANDIDATE
+13160,Bluetooth Stack Overflow in Infotainment,TA0001: Initial Access,4,T1421,System Network Connections Discovery,Mobile,0.0374,UNVERIFIED_CANDIDATE
+13160,Bluetooth Stack Overflow in Infotainment,TA0001: Initial Access,5,T1011,Exfiltration Over Other Network Medium,Enterprise,0.0365,UNVERIFIED_CANDIDATE
+13161,CAN Bus Bridge via Head Unit to ECU,TA0001: Initial Access,1,T1623,Command and Scripting Interpreter,Mobile,0.0335,UNVERIFIED_CANDIDATE
+13161,CAN Bus Bridge via Head Unit to ECU,TA0001: Initial Access,2,T1513,Screen Capture,Mobile,0.0272,UNVERIFIED_CANDIDATE
+13161,CAN Bus Bridge via Head Unit to ECU,TA0001: Initial Access,3,T1664,Exploitation for Initial Access,Mobile,0.0259,UNVERIFIED_CANDIDATE
+13161,CAN Bus Bridge via Head Unit to ECU,TA0001: Initial Access,4,T1588.005,Exploits,Enterprise,0.0242,UNVERIFIED_CANDIDATE
+13161,CAN Bus Bridge via Head Unit to ECU,TA0001: Initial Access,5,T1543.002,Systemd Service,Enterprise,0.0223,UNVERIFIED_CANDIDATE
+13162,Infotainment Firmware Downgrade Abuse,TA0001: Initial Access,1,T1689,Downgrade Attack,Enterprise,0.084,UNVERIFIED_CANDIDATE
+13162,Infotainment Firmware Downgrade Abuse,TA0001: Initial Access,2,T1693.001,System Firmware,ICS,0.0796,UNVERIFIED_CANDIDATE
+13162,Infotainment Firmware Downgrade Abuse,TA0001: Initial Access,3,T0800,Activate Firmware Update Mode,ICS,0.0724,UNVERIFIED_CANDIDATE
+13162,Infotainment Firmware Downgrade Abuse,TA0001: Initial Access,4,T1693,Modify Firmware,ICS,0.0705,UNVERIFIED_CANDIDATE
+13162,Infotainment Firmware Downgrade Abuse,TA0001: Initial Access,5,T1542.001,System Firmware,Enterprise,0.0565,UNVERIFIED_CANDIDATE
+13163,Telematics SIM Swap for Location Spoof,TA0001: Initial Access,1,T1451,SIM Card Swap,Mobile,0.1292,UNVERIFIED_CANDIDATE
+13163,Telematics SIM Swap for Location Spoof,TA0001: Initial Access,2,T1213.004,Customer Relationship Management Software,Enterprise,0.0293,UNVERIFIED_CANDIDATE
+13163,Telematics SIM Swap for Location Spoof,TA0001: Initial Access,3,T1684.002,Email Spoofing,Enterprise,0.025,UNVERIFIED_CANDIDATE
+13163,Telematics SIM Swap for Location Spoof,TA0001: Initial Access,4,T1011,Exfiltration Over Other Network Medium,Enterprise,0.0248,UNVERIFIED_CANDIDATE
+13163,Telematics SIM Swap for Location Spoof,TA0001: Initial Access,5,T1692.002,Reporting Message,ICS,0.0243,UNVERIFIED_CANDIDATE

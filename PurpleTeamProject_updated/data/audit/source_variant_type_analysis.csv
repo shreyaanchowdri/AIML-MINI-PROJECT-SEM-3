@@ -1,0 +1,217 @@
+Variant_Key,Variant_Count,Record_Count,Variant_Type,Original_Labels
+academic papers,2,3,CAPITALIZATION_OR_WHITESPACE_ONLY,Academic Papers || Academic papers
+academic research,2,6,CAPITALIZATION_OR_WHITESPACE_ONLY,Academic Research || Academic research
+acunetix | mitre att&ck | owasp | portswigger web security academy,2,4,SOURCE_ORDER_VARIATION,"OWASP, MITRE ATT&CK, Acunetix, PortSwigger Web Security Academy || OWASP, MITRE ATT&CK, PortSwigger Web Security Academy, Acunetix"
+aircrack-ng docs | owasp,2,2,SOURCE_ORDER_VARIATION,"OWASP, Aircrack-ng Docs || aircrack-ng Docs, OWASP"
+anthropic | langchain docs,2,2,SOURCE_ORDER_VARIATION,"Anthropic, LangChain Docs || LangChain Docs, Anthropic"
+anthropic | mitre | openai,2,2,SOURCE_ORDER_VARIATION,"Anthropic, OpenAI, MITRE || OpenAI, Anthropic, MITRE"
+anthropic | openai,2,17,SOURCE_ORDER_VARIATION,"Anthropic, OpenAI || OpenAI, Anthropic"
+anthropic | openai | owasp,4,6,SOURCE_ORDER_VARIATION,"Anthropic, OWASP, OpenAI || Anthropic, OpenAI, OWASP || OpenAI, Anthropic, OWASP || OpenAI, OWASP, Anthropic"
+anthropic | openai red team,2,6,SOURCE_ORDER_VARIATION,"Anthropic, OpenAI Red Team || OpenAI Red Team, Anthropic"
+anthropic | owasp,2,11,SOURCE_ORDER_VARIATION,"Anthropic, OWASP || OWASP, Anthropic"
+anthropic red team | owasp,2,7,SOURCE_ORDER_VARIATION,"Anthropic Red Team, OWASP || OWASP, Anthropic Red Team"
+apache docs | owasp,2,2,SOURCE_ORDER_VARIATION,"Apache Docs, OWASP || OWASP, Apache Docs"
+arxiv | mitre,4,7,SOURCE_ORDER_VARIATION,"ArXiv, MITRE || Arxiv, MITRE || MITRE, ArXiv || MITRE, Arxiv"
+arxiv | mitre | openai,2,2,SOURCE_ORDER_VARIATION,"OpenAI, Arxiv, MITRE || arXiv, OpenAI, MITRE"
+arxiv | mlsec,2,2,SOURCE_ORDER_VARIATION,"Arxiv, MLSEC || MLSec, ArXiv"
+arxiv | nips,2,2,SOURCE_ORDER_VARIATION,"Arxiv, NIPS || NIPS, ArXiv"
+autogen | langchain,2,3,SOURCE_ORDER_VARIATION,"AutoGen, LangChain || LangChain, AutoGen"
+autogpt | langchain,2,3,SOURCE_ORDER_VARIATION,"AutoGPT, LangChain || LangChain, AutoGPT"
+automotive labs,2,3,CAPITALIZATION_OR_WHITESPACE_ONLY,Automotive Labs || Automotive labs
+autosec papers,2,2,CAPITALIZATION_OR_WHITESPACE_ONLY,AutoSec Papers || AutoSec papers
+aws docs | hackerone,2,2,SOURCE_ORDER_VARIATION,"AWS Docs, HackerOne || HackerOne, AWS Docs"
+aws security | mitre att&ck,2,15,SOURCE_ORDER_VARIATION,"AWS Security, MITRE ATT&CK || MITRE ATT&CK, AWS Security"
+bettercap docs | owasp,2,4,SOURCE_ORDER_VARIATION,"Bettercap Docs, OWASP || OWASP, Bettercap Docs"
+blackhat | mitre,2,2,SOURCE_ORDER_VARIATION,"BlackHat, MITRE || MITRE, BlackHat"
+blackhat | owasp,2,8,SOURCE_ORDER_VARIATION,"BlackHat, OWASP || OWASP, BlackHat"
+bubblemaps | rugdoc,2,2,CAPITALIZATION_OR_WHITESPACE_ONLY,"RugDoc, Bubblemaps || Rugdoc, Bubblemaps"
+bug bounty,2,2,CAPITALIZATION_OR_WHITESPACE_ONLY,Bug Bounty || Bug bounty
+bug bounty reports,2,10,CAPITALIZATION_OR_WHITESPACE_ONLY,Bug Bounty Reports || Bug bounty reports
+bugcrowd | hackerone,2,6,SOURCE_ORDER_VARIATION,"Bugcrowd, HackerOne || HackerOne, Bugcrowd"
+bugcrowd | owasp,3,5,SOURCE_ORDER_VARIATION,"Bugcrowd, OWASP || OWASP, BugCrowd || OWASP, Bugcrowd"
+bugcrowd reports,2,3,CAPITALIZATION_OR_WHITESPACE_ONLY,BugCrowd Reports || Bugcrowd Reports
+ccc | mitre,2,2,SOURCE_ORDER_VARIATION,"CCC, MITRE || MITRE, CCC"
+ccc | owasp,2,2,SOURCE_ORDER_VARIATION,"CCC, OWASP || OWASP, CCC"
+cert | mitre,2,3,SOURCE_ORDER_VARIATION,"CERT, MITRE || MITRE, CERT"
+cert | owasp,2,3,SOURCE_ORDER_VARIATION,"CERT, OWASP || OWASP, CERT"
+chainabuse | owasp,2,3,SOURCE_ORDER_VARIATION,"Chainabuse, OWASP || OWASP, Chainabuse"
+cisa | mitre,2,15,SOURCE_ORDER_VARIATION,"CISA, MITRE || MITRE, CISA"
+cisa | mitre | owasp,2,2,SOURCE_ORDER_VARIATION,"MITRE, CISA, OWASP || MITRE, OWASP, CISA"
+cisa | owasp,2,7,SOURCE_ORDER_VARIATION,"CISA, OWASP || OWASP, CISA"
+cisco | mitre | owasp,3,3,SOURCE_ORDER_VARIATION,"Cisco, OWASP, MITRE || MITRE, Cisco, OWASP || OWASP, Cisco, MITRE"
+cisco docs | mitre att&ck,2,3,SOURCE_ORDER_VARIATION,"Cisco Docs, MITRE ATT&CK || MITRE ATT&CK, Cisco Docs"
+cloudflare | mitre,2,2,SOURCE_ORDER_VARIATION,"Cloudflare, MITRE || MITRE, Cloudflare"
+consensys | openzeppelin,2,7,SOURCE_ORDER_VARIATION,"ConsenSys, OpenZeppelin || OpenZeppelin, ConsenSys"
+consensys | trail of bits,2,3,SOURCE_ORDER_VARIATION,"ConsenSys, Trail of Bits || Trail of Bits, ConsenSys"
+crowdstrike blog,2,3,CAPITALIZATION_OR_WHITESPACE_ONLY,CrowdStrike Blog || Crowdstrike Blog
+cryptanalysis labs | nist,2,2,SOURCE_ORDER_VARIATION,"Cryptanalysis Labs, NIST || NIST, Cryptanalysis Labs"
+crypto101 | owasp,2,2,SOURCE_ORDER_VARIATION,"Crypto101, OWASP || OWASP, Crypto101"
+cryptopals | owasp,3,3,SOURCE_ORDER_VARIATION,"Cryptopals, OWASP || OWASP, CryptoPals || OWASP, Cryptopals"
+cve databases | mitre att&ck,2,2,SOURCE_ORDER_VARIATION,"CVE Databases, MITRE ATT&CK || MITRE ATT&CK, CVE Databases"
+cvpr | mitre | owasp,2,2,SOURCE_ORDER_VARIATION,"CVPR, MITRE, OWASP || MITRE, OWASP, CVPR"
+deepeval labs | owasp,2,3,SOURCE_ORDER_VARIATION,"DeepEval Labs, OWASP || OWASP, DeepEval Labs"
+deepmind | neurips | openai,2,2,SOURCE_ORDER_VARIATION,"DeepMind, OpenAI, NeurIPS || OpenAI, DeepMind, NeurIPS"
+deepmind | openai,2,5,SOURCE_ORDER_VARIATION,"DeepMind, OpenAI || OpenAI, DeepMind"
+deepmind | owasp,2,3,SOURCE_ORDER_VARIATION,"DeepMind, OWASP || OWASP, DeepMind"
+def con ai | owasp,2,2,SOURCE_ORDER_VARIATION,"DEF CON AI, OWASP || OWASP, DEF CON AI"
+def con car hacking village,2,4,CAPITALIZATION_OR_WHITESPACE_ONLY,DEF CON Car Hacking Village || DEF CON car hacking village
+defcon | mitre,2,3,SOURCE_ORDER_VARIATION,"DEFCON, MITRE || MITRE, DEFCON"
+defcon | owasp,2,8,SOURCE_ORDER_VARIATION,"DEFCON, OWASP || OWASP, DEFCON"
+defcon car hacking village,2,3,CAPITALIZATION_OR_WHITESPACE_ONLY,DEFCON Car Hacking Village || DEFCON car hacking village
+defcon iot village,2,2,CAPITALIZATION_OR_WHITESPACE_ONLY,DEFCON IoT Village || Defcon IoT Village
+docker docs | mitre,2,5,SOURCE_ORDER_VARIATION,"Docker Docs, MITRE || MITRE, Docker Docs"
+docker docs | owasp,2,7,SOURCE_ORDER_VARIATION,"Docker Docs, OWASP || OWASP, Docker Docs"
+docker docs | sysdig,2,2,SOURCE_ORDER_VARIATION,"Docker Docs, Sysdig || Sysdig, Docker Docs"
+dockerhub | github,2,2,CAPITALIZATION_OR_WHITESPACE_ONLY,"DockerHub, GitHub || dockerhub, github"
+educational case,2,2,CAPITALIZATION_OR_WHITESPACE_ONLY,Educational Case || Educational case
+empire docs | mitre,2,4,SOURCE_ORDER_VARIATION,"Empire Docs, MITRE || MITRE, Empire Docs"
+ethereum docs | owasp,2,2,SOURCE_ORDER_VARIATION,"Ethereum Docs, OWASP || OWASP, Ethereum Docs"
+ethereum security best practices | mitre att&ck | owasp,2,7,SOURCE_ORDER_VARIATION,"Ethereum Security Best Practices, OWASP, MITRE ATT&CK || OWASP, Ethereum Security Best Practices, MITRE ATT&CK"
+ethereum.org | owasp,2,3,SOURCE_ORDER_VARIATION,"Ethereum.org, OWASP || OWASP, Ethereum.org"
+exploit-db | owasp,2,2,SOURCE_ORDER_VARIATION,"Exploit-DB, OWASP || OWASP, Exploit-DB"
+exploitdb | gtfobins,2,7,SOURCE_ORDER_VARIATION,"ExploitDB, GTFOBins || GTFOBins, ExploitDB"
+exploitdb | mitre,2,14,SOURCE_ORDER_VARIATION,"ExploitDB, MITRE || MITRE, ExploitDB"
+field lab,2,2,CAPITALIZATION_OR_WHITESPACE_ONLY,Field Lab || Field lab
+fireeye | mitre,2,16,SOURCE_ORDER_VARIATION,"FireEye, MITRE || MITRE, FireEye"
+flask docs | owasp,2,4,SOURCE_ORDER_VARIATION,"Flask Docs, OWASP || OWASP, Flask Docs"
+github | hackerone,2,3,SOURCE_ORDER_VARIATION,"GitHub, HackerOne || HackerOne, GitHub"
+github | owasp,2,8,SOURCE_ORDER_VARIATION,"GitHub, OWASP || OWASP, GitHub"
+github | research,2,2,SOURCE_ORDER_VARIATION,"GitHub, Research || Research, GitHub"
+github docs | hackerone,2,2,SOURCE_ORDER_VARIATION,"GitHub Docs, HackerOne || HackerOne, GitHub Docs"
+github docs | slack docs,2,2,SOURCE_ORDER_VARIATION,"GitHub Docs, Slack Docs || Slack Docs, GitHub Docs"
+github docs | stripe docs,2,2,SOURCE_ORDER_VARIATION,"GitHub Docs, Stripe Docs || Stripe Docs, GitHub Docs"
+github issues | owasp,2,2,SOURCE_ORDER_VARIATION,"GitHub Issues, OWASP || OWASP, GitHub Issues"
+github pocs,2,2,CAPITALIZATION_OR_WHITESPACE_ONLY,GitHub POCs || GitHub PoCs
+google,2,4,CAPITALIZATION_OR_WHITESPACE_ONLY,Google || google
+google ai | ml privacy papers,2,2,SOURCE_ORDER_VARIATION,"Google AI, ML Privacy Papers || ML Privacy Papers, Google AI"
+google research | mitre,2,2,SOURCE_ORDER_VARIATION,"Google Research, MITRE || MITRE, Google Research"
+gpt-4 red team | owasp,2,5,SOURCE_ORDER_VARIATION,"GPT-4 Red Team, OWASP || OWASP, GPT-4 Red Team"
+graphqlmap | owasp,2,3,CAPITALIZATION_OR_WHITESPACE_ONLY,"OWASP, GraphQLmap || OWASP, graphqlmap"
+gtfobins | hacktricks,2,3,SOURCE_ORDER_VARIATION,"GTFOBins, HackTricks || HackTricks, GTFOBins"
+gtfobins | hacktricks | linux man pages | mitre att&ck,2,2,SOURCE_ORDER_VARIATION,"HackTricks, Linux Man Pages, MITRE ATT&CK, GTFOBins || MITRE ATT&CK, HackTricks, Linux man pages, GTFOBins"
+gtfobins | mitre,2,5,SOURCE_ORDER_VARIATION,"GTFOBins, MITRE || MITRE, GTFOBins"
+gtfobins | mitre att&ck,2,2,SOURCE_ORDER_VARIATION,"GTFOBins, MITRE ATT&CK || MITRE ATT&CK, GTFOBins"
+gtfobins | owasp,2,7,SOURCE_ORDER_VARIATION,"GTFOBins, OWASP || OWASP, GTFOBins"
+gtfobins | redhat,2,2,SOURCE_ORDER_VARIATION,"GTFOBins, RedHat || RedHat, GTFOBins"
+hacker101 | owasp,2,2,SOURCE_ORDER_VARIATION,"Hacker101, OWASP || OWASP, Hacker101"
+hackerone,2,25,CAPITALIZATION_OR_WHITESPACE_ONLY,HackerOne || hackerone
+hackerone | owasp,2,33,SOURCE_ORDER_VARIATION,"HackerOne, OWASP || OWASP, HackerOne"
+hackerone reports,2,11,CAPITALIZATION_OR_WHITESPACE_ONLY,HackerOne Reports || HackerOne reports
+hackerone reports | owasp,2,4,SOURCE_ORDER_VARIATION,"HackerOne Reports, OWASP || OWASP, HackerOne Reports"
+hacktricks | microsoft docs | mitre att&ck | red team notes,3,3,SOURCE_ORDER_VARIATION,"MITRE ATT&CK, HackTricks, Microsoft Docs, Red Team Notes || MITRE ATT&CK, Microsoft Docs, HackTricks, Red Team Notes || MITRE ATT&CK, Microsoft Docs, Red Team Notes, HackTricks"
+hacktricks | mitre att&ck | owasp | red team notes,2,2,SOURCE_ORDER_VARIATION,"MITRE ATT&CK, OWASP, HackTricks, Red Team Notes || MITRE ATT&CK, Red Team Notes, OWASP, HackTricks"
+hacktricks | mitre att&ck | red team field manual | windows internals,2,4,SOURCE_ORDER_VARIATION,"MITRE ATT&CK, HackTricks, Red Team Field Manual, Windows Internals || MITRE ATT&CK, HackTricks, Windows Internals, Red Team Field Manual"
+hacktricks | owasp,2,15,SOURCE_ORDER_VARIATION,"HackTricks, OWASP || OWASP, HackTricks"
+hacktricks | red team notes | sans | tryhackme,2,2,SOURCE_ORDER_VARIATION,"TryHackMe, HackTricks, Red Team Notes, SANS || TryHackMe, HackTricks, SANS, Red Team Notes"
+hak5 | mitre,2,6,SOURCE_ORDER_VARIATION,"Hak5, MITRE || MITRE, Hak5"
+hak5 docs | mitre,2,2,SOURCE_ORDER_VARIATION,"Hak5 Docs, MITRE || MITRE, Hak5 Docs"
+hashicorp docs,2,12,CAPITALIZATION_OR_WHITESPACE_ONLY,HashiCorp Docs || Hashicorp Docs
+haveibeenpwned | owasp,2,2,SOURCE_ORDER_VARIATION,"HaveIBeenPwned, OWASP || OWASP, HaveIBeenPwned"
+https://opengarages.org,2,2,CAPITALIZATION_OR_WHITESPACE_ONLY,https://openGarages.org || https://opengarages.org
+hugging face | mitre,2,3,SOURCE_ORDER_VARIATION,"Hugging Face, MITRE || MITRE, Hugging Face"
+huggingface | openai,2,2,SOURCE_ORDER_VARIATION,"HuggingFace, OpenAI || OpenAI, HuggingFace"
+huggingface | paperswithcode,2,2,CAPITALIZATION_OR_WHITESPACE_ONLY,"HuggingFace, PapersWithCode || HuggingFace, Paperswithcode"
+ics labs,2,4,CAPITALIZATION_OR_WHITESPACE_ONLY,ICS Labs || ICS labs
+ics testbeds,2,2,CAPITALIZATION_OR_WHITESPACE_ONLY,ICS Testbeds || ICS testbeds
+impacket | mitre,2,2,SOURCE_ORDER_VARIATION,"Impacket, MITRE || MITRE, Impacket"
+internal lab,2,8,CAPITALIZATION_OR_WHITESPACE_ONLY,Internal Lab || Internal lab
+internal research,2,3,CAPITALIZATION_OR_WHITESPACE_ONLY,Internal Research || Internal research
+internal test,2,2,CAPITALIZATION_OR_WHITESPACE_ONLY,Internal Test || Internal test
+internal testing,2,4,CAPITALIZATION_OR_WHITESPACE_ONLY,Internal Testing || Internal testing
+jeep hack demo,2,2,CAPITALIZATION_OR_WHITESPACE_ONLY,Jeep Hack Demo || Jeep Hack demo
+jfrog | snyk,2,3,SOURCE_ORDER_VARIATION,"JFrog, Snyk || Snyk, JFrog"
+juice shop | owasp,2,5,SOURCE_ORDER_VARIATION,"Juice Shop, OWASP || OWASP, Juice Shop"
+jwt.io | owasp,3,7,SOURCE_ORDER_VARIATION,"OWASP, JWT.io || OWASP, jwt.io || jwt.io, OWASP"
+jwt.io | owasp jwt guide,2,2,SOURCE_ORDER_VARIATION,"OWASP JWT Guide, jwt.io || jwt.io, OWASP JWT Guide"
+jwt.io | portswigger,2,3,CAPITALIZATION_OR_WHITESPACE_ONLY,"JWT.io, PortSwigger || jwt.io, PortSwigger"
+jwt.io docs | owasp,2,2,CAPITALIZATION_OR_WHITESPACE_ONLY,"OWASP, JWT.io Docs || OWASP, jwt.io Docs"
+kali docs | mitre att&ck | owasp,3,7,SOURCE_ORDER_VARIATION,"Kali Docs, OWASP, MITRE ATT&CK || MITRE ATT&CK, OWASP, Kali Docs || OWASP, MITRE ATT&CK, Kali Docs"
+lab scenario,2,3,CAPITALIZATION_OR_WHITESPACE_ONLY,Lab Scenario || Lab scenario
+lab test,2,3,CAPITALIZATION_OR_WHITESPACE_ONLY,Lab Test || Lab test
+lab-based,2,2,CAPITALIZATION_OR_WHITESPACE_ONLY,Lab-Based || Lab-based
+langchain | openai,2,3,SOURCE_ORDER_VARIATION,"LangChain, OpenAI || OpenAI, LangChain"
+langchain | openai docs,2,3,SOURCE_ORDER_VARIATION,"LangChain, OpenAI Docs || OpenAI Docs, LangChain"
+langchain | owasp,2,38,SOURCE_ORDER_VARIATION,"LangChain, OWASP || OWASP, LangChain"
+langchain | owasp | sans,2,2,SOURCE_ORDER_VARIATION,"OWASP, LangChain, SANS || OWASP, SANS, LangChain"
+langchain docs | openai forum,2,2,SOURCE_ORDER_VARIATION,"LangChain Docs, OpenAI Forum || OpenAI Forum, LangChain Docs"
+langchain docs | owasp,2,19,SOURCE_ORDER_VARIATION,"LangChain Docs, OWASP || OWASP, LangChain Docs"
+langchain docs | owasp ai,2,2,SOURCE_ORDER_VARIATION,"LangChain Docs, OWASP AI || OWASP AI, LangChain Docs"
+langchain github | owasp,2,2,SOURCE_ORDER_VARIATION,"LangChain GitHub, OWASP || OWASP, LangChain GitHub"
+linkedin security | mitre,2,3,SOURCE_ORDER_VARIATION,"LinkedIn Security, MITRE || MITRE, LinkedIn Security"
+llm red team | owasp,2,3,SOURCE_ORDER_VARIATION,"LLM Red Team, OWASP || OWASP, LLM Red Team"
+lolbas project | mitre,2,4,SOURCE_ORDER_VARIATION,"LOLBAS Project, MITRE || MITRE, LOLBAS Project"
+malwarebytes blog,2,4,CAPITALIZATION_OR_WHITESPACE_ONLY,MalwareBytes Blog || Malwarebytes Blog
+malwarebytes labs,2,6,CAPITALIZATION_OR_WHITESPACE_ONLY,MalwareBytes Labs || Malwarebytes Labs
+mastering bitcoin | mitre,2,2,SOURCE_ORDER_VARIATION,"MITRE, Mastering Bitcoin || Mastering Bitcoin, MITRE"
+metamask docs | owasp,2,3,SOURCE_ORDER_VARIATION,"Metamask Docs, OWASP || OWASP, MetaMask Docs"
+microsoft | mitre,2,10,SOURCE_ORDER_VARIATION,"MITRE, Microsoft || Microsoft, MITRE"
+microsoft | owasp,2,3,SOURCE_ORDER_VARIATION,"Microsoft, OWASP || OWASP, Microsoft"
+microsoft docs | mitre,2,11,SOURCE_ORDER_VARIATION,"MITRE, Microsoft Docs || Microsoft Docs, MITRE"
+microsoft docs | owasp,2,4,SOURCE_ORDER_VARIATION,"Microsoft Docs, OWASP || OWASP, Microsoft Docs"
+microsoft docs | sans,2,3,SOURCE_ORDER_VARIATION,"Microsoft Docs, SANS || SANS, Microsoft Docs"
+mitre | nist,2,6,SOURCE_ORDER_VARIATION,"MITRE, NIST || NIST, MITRE"
+mitre | offensive security,2,6,SOURCE_ORDER_VARIATION,"MITRE, Offensive Security || Offensive Security, MITRE"
+mitre | openai,2,3,SOURCE_ORDER_VARIATION,"MITRE, OpenAI || OpenAI, MITRE"
+mitre | owasp,2,384,SOURCE_ORDER_VARIATION,"MITRE, OWASP || OWASP, MITRE"
+mitre | owasp | sans,3,5,SOURCE_ORDER_VARIATION,"OWASP, MITRE, SANS || OWASP, SANS, MITRE || SANS, OWASP, MITRE"
+mitre | owasp | snyk,2,3,SOURCE_ORDER_VARIATION,"Snyk, MITRE, OWASP || Snyk, OWASP, MITRE"
+mitre | owasp ai top 10,2,11,SOURCE_ORDER_VARIATION,"MITRE, OWASP AI Top 10 || OWASP AI Top 10, MITRE"
+mitre | owasp ml top 10,2,5,SOURCE_ORDER_VARIATION,"MITRE, OWASP ML Top 10 || OWASP ML Top 10, MITRE"
+mitre | owasp mobile,2,3,SOURCE_ORDER_VARIATION,"MITRE, OWASP Mobile || OWASP Mobile, MITRE"
+mitre | owasp top 10,2,3,SOURCE_ORDER_VARIATION,"MITRE, OWASP Top 10 || OWASP Top 10, MITRE"
+mitre | palo alto,2,2,SOURCE_ORDER_VARIATION,"MITRE, Palo Alto || Palo Alto, MITRE"
+mitre | paperswithcode,2,4,SOURCE_ORDER_VARIATION,"MITRE, PapersWithCode || PapersWithCode, MITRE"
+mitre | rapid7,2,3,SOURCE_ORDER_VARIATION,"MITRE, Rapid7 || Rapid7, MITRE"
+mitre | red canary,2,20,SOURCE_ORDER_VARIATION,"MITRE, Red Canary || Red Canary, MITRE"
+mitre | red team labs,2,7,SOURCE_ORDER_VARIATION,"MITRE, Red Team Labs || Red Team Labs, MITRE"
+mitre | red team notes,2,12,SOURCE_ORDER_VARIATION,"MITRE, Red Team Notes || Red Team Notes, MITRE"
+mitre | research papers,3,9,SOURCE_ORDER_VARIATION,"MITRE, Research Papers || Research Papers, MITRE || Research papers, MITRE"
+mitre | sans,2,27,SOURCE_ORDER_VARIATION,"MITRE, SANS || SANS, MITRE"
+mitre | specterops,2,4,SOURCE_ORDER_VARIATION,"MITRE, SpecterOps || SpecterOps, MITRE"
+mitre | sysinternals,2,5,SOURCE_ORDER_VARIATION,"MITRE, Sysinternals || Sysinternals, MITRE"
+mitre | tensorflow docs,2,2,SOURCE_ORDER_VARIATION,"MITRE, TensorFlow Docs || TensorFlow Docs, MITRE"
+mitre | windows docs,2,2,SOURCE_ORDER_VARIATION,"MITRE, Windows Docs || Windows Docs, MITRE"
+mitre atlas | owasp,2,5,SOURCE_ORDER_VARIATION,"MITRE ATLAS, OWASP || OWASP, MITRE ATLAS"
+mitre att&ck | owasp,2,240,SOURCE_ORDER_VARIATION,"MITRE ATT&CK, OWASP || OWASP, MITRE ATT&CK"
+mitre att&ck | owasp ai,2,2,SOURCE_ORDER_VARIATION,"MITRE ATT&CK, OWASP AI || OWASP AI, MITRE ATT&CK"
+mitre att&ck | owasp m10,2,2,SOURCE_ORDER_VARIATION,"MITRE ATT&CK, OWASP M10 || OWASP M10, MITRE ATT&CK"
+mitre att&ck | owasp ml top 10,2,2,SOURCE_ORDER_VARIATION,"MITRE ATT&CK, OWASP ML Top 10 || OWASP ML Top 10, MITRE ATT&CK"
+mitre att&ck | red teams,2,4,SOURCE_ORDER_VARIATION,"MITRE ATT&CK, Red Teams || Red Teams, MITRE ATT&CK"
+mitre att&ck | sans,2,6,SOURCE_ORDER_VARIATION,"MITRE ATT&CK, SANS || SANS, MITRE ATT&CK"
+mozilla add-on team,2,2,CAPITALIZATION_OR_WHITESPACE_ONLY,Mozilla Add-On Team || Mozilla Add-on Team
+nist | owasp,2,12,SOURCE_ORDER_VARIATION,"NIST, OWASP || OWASP, NIST"
+nist ai rmf | owasp,2,3,SOURCE_ORDER_VARIATION,"NIST AI RMF, OWASP || OWASP, NIST AI RMF"
+npm docs,3,6,CAPITALIZATION_OR_WHITESPACE_ONLY,NPM Docs || npm Docs || npm docs
+obfuscator.io,2,2,CAPITALIZATION_OR_WHITESPACE_ONLY,Obfuscator.io || obfuscator.io
+openai | owasp llm top 10,2,2,SOURCE_ORDER_VARIATION,"OWASP LLM Top 10, OpenAI || OpenAI, OWASP LLM Top 10"
+openai docs | owasp,2,9,SOURCE_ORDER_VARIATION,"OWASP, OpenAI Docs || OpenAI Docs, OWASP"
+openai red team | owasp,2,7,SOURCE_ORDER_VARIATION,"OWASP, OpenAI Red Team || OpenAI Red Team, OWASP"
+openzeppelin | owasp,2,3,SOURCE_ORDER_VARIATION,"OWASP, OpenZeppelin || OpenZeppelin, OWASP"
+openzeppelin | solidity docs,2,5,SOURCE_ORDER_VARIATION,"OpenZeppelin, Solidity Docs || Solidity Docs, OpenZeppelin"
+openzeppelin | trail of bits,2,5,SOURCE_ORDER_VARIATION,"OpenZeppelin, Trail of Bits || Trail of Bits, OpenZeppelin"
+ot red team,2,3,CAPITALIZATION_OR_WHITESPACE_ONLY,OT Red Team || OT red team
+owasp | portswigger,2,41,SOURCE_ORDER_VARIATION,"OWASP, PortSwigger || PortSwigger, OWASP"
+owasp | portswigger labs,2,11,SOURCE_ORDER_VARIATION,"OWASP, PortSwigger Labs || PortSwigger Labs, OWASP"
+owasp | python docs,2,3,SOURCE_ORDER_VARIATION,"OWASP, Python Docs || Python Docs, OWASP"
+owasp | red team notes,2,3,SOURCE_ORDER_VARIATION,"OWASP, Red Team Notes || Red Team Notes, OWASP"
+owasp | redis docs,2,2,SOURCE_ORDER_VARIATION,"OWASP, Redis Docs || Redis Docs, OWASP"
+owasp | rfc 7231,2,2,SOURCE_ORDER_VARIATION,"OWASP, RFC 7231 || RFC 7231, OWASP"
+owasp | sans,2,55,SOURCE_ORDER_VARIATION,"OWASP, SANS || SANS, OWASP"
+owasp | tensorflow docs,2,3,SOURCE_ORDER_VARIATION,"OWASP, TensorFlow Docs || TensorFlow Docs, OWASP"
+physical security lab,2,2,CAPITALIZATION_OR_WHITESPACE_ONLY,Physical Security Lab || Physical security lab
+pypi research,2,3,CAPITALIZATION_OR_WHITESPACE_ONLY,PyPI Research || PyPI research
+real attack,2,2,CAPITALIZATION_OR_WHITESPACE_ONLY,Real Attack || Real attack
+real case,2,6,CAPITALIZATION_OR_WHITESPACE_ONLY,Real Case || Real case
+real-world inspired,3,12,CAPITALIZATION_OR_WHITESPACE_ONLY,Real-World Inspired || Real-world Inspired || Real-world inspired
+real-world malware case,2,2,CAPITALIZATION_OR_WHITESPACE_ONLY,Real-World Malware Case || Real-world malware case
+real-world research,2,2,CAPITALIZATION_OR_WHITESPACE_ONLY,Real-World Research || Real-world research
+red team labs,2,4,CAPITALIZATION_OR_WHITESPACE_ONLY,Red Team Labs || Red team labs
+red team sim,2,4,CAPITALIZATION_OR_WHITESPACE_ONLY,Red Team Sim || Red team sim
+research,2,31,CAPITALIZATION_OR_WHITESPACE_ONLY,Research || research
+research blogs,2,4,CAPITALIZATION_OR_WHITESPACE_ONLY,Research Blogs || Research blogs
+research lab,2,8,CAPITALIZATION_OR_WHITESPACE_ONLY,Research Lab || Research lab
+research papers,2,63,CAPITALIZATION_OR_WHITESPACE_ONLY,Research Papers || Research papers
+reverse engineering blogs,2,2,CAPITALIZATION_OR_WHITESPACE_ONLY,Reverse Engineering Blogs || Reverse engineering blogs
+reverse engineering forums,2,3,CAPITALIZATION_OR_WHITESPACE_ONLY,Reverse Engineering Forums || Reverse engineering forums
+sans dfir poster,2,5,CAPITALIZATION_OR_WHITESPACE_ONLY,SANS DFIR Poster || SANS DFIR poster
+security conference demos,2,3,CAPITALIZATION_OR_WHITESPACE_ONLY,Security Conference Demos || Security conference demos

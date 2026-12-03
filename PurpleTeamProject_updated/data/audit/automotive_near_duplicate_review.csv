@@ -1,0 +1,2 @@
+Record_ID_1,Record_ID_2,Shared_Title,Proposed_Attack_Family,Review_Status,Decision,Rationale,Framework_Mapping_Flag
+13146,13160,Bluetooth Stack Overflow in Infotainment,Bluetooth Stack Exploitation,POTENTIAL_NEAR_DUPLICATE,RETAIN_BOTH_PENDING_MANUAL_REVIEW,"Same title and broad vulnerability scenario, but tools, descriptions, impacts, detection methods, solutions and sources differ.","TA0001 is a tactic identifier, not a technique identifier."

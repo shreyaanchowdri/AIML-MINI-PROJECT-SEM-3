@@ -1,0 +1,43 @@
+Record_ID,Title,Candidate_ATLAS_ID,Candidate_ATLAS_Name,Cosine_Similarity
+1248,Data Leakage via Prompt Injection,AML.T0061,LLM Prompt Self-Replication,0.129434
+964,Multi-Modal Poisoning,AML.T0129,Triggers in Multimodal Inputs,0.105115
+953,Backdoor Injection (Trigger Poison),AML.T0043.004,Insert Backdoor Trigger,0.100369
+1516,Backdoor Activation Attribution Confusion,AML.T0043.004,Insert Backdoor Trigger,0.090583
+955,Clean-Label Poisoning,AML.T0020,Training Data Poisoning,0.090402
+1582,Label Injection via Training Data,AML.T0020,Training Data Poisoning,0.090401
+1247,Jailbreaking Prompt Injection,AML.T0051,LLM Prompt Injection,0.080589
+952,Label Flipping Attack,AML.T0020,Training Data Poisoning,0.080567
+1250,Context Contamination (History Injection),AML.T0080.001,Thread,0.07978
+956,Targeted Data Poisoning (Trojan),AML.T0020,Training Data Poisoning,0.077419
+969,Poisoning Transfer Learning Base Models,AML.T0010.003,Model,0.074932
+1254,Prompt Injection via API Chaining,AML.T0061,LLM Prompt Self-Replication,0.073344
+1577,Feedback Loop Poisoning,AML.T0024.000,Infer Training Data Membership,0.072893
+967,Label Manipulation in Federated Learning,AML.T0020,Training Data Poisoning,0.071758
+961,Metadata Poisoning,AML.T0129,Triggers in Multimodal Inputs,0.071556
+1251,Suffix Injection,AML.T0051,LLM Prompt Injection,0.069105
+971,Poisoning in Data Augmentation Pipelines,AML.T0020,Training Data Poisoning,0.067237
+1258,Encoded Prompt Injection,AML.T0056,Extract LLM System Prompt,0.064901
+1501,Bias via Missing Data Exploit,AML.T0059,Erode Dataset Integrity,0.063908
+1121,Adversarial Example Attack (Classic Evasion),AML.T0043.000,White-Box Optimization,0.063409
+1574,Suggested Label Injection,AML.T0046,Spamming AI System with Chaff Data,0.061224
+1572,Query Selection Poisoning in Active Learning,AML.T0020,Training Data Poisoning,0.058937
+957,Gradient Manipulation (Optimizing Poison),AML.T0020,Training Data Poisoning,0.058257
+1506,Model Inversion via SHAP Probing,AML.T0024.000,Infer Training Data Membership,0.055305
+1598,LLM Autonomy Misuse with API Trust,AML.T0041,Physical Environment Access,0.053418
+1249,Instruction Hiding (Sandwich Attack),AML.T0061,LLM Prompt Self-Replication,0.052274
+1591,Weak Supervision Exploitation,AML.T0010.002,Data,0.051068
+1518,Model Extraction via Explainability Calls,AML.T0024.002,Extract AI Model,0.049753
+1122,Feature Removal / Injection Attack,AML.T0080.000,Memory,0.049692
+965,Embedding Space Pollution,AML.T0013,Discover AI Model Ontology,0.048928
+1573,Labeling Interface Compromise,AML.T0010.002,Data,0.048022
+1594,Cloud API to LLM Trust Exploit,AML.T0017.001,Autonomous Exploit Development,0.044671
+954,Availability Attack (Random Noise),AML.T0020,Training Data Poisoning,0.042752
+1585,Data Drift via Label Suggestion Poisoning,AML.T0018.001,Modify AI Model Architecture,0.042445
+1502,Attribution Misdirection,AML.T0020,Training Data Poisoning,0.042154
+1512,Targeted Explanation Discrediting,AML.T0070,RAG Poisoning,0.040228
+960,Label Drift Poisoning in Continual Learning,AML.T0031,Erode AI Model Integrity,0.039286
+1578,Targeted Class Mislabeling,AML.T0096,AI Service API,0.037146
+1509,Cross-Example Attribution Abuse,AML.T0063,Discover AI Model Outputs,0.035251
+1580,Low-Confidence Suggestion Poisoning,AML.T0034,Cost Harvesting,0.033871
+1588,Visual Saliency Misguidance,AML.T0010.002,Data,0.028622
+1579,Label Flip via Uncertainty Maximization,AML.T0043.004,Insert Backdoor Trigger,0.02377

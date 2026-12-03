@@ -1,0 +1,235 @@
+Attack_Type_Audit,Record_Count,Category_Count,Categories
+Privilege Escalation,61,10,Blue Team | Cloud Security | DFIR | Insider Threat | IoT / Embedded Devices | Operating System Exploits | Red Team | Virtualization & Container Security → Defensive Evasion & Persistence → 🛡️ Evading Container Security Tools | Web Application Security | Zero-Day Research / Fuzzing → Exploit Development
+Reconnaissance,19,9,Automotive / CPS | Automotive / Cyber-Physical Systems → ECU Reverse Engineering | Automotive / Cyber-Physical Systems → Wireless Communication Attacks | Blue Team | Cloud Security | DFIR | Insider Threat | IoT / Embedded Devices | Zero-Day Research / Fuzzing
+Information Disclosure,9,9,AI Agents & LLM Exploits | Automotive / Cyber-Physical Systems → Infotainment System Hacking | Cloud Security | Insider Threat | IoT / Embedded Devices | Network Security | SCADA/ICS | Virtualization & Container Security → Defensive Evasion & Persistence → 🛡️ Evading Container Security Tools | Web Application Security
+Replay Attack,14,7,Automotive / Cyber-Physical Systems | Automotive / Cyber-Physical Systems → CAN Bus Injection | Automotive / Cyber-Physical Systems → Remote Keyless Entry Exploits | Automotive / Cyber-Physical Systems → Wireless Communication Attacks | IoT / Embedded Devices | SCADA/ICS | Wireless Attacks (Advanced)
+API Abuse,8,7,Automotive / CPS → Firmware Over-The-Air (FOTA) Abuse | Automotive / Cyber-Physical Systems | Automotive / Cyber-Physical Systems → Remote Keyless Entry Exploits | Automotive / Cyber-Physical Systems → Wireless Communication Attacks | Blue Team | Network Security | Virtualization & Container Security → Defensive Evasion & Persistence → 🛡️ Evading Container Security Tools
+Social Engineering,7,7,AI Agents & LLM Exploits | Automotive / CPS → Firmware Over-The-Air (FOTA) Abuse | Blue Team | Insider Threat | Supply Chain Attacks | Supply Chain Attacks → Dependency Confusion | Wireless Attacks (Advanced)
+Data Exfiltration,52,6,Blue Team | Cloud Security | DevSecOps & CI/CD Security | Insider Threat | Mobile Security | Supply Chain Attacks
+Memory Corruption,10,6,Automotive / Cyber-Physical Systems | Automotive / Cyber-Physical Systems → Wireless Communication Attacks | Zero-Day Research / Fuzzing | Zero-Day Research / Fuzzing → Exploit Development | Zero-Day Research / Fuzzing → Exploit Development (Optional / Advanced) | Zero-Day Research / Fuzzing → Reverse Engineering the Binary
+Static Analysis,9,6,Automotive / CPS | Automotive / Cyber-Physical Systems → Remote Keyless Entry Exploits | DFIR | Network Security | Zero-Day Research / Fuzzing | Zero-Day Research / Fuzzing → Reverse Engineering the Binary
+Supply Chain Attack,7,6,Mobile Security | Network Security | Operating System Exploits | SCADA/ICS | Satellite & Space Infrastructure Security | Virtualization & Container Security → Defensive Evasion & Persistence → 🛡️ Evading Container Security Tools
+Spoofing,22,5,Automotive / Cyber-Physical Systems | Automotive / Cyber-Physical Systems → CAN Bus Injection | Automotive / Cyber-Physical Systems → Wireless Communication Attacks | Mobile Security | Satellite & Space Infrastructure Security
+Authentication Bypass,8,5,Automotive / Cyber-Physical Systems → Wireless Communication Attacks | Blockchain / Web3 | Cloud Security | IoT / Embedded Devices | Web Application Security
+Browser Extension Abuse,6,5,Blue Team | Browser Security → Cookie Theft & Session Hijacking | Insider Threat | Supply Chain Attacks | Web Application Security
+Protocol Abuse,6,5,Automotive / Cyber-Physical Systems | Automotive / Cyber-Physical Systems → Wireless Communication Attacks | IoT / Embedded Devices | SCADA/ICS | Wireless Attacks (Advanced)
+Dependency Confusion,91,4,Mobile Security | Supply Chain Attacks | Supply Chain Attacks → Dependency Confusion | Supply Chain Attacks → Dependency Confusion & Malicious Libraries
+Lateral Movement,27,4,Blue Team | Cloud Security | DFIR | Virtualization & Container Security → Defensive Evasion & Persistence → 🛡️ Evading Container Security Tools
+Fault Injection,14,4,Cryptography Attacks | Physical / Hardware Attacks | Quantum Cryptography & Post-Quantum Threats | Zero-Day Research / Fuzzing
+Brute Force,9,4,Automotive / Cyber-Physical Systems → ECU Reverse Engineering | Automotive / Cyber-Physical Systems → Remote Keyless Entry Exploits | Email & Messaging Protocol Exploits | Web Application Security
+Insider Threat,8,4,Blue Team | DFIR | Satellite & Space Infrastructure Security | Supply Chain Attacks
+SIM Swap,8,4,Automotive / Cyber-Physical Systems → Firmware Over-The-Air (FOTA) Abuse | Automotive / Cyber-Physical Systems → Wireless Communication Attacks | Malware & Threat | Physical / Hardware Attacks
+Sandbox Escape,5,4,Operating System Exploits | Zero-Day Research / Fuzzing | Zero-Day Research / Fuzzing → Exploit Development | Zero-Day Research / Fuzzing → Reporting & Responsible Disclosure
+Supply Chain Compromise,5,4,Automotive / CPS → Firmware Over-The-Air (FOTA) Abuse | Automotive / Cyber-Physical Systems → Wireless Communication Attacks | Red Team | SCADA/ICS
+Command Injection,4,4,Automotive / Cyber-Physical Systems → Vehicle Control Manipulation | IoT / Embedded Devices | Mobile Security | Zero-Day Research / Fuzzing → Exploit Development
+Credential Exposure,4,4,Blue Team | Cloud Security | DevSecOps & CI/CD Security | Web Application Security
+Denial of Service,4,4,Automotive / Cyber-Physical Systems → Wireless Communication Attacks | Blue Team | Insider Threat | SCADA/ICS
+Firmware Exploit,4,4,Automotive / Cyber-Physical Systems | Automotive / Cyber-Physical Systems → Remote Keyless Entry Exploits | Automotive / Cyber-Physical Systems → Wireless Communication Attacks | SCADA/ICS
+Passive Recon,4,4,Blue Team | Insider Threat | IoT / Embedded Devices | Wireless Attacks (Advanced)
+Remote Code Execution,4,4,Automotive / Cyber-Physical Systems → Wireless Communication Attacks | SCADA/ICS | Satellite & Space Infrastructure Security | Zero-Day Research / Fuzzing → Exploit Development
+Malicious Extension,28,3,Browser Security → Browser Extension Abuse | Browser Security → Cookie Theft & Session Hijacking | DFIR
+Media File Exploit,23,3,Automotive / Cyber-Physical Systems | Automotive / Cyber-Physical Systems → Infotainment System Hacking | Zero-Day Research / Fuzzing
+Timing Side-Channel,11,3,IoT / Embedded Devices | Physical / Hardware Attacks | Quantum Cryptography & Post-Quantum Threats
+Typosquatting,10,3,Supply Chain Attacks | Supply Chain Attacks → Dependency Confusion | Supply Chain Attacks → Dependency Confusion & Malicious Libraries
+Anomaly Detection,9,3,Automotive / Cyber-Physical Systems → Defensive & Real-Time Monitoring Tactics | Blue Team | DFIR
+Local Privilege Escalation,7,3,AI/ML Security | Operating System Exploits | Virtualization & Container Security → Defensive Evasion & Persistence → 🛡️ Evading Container Security Tools
+Integer Overflow,6,3,Blockchain / Web3 | Zero-Day Research / Fuzzing → Reverse Engineering the Binary | Zero-Day Research / Fuzzing → Vulnerability Classification
+Persistence Mechanism,5,3,Blue Team | DFIR | Supply Chain Attacks
+Race Condition,5,3,Automotive / Cyber-Physical Systems → Firmware Over-The-Air (FOTA) Abuse | Zero-Day Research / Fuzzing | Zero-Day Research / Fuzzing → Vulnerability Classification
+Wireless Recon,5,3,Insider Threat | Physical / Hardware Attacks | SCADA/ICS
+Denial-of-Service,4,3,Automotive / Cyber-Physical Systems → CAN Bus Injection | Automotive / Cyber-Physical Systems → Wireless Communication Attacks | Wireless Attacks (Advanced)
+LIDAR Spoofing,4,3,Automotive / CPS → Sensor Spoofing | Automotive / CPS → Sensor Spoofing & Physical Layer Attacks | Automotive / Cyber-Physical Systems
+Radar Spoofing,4,3,Automotive / CPS → Sensor Spoofing | Automotive / CPS → Sensor Spoofing & Physical Layer Attacks | Automotive / Cyber-Physical Systems
+Reverse Engineering,4,3,Automotive / CPS | Automotive / Cyber-Physical Systems | Automotive / Cyber-Physical Systems → Wireless Communication Attacks
+Session Hijack,4,3,Insider Threat | IoT / Embedded Devices | Physical / Hardware Attacks
+Cache Poisoning,3,3,IoT / Embedded Devices | Supply Chain Attacks → Dependency Confusion | Virtualization & Container Security → Defensive Evasion & Persistence → 🛡️ Evading Container Security Tools
+Data Tampering,3,3,Insider Threat | IoT / Embedded Devices | SCADA/ICS
+Downgrade Attack,3,3,Automotive / CPS → Firmware Over-The-Air (FOTA) Abuse | IoT / Embedded Devices | Wireless Attacks (Advanced)
+Firmware Downgrade,3,3,Automotive / Cyber-Physical Systems → Firmware Over-The-Air (FOTA) Abuse | Automotive / Cyber-Physical Systems → Remote Keyless Entry Exploits | Quantum Cryptography & Post-Quantum Threats
+Initial Access,3,3,Blue Team | DFIR | DevSecOps & CI/CD Security
+Log Tampering,3,3,Blue Team | DFIR | Virtualization & Container Security → Defensive Evasion & Persistence → 🛡️ Evading Container Security Tools
+Protocol Misuse,3,3,Automotive / Cyber-Physical Systems | Automotive / Cyber-Physical Systems → ECU Reverse Engineering | Insider Threat
+Remote Command Execution,3,3,Blue Team | IoT / Embedded Devices | Red Team
+Scripting Abuse,3,3,DFIR | Insider Threat | SCADA/ICS
+Session Hijacking,3,3,Email & Messaging Protocol Exploits | IoT / Embedded Devices | Web Application Security
+Signal Replay,3,3,Automotive / Cyber-Physical Systems → Remote Keyless Entry Exploits | Physical / Hardware Attacks | Quantum Cryptography & Post-Quantum Threats
+Task Scheduler Abuse,3,3,Insider Threat | Red Team | Supply Chain Attacks
+Malicious Libraries,74,2,Supply Chain Attacks | Supply Chain Attacks → Dependency Confusion & Malicious Libraries
+Default Credentials Exploitation,51,2,IoT / Embedded Devices | Network Security
+Resource Exhaustion,39,2,Satellite & Space Infrastructure Security | Wireless Attacks (Advanced)
+Timeline Analysis,32,2,Blue Team | DFIR
+Physical Access Exploit,31,2,Insider Threat | Physical / Hardware Attacks
+GPS Jamming,26,2,Automotive / CPS → Sensor Spoofing & Physical Layer Attacks | Satellite & Space Infrastructure Security
+GPS Spoofing,26,2,Automotive / CPS → Sensor Spoofing & Physical Layer Attacks | Satellite & Space Infrastructure Security
+DNS Tunneling,23,2,DFIR | Malware & Threat
+Business Email Compromise (BEC),22,2,Email & Messaging Protocol Exploits | Red Team
+Stored XSS,22,2,Browser Security → Cookie Theft & Session Hijacking | Browser Security → Cross-Site Scripting (XSS)
+Zigbee Key Extraction,21,2,IoT / Embedded Devices | Wireless Attacks (Advanced)
+Message Replay,18,2,Automotive / Cyber-Physical Systems → Wireless Communication Attacks | Email & Messaging Protocol Exploits
+DOM-Based XSS,16,2,Browser Security → Cross-Site Scripting (XSS) | Web Application Security
+Relay Attack,16,2,Automotive / Cyber-Physical Systems | Automotive / Cyber-Physical Systems → Remote Keyless Entry Exploits
+Reflected XSS,15,2,Browser Security → Cross-Site Scripting (XSS) | Web Application Security
+Threat Hunting,15,2,DFIR | Satellite & Space Infrastructure Security
+Drive-by Download,12,2,Malware & Threat | Red Team
+Eavesdropping,11,2,Satellite & Space Infrastructure Security | Wireless Attacks (Advanced)
+Remote Code Execution (RCE),10,2,AI Agents & LLM Exploits | AI/ML Security
+Cross-Site Scripting (XSS),9,2,AI Agents & LLM Exploits | Web Application Security
+Command and Control (C2),8,2,Blue Team | Cloud Security
+Server-Side Request Forgery (SSRF),8,2,AI Agents & LLM Exploits | AI/ML Security
+Use-After-Free,8,2,Zero-Day Research / Fuzzing | Zero-Day Research / Fuzzing → Vulnerability Classification
+Power Side-Channel,7,2,IoT / Embedded Devices | Quantum Cryptography & Post-Quantum Threats
+Detection,6,2,DFIR | Satellite & Space Infrastructure Security
+Type Confusion,6,2,Zero-Day Research / Fuzzing | Zero-Day Research / Fuzzing → Vulnerability Classification
+Defense Evasion,5,2,Blue Team | Cloud Security
+Evasion,5,2,Blue Team | Mobile Security
+Registry Abuse,5,2,Insider Threat | Supply Chain Attacks
+Stack Overflow,5,2,Zero-Day Research / Fuzzing | Zero-Day Research / Fuzzing → Vulnerability Classification
+Voice Phishing (Vishing),5,2,Insider Threat | Red Team
+window.opener Abuse,5,2,Browser Security → SOP (Same-Origin Policy) Bypass | Browser Security → Tabnabbing / Tab Hijacking
+CAN Bus Injection,4,2,Automotive / Cyber-Physical Systems | Automotive / Cyber-Physical Systems → Vehicle Control Manipulation
+Denial of Service (DoS),4,2,Blockchain / Web3 | Cloud Security
+Firmware Tampering,4,2,Automotive / CPS → Firmware Over-The-Air (FOTA) Abuse | Physical / Hardware Attacks
+Memory Dump,4,2,Automotive / CPS | Physical / Hardware Attacks
+Network Protocol Fuzzing,4,2,Zero-Day Research / Fuzzing | Zero-Day Research / Fuzzing → Fuzzer Configuration
+Null Pointer Dereference,4,2,Zero-Day Research / Fuzzing | Zero-Day Research / Fuzzing → Vulnerability Classification
+Power Fault Injection,4,2,Cryptography Attacks | Physical / Hardware Attacks
+Registry Poisoning,4,2,Supply Chain Attacks | Virtualization & Container Security → Defensive Evasion & Persistence → 🛡️ Evading Container Security Tools
+Reporting,4,2,DFIR | Zero-Day Research / Fuzzing → Reporting & Responsible Disclosure
+Thermal Side-Channel,4,2,IoT / Embedded Devices | Quantum Cryptography & Post-Quantum Threats
+Acoustic Side-Channel Attack,3,2,Cryptography Attacks | Quantum Cryptography & Post-Quantum Threats
+Argument-Based Fuzzing,3,2,Zero-Day Research / Fuzzing | Zero-Day Research / Fuzzing → Fuzzer Configuration
+Code Injection,3,2,Blue Team | DFIR
+DNS Rebinding,3,2,Browser Security → Cookie Theft & Session Hijacking | DFIR
+Data Poisoning,3,2,Mobile Security | Operating System Exploits
+Firmware Downgrade Attack,3,2,Automotive / Cyber-Physical Systems → Firmware Over-The-Air (FOTA) Abuse | SCADA/ICS
+Fleet Monitoring,3,2,Automotive / Cyber-Physical Systems | Automotive / Cyber-Physical Systems → Defensive & Real-Time Monitoring Tactics
+HID Injection,3,2,Physical / Hardware Attacks | Quantum Cryptography & Post-Quantum Threats
+Identity Spoofing,3,2,SCADA/ICS | Wireless Attacks (Advanced)
+Lateral Movement via SMB,3,2,Blue Team | DFIR
+Misconfigured Logging,3,2,Browser Security → Cookie Theft & Session Hijacking | DevSecOps & CI/CD Security
+Obfuscation,3,2,DFIR | Insider Threat
+Optical Fault Injection,3,2,Cryptography Attacks | Quantum Cryptography & Post-Quantum Threats
+Optical Side-Channel,3,2,IoT / Embedded Devices | Quantum Cryptography & Post-Quantum Threats
+Physical Social Engineering,3,2,Insider Threat | Red Team
+Privilege Abuse,3,2,Insider Threat | Virtualization & Container Security → Defensive Evasion & Persistence → 🛡️ Evading Container Security Tools
+Privilege Escalation / Persistence,3,2,AI/ML Security | Cloud Security
+Prompt Injection,3,2,Mobile Security | Network Security
+Protocol Fuzzing,3,2,Satellite & Space Infrastructure Security | Zero-Day Research / Fuzzing
+RF Replay,3,2,Automotive / Cyber-Physical Systems → Remote Keyless Entry Exploits | Automotive / Cyber-Physical Systems → Sensor Spoofing & Physical Layer Attacks
+Responsible Disclosure,3,2,Zero-Day Research / Fuzzing | Zero-Day Research / Fuzzing → Reporting & Responsible Disclosure
+Signal Spoofing,3,2,Automotive / Cyber-Physical Systems | Physical / Hardware Attacks
+Wireless Downgrade,3,2,Quantum Cryptography & Post-Quantum Threats | SCADA/ICS
+Wireless Exploit,3,2,Automotive / Cyber-Physical Systems | Automotive / Cyber-Physical Systems → Infotainment System Hacking
+API Key Exposure,2,2,DevSecOps & CI/CD Security | Satellite & Space Infrastructure Security
+Account Takeover,2,2,Mobile Security | Supply Chain Attacks
+ActiveX Shell Execution,2,2,Red Team | Supply Chain Attacks
+Alternate Data Stream (ADS) Abuse,2,2,Red Team | Supply Chain Attacks
+Archive Extraction Path Traversal,2,2,AI Agents & LLM Exploits | Web Application Security
+Artifact Tampering,2,2,Supply Chain Attacks | Virtualization & Container Security → Defensive Evasion & Persistence → 🛡️ Evading Container Security Tools
+Audio-Based Exploit,2,2,Automotive / Cyber-Physical Systems | Automotive / Cyber-Physical Systems → Infotainment System Hacking
+BLE Spoofing,2,2,Automotive / Cyber-Physical Systems → Remote Keyless Entry Exploits | IoT / Embedded Devices
+Beacon Spoofing,2,2,IoT / Embedded Devices | Quantum Cryptography & Post-Quantum Threats
+Bluetooth Eavesdropping,2,2,Physical / Hardware Attacks | Quantum Cryptography & Post-Quantum Threats
+Bluetooth Exploitation,2,2,Automotive / Cyber-Physical Systems → Remote Keyless Entry Exploits | Automotive / Cyber-Physical Systems → Wireless Communication Attacks
+Buffer Overflow,2,2,Zero-Day Research / Fuzzing | Zero-Day Research / Fuzzing → Reverse Engineering the Binary
+Build Artifact Poisoning,2,2,DevSecOps & CI/CD Security | Supply Chain Attacks
+Build System Abuse,2,2,DevSecOps & CI/CD Security | Supply Chain Attacks
+CAN Injection,2,2,Automotive / Cyber-Physical Systems → Vehicle Control Manipulation | Automotive / Cyber-Physical Systems → Vehicle Control Manipulation (Safety-Critical)
+CFG Bypass,2,2,Zero-Day Research / Fuzzing | Zero-Day Research / Fuzzing → Exploit Development
+CORS Abuse,2,2,Browser Security → Cookie Theft & Session Hijacking | Browser Security → SOP (Same-Origin Policy) Bypass
+CPU Cache Side-Channel,2,2,Cryptography Attacks | Mobile Security
+Clickjacking / UI Redressing,2,2,AI Agents & LLM Exploits | Web Application Security
+Cloud API Abuse,2,2,Automotive / Cyber-Physical Systems → Remote Keyless Entry Exploits | IoT / Embedded Devices
+Cloud Storage Exposure,2,2,IoT / Embedded Devices | Web Application Security
+Code Execution,2,2,Operating System Exploits | Zero-Day Research / Fuzzing → Exploit Development
+Code Injection via eval(),2,2,AI Agents & LLM Exploits | Web Application Security
+Config File Exploit,2,2,Operating System Exploits | SCADA/ICS
+Config Override,2,2,IoT / Embedded Devices | Virtualization & Container Security → Defensive Evasion & Persistence → 🛡️ Evading Container Security Tools
+Control Flow Hijack,2,2,Zero-Day Research / Fuzzing → Exploit Development | Zero-Day Research / Fuzzing → Reverse Engineering the Binary
+Covert Exfiltration,2,2,Blue Team | Virtualization & Container Security → Defensive Evasion & Persistence → 🛡️ Evading Container Security Tools
+Credential Dumping,2,2,Blue Team | DFIR
+Credential Harvesting,2,2,Insider Threat | Wireless Attacks (Advanced)
+Credential Leakage,2,2,AI Data Leakage & Privacy Risks | IoT / Embedded Devices
+Credential Phishing,2,2,Satellite & Space Infrastructure Security | Virtualization & Container Security → Defensive Evasion & Persistence → 🛡️ Evading Container Security Tools
+Credential Stuffing,2,2,Email & Messaging Protocol Exploits | IoT / Embedded Devices
+DLL Execution via Rundll32,2,2,Red Team | Supply Chain Attacks
+DLL Injection,2,2,Insider Threat | SCADA/ICS
+DNS Hijacking,2,2,Network Security | Virtualization & Container Security → Defensive Evasion & Persistence → 🛡️ Evading Container Security Tools
+Data Exfiltration via DNS,2,2,Network Security | Virtualization & Container Security → Defensive Evasion & Persistence → 🛡️ Evading Container Security Tools
+Data Integrity Attack,2,2,SCADA/ICS | Satellite & Space Infrastructure Security
+Data Leakage,2,2,Blue Team | Insider Threat
+Data Obfuscation,2,2,Blue Team | Insider Threat
+Defensive Monitoring,2,2,Automotive / Cyber-Physical Systems | Automotive / Cyber-Physical Systems → Defensive & Real-Time Monitoring Tactics
+Device Enumeration,2,2,Insider Threat | IoT / Embedded Devices
+DoS,2,2,Automotive / Cyber-Physical Systems | IoT / Embedded Devices
+Dynamic Data Exchange Exploit,2,2,Malware & Threat | Red Team
+EEPROM Extraction,2,2,Automotive / Cyber-Physical Systems → ECU Reverse Engineering | Physical / Hardware Attacks
+Electromagnetic Side-Channel,2,2,IoT / Embedded Devices | Mobile Security
+Encoded Payload Execution,2,2,DevSecOps & CI/CD Security | Operating System Exploits
+Fake Credential Prompt,2,2,Red Team | Supply Chain Attacks
+File Format Fuzzing,2,2,Zero-Day Research / Fuzzing | Zero-Day Research / Fuzzing → Fuzzer Configuration
+File System Manipulation,2,2,Red Team | Supply Chain Attacks
+Firmware Dump,2,2,Automotive / CPS | Physical / Hardware Attacks
+Git Submodule Injection,2,2,Supply Chain Attacks | Virtualization & Container Security → Defensive Evasion & Persistence → 🛡️ Evading Container Security Tools
+HTML Help Exploitation,2,2,Red Team | Supply Chain Attacks
+Hardware Exploit,2,2,Automotive / Cyber-Physical Systems | Insider Threat
+Heap Corruption,2,2,Operating System Exploits | Zero-Day Research / Fuzzing → Reverse Engineering the Binary
+Heap Exploitation,2,2,Zero-Day Research / Fuzzing | Zero-Day Research / Fuzzing → Exploit Development (Optional / Advanced)
+Info Disclosure,2,2,Cloud Security | Wireless Attacks (Advanced)
+Init Container Abuse,2,2,Blue Team | Virtualization & Container Security → Defensive Evasion & Persistence → 🛡️ Evading Container Security Tools
+Input Evasion,2,2,Mobile Security | Network Security
+Integrity Verification,2,2,Automotive / Cyber-Physical Systems → Defensive & Real-Time Monitoring Tactics | DFIR
+Kernel Exploitation,2,2,Zero-Day Research / Fuzzing → Exploit Development | Zero-Day Research / Fuzzing → Exploit Development (Optional / Advanced)
+Living Off The Land,2,2,DFIR | Malware & Threat
+Log Evasion,2,2,Blue Team | Insider Threat
+Logic-Based Execution,2,2,Red Team | Supply Chain Attacks
+Malicious Package Injection,2,2,Operating System Exploits | Supply Chain Attacks
+Memory Disclosure,2,2,Zero-Day Research / Fuzzing | Zero-Day Research / Fuzzing → Exploit Development
+Memory Leak,2,2,Zero-Day Research / Fuzzing | Zero-Day Research / Fuzzing → Reporting & Responsible Disclosure
+Memory Leak Analysis,2,2,Zero-Day Research / Fuzzing | Zero-Day Research / Fuzzing → Automation and Scaling
+Message Injection,2,2,Automotive / Cyber-Physical Systems → Vehicle Control Manipulation | IoT / Embedded Devices
+Multi-Stage Payload Delivery,2,2,Red Team | Supply Chain Attacks
+Network Fuzzing,2,2,Zero-Day Research / Fuzzing | Zero-Day Research / Fuzzing → Fuzzer Configuration
+Null Dereference,2,2,Zero-Day Research / Fuzzing → Reverse Engineering the Binary | Zero-Day Research / Fuzzing → Vulnerability Classification
+Output Exploit,2,2,Mobile Security | Network Security
+Persistence via Registry,2,2,Blue Team | SCADA/ICS
+Persistence via Task Scheduler,2,2,Blue Team | Malware & Threat
+Phishing / Social Engineering,2,2,Blockchain / Web3 | Cloud Security
+Plugin Injection,2,2,Mobile Security | Operating System Exploits
+Policy Evasion,2,2,Blue Team | DevSecOps & CI/CD Security
+Privilege Misuse,2,2,Blue Team | Cloud Security
+Process Injection,2,2,DFIR | Red Team
+Prompt Poisoning,2,2,Cloud Security | Mobile Security
+RF Interference,2,2,Automotive / CPS → Sensor Spoofing | Physical / Hardware Attacks
+RF Jamming,2,2,Automotive / Cyber-Physical Systems | Wireless Attacks (Advanced)
+Reconnaissance / Information Disclosure,2,2,AI Agents & LLM Exploits | Cloud Security
+Remote Code Execution / Persistence,2,2,AI/ML Security | Cloud Security
+Remote Desktop Abuse,2,2,Insider Threat | SCADA/ICS
+Return-Oriented Programming (ROP),2,2,Zero-Day Research / Fuzzing → Exploit Development | Zero-Day Research / Fuzzing → Exploit Development (Optional / Advanced)
+Return-to-libc,2,2,Zero-Day Research / Fuzzing | Zero-Day Research / Fuzzing → Exploit Development
+Role Escalation,2,2,Insider Threat | IoT / Embedded Devices
+SMEP Bypass,2,2,Zero-Day Research / Fuzzing | Zero-Day Research / Fuzzing → Exploit Development
+Scheduled Task Abuse,2,2,Red Team | Supply Chain Attacks
+Script Injection,2,2,Browser Security → Cookie Theft & Session Hijacking | Supply Chain Attacks
+Sensor Spoofing,2,2,Automotive / Cyber-Physical Systems | Mobile Security
+Sensor Tampering,2,2,Automotive / CPS → Sensor Spoofing | Physical / Hardware Attacks
+Session Takeover,2,2,IoT / Embedded Devices | SCADA/ICS
+Stack Buffer Overflow,2,2,Zero-Day Research / Fuzzing → Reverse Engineering the Binary | Zero-Day Research / Fuzzing → Vulnerability Classification
+String Obfuscation for AV Evasion,2,2,Red Team | Supply Chain Attacks
+Surveillance,2,2,Blue Team | Insider Threat
+TPMS Spoofing,2,2,Automotive / CPS → Physical Layer Attack | Automotive / CPS → Sensor Spoofing & Physical Layer Attacks
+Task-based Code Execution,2,2,Red Team | Supply Chain Attacks
+Trusted Binary Abuse,2,2,Red Team | Supply Chain Attacks
+USB Drop,2,2,Insider Threat | Physical / Hardware Attacks
+Unauthenticated Access,2,2,Blue Team | SCADA/ICS
+Unauthorized Access,2,2,Cloud Security | SCADA/ICS
+Unauthorized Data Access,2,2,AI/ML Security | SCADA/ICS
+WMI Persistence,2,2,DFIR | Insider Threat
+WMI for Stealth Execution,2,2,Red Team | Supply Chain Attacks
+Web Exploit,2,2,Automotive / Cyber-Physical Systems → Infotainment System Hacking | Cloud Security
+Web Request-Based Downloader,2,2,Red Team | Supply Chain Attacks
+Wireless DoS,2,2,Automotive / Cyber-Physical Systems → Wireless Communication Attacks | SCADA/ICS
+Wireless Injection,2,2,Automotive / Cyber-Physical Systems | SCADA/ICS
+Wireless Interception,2,2,Quantum Cryptography & Post-Quantum Threats | SCADA/ICS
+Wireless Replay,2,2,Automotive / Cyber-Physical Systems | SCADA/ICS
+Worm Propagation,2,2,DFIR | SCADA/ICS

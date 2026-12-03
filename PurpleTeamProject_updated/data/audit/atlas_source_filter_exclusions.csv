@@ -1,0 +1,3 @@
+ID,Title,Category,Attack Type,MITRE Technique,Source
+10602,Feedback Loop Misfires Due to Asynchronous PR Reviews on Security Alerts,DevSecOps & CI/CD Security,Delayed Feedback,T1598,Atlassian DevSecOps Playbook
+11209,Documentation Tab Changes to Jira Login,Browser Security → Tabnabbing / Tab Hijacking,JavaScript-Based Tab Replacement,T1189,Atlassian Docs

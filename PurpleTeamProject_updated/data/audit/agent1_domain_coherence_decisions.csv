@@ -1,0 +1,24 @@
+Original_Category,Record_Count,Sample_Size,Proposed_Domain,Sample_Coherence_Assessment,Review_Rationale,Final_Domain_Decision,Human_Approval
+AI Agents & LLM Exploits,494,10,Artificial Intelligence and Machine Learning,MIXED,Separate AI-agent attacks from conventional web and network attacks.,PENDING,PENDING
+AI Data Leakage & Privacy Risks,502,10,Artificial Intelligence and Machine Learning,MOSTLY_COHERENT,Retain as an AI data privacy and leakage domain; review individual exceptions.,PENDING,PENDING
+AI/ML Security,496,10,Artificial Intelligence and Machine Learning,CONTAMINATED,"Separate AI/ML security records from mobile, operating-system and network attacks.",PENDING,PENDING
+Automotive / CPS,10,10,Automotive and Cyber-Physical Systems,COHERENT_ALIAS_CANDIDATE,Evaluate as an alias of Automotive / Cyber-Physical Systems.,PENDING,PENDING
+Automotive / Cyber-Physical Systems,243,10,Automotive and Cyber-Physical Systems,COHERENT,Retain as the canonical automotive and vehicle cyber-physical domain candidate.,PENDING,PENDING
+Blockchain / Web3,503,10,Blockchain and Web3,MOSTLY_COHERENT,Retain; review social-engineering and general web exceptions.,PENDING,PENDING
+Cloud Security,501,10,Cloud and Virtual Infrastructure,MIXED,"Separate cloud infrastructure attacks from AI/ML, identity and general application attacks.",PENDING,PENDING
+Cryptography Attacks,501,10,Cryptography and Key Management,MIXED,Separate cryptanalysis and cryptographic implementation attacks from general credential attacks.,PENDING,PENDING
+DevSecOps & CI/CD Security,479,10,Software Development and CI/CD,MOSTLY_COHERENT,Retain; distinguish pipeline attacks from defensive scanning and monitoring activities.,PENDING,PENDING
+Email & Messaging Protocol Exploits,500,10,Email and Messaging,MOSTLY_COHERENT,Retain; review general phishing and malware delivery as cross-domain mechanisms.,PENDING,PENDING
+Insider Threat,569,10,"Identity, Access and Insider Threat",THREAT_CONTEXT_NOT_DOMAIN,Represent insider involvement as an actor or threat-context attribute.,PENDING,PENDING
+IoT / Embedded Devices,455,10,IoT and Embedded Systems,MOSTLY_COHERENT,Retain; classify each record by its actual device and mechanism.,PENDING,PENDING
+Malware & Threat,528,10,Malware and Endpoint Security,MOSTLY_COHERENT,"Retain as a malware-focused domain candidate; distinguish delivery, execution and persistence.",PENDING,PENDING
+Mobile Security,500,10,Mobile Systems,CONTAMINATED,Separate mobile-specific attacks from AI/ML and generic prompt attacks.,PENDING,PENDING
+Network Security,501,10,Network and Communications,MIXED,Separate network mechanisms from model inference and AI-specific scenarios.,PENDING,PENDING
+Operating System Exploits,501,10,Operating Systems,MIXED,Retain genuine OS/kernel attacks; reassign unrelated LLM prompt scenarios.,PENDING,PENDING
+Physical / Hardware Attacks,548,10,Physical and Hardware Security,MOSTLY_COHERENT,Retain; distinguish hardware attacks from physical surveillance and insider context.,PENDING,PENDING
+Quantum Cryptography & Post-Quantum Threats,542,10,Quantum and Post-Quantum Security,CONTAMINATED,Separate genuine quantum/PQC security scenarios from general wireless attacks.,PENDING,PENDING
+SCADA/ICS,452,10,Industrial Control Systems,MOSTLY_COHERENT,Retain as an industrial-control domain; review cross-domain supply-chain and cloud scenarios.,PENDING,PENDING
+Satellite & Space Infrastructure Security,515,10,Satellite and Space Systems,MIXED,Separate satellite-specific attacks from general vendor-network and simulation activities.,PENDING,PENDING
+Supply Chain Attacks,469,10,Software and Hardware Supply Chain,MOSTLY_COHERENT,"Retain; distinguish software dependencies, build systems and hardware supply-chain scenarios.",PENDING,PENDING
+Web Application Security,501,10,Web and Application Security,MOSTLY_COHERENT,Retain; review individual cross-domain exceptions.,PENDING,PENDING
+Wireless Attacks (Advanced),535,10,Wireless and Radio Communications,MOSTLY_COHERENT,Retain as a wireless and radio communications domain candidate.,PENDING,PENDING

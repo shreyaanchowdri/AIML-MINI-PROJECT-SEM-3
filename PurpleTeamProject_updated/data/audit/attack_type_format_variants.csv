@@ -1,0 +1,6 @@
+Normalized_Label,Variant_Count,Total_Records,Original_Variants
+sql injection,2,10,'SQL Injection ' || 'SQL Injection'
+argument-based fuzzing,2,3,'Argument-Based Fuzzing' || 'Argument-based fuzzing'
+living off the land,2,2,'Living Off The Land' || 'Living Off the Land'
+malicious package injection,2,2,'Malicious Package Injection' || 'Malicious package injection'
+network fuzzing,2,2,'Network Fuzzing' || 'Network fuzzing'

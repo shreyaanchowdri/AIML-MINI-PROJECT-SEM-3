@@ -1,0 +1,20 @@
+{
+  "file": "/home/shreyaan/PurpleTeamProject/data/raw/purple_team_dataset.csv",
+  "sha256": "d38cc05bad728a4973bc407a99d34d733ffdaa9dad63d80add49b862554c3fa6",
+  "size_bytes": 3512798,
+  "physical_lines": 50005,
+  "potential_section_headers": [
+    {
+      "line": 1,
+      "header": "event_id,timestamp,attack_technique,attack_category,target_system,success_status"
+    },
+    {
+      "line": 10002,
+      "header": "response_id,event_id,detection_time,response_time,detection_method,response_action,effectiveness"
+    },
+    {
+      "line": 20003,
+      "header": "log_id,event_id,timestamp,log_source,log_type,log_message"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+Duplicate_Group,Record_ID,Matching_Record_IDs,Title,Category,Attack_Type,Human_Approval
+EXACT_001,9198,9592,USB Creates Hidden Admin User,Red Team,Privilege Escalation,PENDING
+EXACT_001,9592,9198,USB Creates Hidden Admin User,Red Team,Privilege Escalation,PENDING
+EXACT_002,12438,12448,Detecting WMI Lateral Execution,DFIR,Lateral Movement,PENDING
+EXACT_002,12448,12438,Detecting WMI Lateral Execution,DFIR,Lateral Movement,PENDING
+EXACT_003,12440,12450,RDP Movement Correlation with Firewall Logs,DFIR,Lateral Movement,PENDING
+EXACT_003,12450,12440,RDP Movement Correlation with Firewall Logs,DFIR,Lateral Movement,PENDING
+EXACT_004,12457,12467,Tracing RDP Lateral Movement via Event Logs,DFIR,RDP-Based Lateral Movement,PENDING
+EXACT_004,12467,12457,Tracing RDP Lateral Movement via Event Logs,DFIR,RDP-Based Lateral Movement,PENDING
+EXACT_005,12437,12447,Mapping PsExec Activity Across Subnet,DFIR,Lateral Movement,PENDING
+EXACT_005,12447,12437,Mapping PsExec Activity Across Subnet,DFIR,Lateral Movement,PENDING
+EXACT_006,12435,12445,Tracing SMB Lateral Movement with Zeek,DFIR,Lateral Movement,PENDING
+EXACT_006,12445,12435,Tracing SMB Lateral Movement with Zeek,DFIR,Lateral Movement,PENDING
+EXACT_007,12442,12452,Tracking Internal Pivot with NetFlow,DFIR,Lateral Movement,PENDING
+EXACT_007,12452,12442,Tracking Internal Pivot with NetFlow,DFIR,Lateral Movement,PENDING
+EXACT_008,12460,12470,Detecting SMB Enumeration Before Lateral Movement,DFIR,Reconnaissance,PENDING
+EXACT_008,12470,12460,Detecting SMB Enumeration Before Lateral Movement,DFIR,Reconnaissance,PENDING
+EXACT_009,12461,12471,Tracing Lateral Movement via WMI Commands,DFIR,WMI-Based Lateral Movement,PENDING
+EXACT_009,12471,12461,Tracing Lateral Movement via WMI Commands,DFIR,WMI-Based Lateral Movement,PENDING
+EXACT_010,2246,2249,LLM Orchestrator Running as Root,Cloud Security,Privilege Escalation,PENDING
+EXACT_010,2249,2246,LLM Orchestrator Running as Root,Cloud Security,Privilege Escalation,PENDING

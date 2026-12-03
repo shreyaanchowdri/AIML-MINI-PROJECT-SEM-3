@@ -1,0 +1,84 @@
+{
+    "source_file": "data/raw/purple_team_dataset.csv",
+    "source_sha256_before": "d38cc05bad728a4973bc407a99d34d733ffdaa9dad63d80add49b862554c3fa6",
+    "sections": {
+        "events": {
+            "columns": [
+                "event_id",
+                "timestamp",
+                "attack_technique",
+                "attack_category",
+                "target_system",
+                "success_status"
+            ],
+            "data_rows": 10000,
+            "output_file": "data/processed/purple_events.csv",
+            "first_source_line": 2,
+            "last_source_line": 10001
+        },
+        "responses": {
+            "columns": [
+                "response_id",
+                "event_id",
+                "detection_time",
+                "response_time",
+                "detection_method",
+                "response_action",
+                "effectiveness"
+            ],
+            "data_rows": 10000,
+            "output_file": "data/processed/purple_responses.csv",
+            "first_source_line": 10003,
+            "last_source_line": 20002
+        },
+        "logs": {
+            "columns": [
+                "log_id",
+                "event_id",
+                "timestamp",
+                "log_source",
+                "log_type",
+                "log_message"
+            ],
+            "data_rows": 10000,
+            "output_file": "data/processed/purple_logs.csv",
+            "first_source_line": 20004,
+            "last_source_line": 30003
+        },
+        "network_traffic": {
+            "columns": [
+                "traffic_id",
+                "event_id",
+                "timestamp",
+                "source_ip",
+                "destination_ip",
+                "protocol",
+                "port",
+                "payload_size"
+            ],
+            "data_rows": 10000,
+            "output_file": "data/processed/purple_network_traffic.csv",
+            "first_source_line": 30005,
+            "last_source_line": 40004
+        },
+        "response_metrics": {
+            "columns": [
+                "metric_id",
+                "event_id",
+                "detection_time_seconds",
+                "response_time_seconds",
+                "false_positive_rate",
+                "missed_detection_rate"
+            ],
+            "data_rows": 10000,
+            "output_file": "data/processed/purple_response_metrics.csv",
+            "first_source_line": 40006,
+            "last_source_line": 50005
+        }
+    },
+    "total_data_rows": 50000,
+    "total_section_headers": 5,
+    "structural_validation": "PASSED",
+    "source_sha256_after": "d38cc05bad728a4973bc407a99d34d733ffdaa9dad63d80add49b862554c3fa6",
+    "source_unchanged": true
+}

@@ -1,0 +1,8 @@
+Technique_ID,Exact_Field_Matches,Regex_Extracted_Primary_Records,Global_Inventory_Primary_Records,Regex_vs_Inventory_Match
+T1021,6,31,31,True
+T1059,34,239,239,True
+T1071,8,73,73,True
+T1133,0,27,27,True
+T1190,43,196,196,True
+T1486,19,51,51,True
+T1566,2,69,69,True

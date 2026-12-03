@@ -1,0 +1,96 @@
+ID,Title,Source,MITRE Technique
+8828,AI-Guided Side-Channel Attack via Bluetooth Leakage,Simulated scenario,"T1203 (Exploitation for Client Execution), T1040 (Network Sniffing)"
+8829,Wi-Fi Metadata Analysis with AI to Predict PQ Algorithm Type,Simulated scenario,"T1040 (Network Sniffing), T1596.003 (Search Open Websites/Domains)"
+8830,AI-Powered RFID Eavesdropping for PQ Key Timing Analysis,Simulated scenario,"T1010 (Application Window Discovery), T1040"
+8831,Drone-Based AI Recon to Map PQ IoT Device Activity,Simulated scenario,"T1592.002 (Gather Victim Host Information), T1595"
+8832,AI Exploitation of Quantum Key Distribution Over RF Relay,Simulated scenario,"T1600 (Weaken Encryption), T1586.001 (Compromise Infrastructure)"
+8833,AI-Guided Zigbee Packet Delay Profiling,Simulated,"T1040, T1595.002"
+8834,AI-Facilitated BLE Traffic Clustering for PQ Usage Profiling,Simulated,"T1592.002, T1596"
+8835,AI-Powered Signal Reflection Mapping of PQ IoT Networks,Simulated,"T1595.002, T1600"
+8836,AI-assisted Packet Shaping Detection on Post-Quantum VPNs,Simulated,"T1040, T1600"
+8837,AI-Guided RF Timing Reconstruction in Lattice-based PQ Devices,Simulated,"T1595.002, T1040"
+8838,AI-aided Side-Lobe Leakage Analysis in RF PQ Transmitters,Simulated,"T1600, T1595"
+8839,AI-assisted Anomaly Detection in Mesh PQ Wireless Nodes,Simulated,"T1592.002, T1595"
+8840,Quantum Traffic Behavior Modeling using AI and Wi-Fi Metadata,Simulated,"T1040, T1595.002"
+8841,AI-based Man-in-the-Middle Simulation using RF Replay,Simulated,"T1557.002, T1595.002"
+8842,Voice-Controlled AI-Driven RF Recon in PQ Networks,Simulated,"T1595.002, T1592"
+8843,AI-driven Identification of PQ Cryptographic Patterns via Wi-Fi Handshake Timing,Simulated scenario,"T1040 (Network Sniffing), T1600"
+8844,Predictive AI Model to Forecast PQ Key Rotation via Wireless Traffic Patterns,Simulated scenario,"T1595, T1589"
+8845,AI-Automated Signal Strength Analysis to Map Cryptographic Load in RF PQ Devices,Simulated scenario,"T1592.002, T1040"
+8846,Adversarial AI Injects Noisy Packets to Confuse PQ Protocol Parsers over Wireless,Simulated scenario,"T1210, T1557.002"
+8847,AI-Enabled Beam Pattern Recognition for PQ Antenna Fingerprinting,Simulated scenario,"T1595.002, T1600"
+8888,Downgrade Attack via Dual-Stack Quantum/Legacy Router,Simulated,T1600 - Protocol Downgrade
+8889,Beacon Spoofing Legacy-Only Signal,Simulated,T1557.001 - Adversary-in-the-Middle: Wireless
+8890,Forced Legacy Handshake via Signal Jamming,Simulated,T1496 - Resource Hijacking
+8891,Dual-Mode Device Identity Spoofing,Simulated,T1585.001 - Spoofing: MAC Address
+8892,Legacy VPN Tunnel Injection via Rogue AP,Simulated,T1135 - Network Sniffing
+8893,Legacy Cipher Injection in PQC Wi-Fi Exchange,Simulated,T1600 - Protocol Downgrade
+8894,Dual-Band Redirection to Legacy AP,Simulated,"T1496, T1557.002"
+8895,QR Code-based Onboarding with Legacy Fallback,Simulated,T1204 - User Execution
+8896,Legacy Probe Request Response Attack,Simulated,T1071.001 - Application Layer Protocol
+8897,PQC-Legacy Translation Layer Abuse,Simulated,T1203 - Exploitation for Client Execution
+8898,Fake Firmware Update over Legacy Channel,Simulated,T1542.001 - Firmware
+8899,PQC Device Whitelist Evasion via Legacy Mode,Simulated,T1557 - Adversary in the Middle
+8900,SSID Cloaking for Legacy-Only Devices,Simulated,T1036.003 - Named Pipe Impersonation
+8901,Authentication Relay to Legacy Gateway,Simulated,T1557.003 - Network Sniffing & Relay
+8902,Weak Device Pairing in Mixed Quantum Legacy Mesh,Simulated,T1600 - Protocol Downgrade
+8903,Legacy Responder Replay Attack on PQC Wi-Fi,Simulated,T1003.001 - Credential Dumping
+8904,Side-by-Side SSID Trap for Mixed-Mode PQC Devices,Simulated,T1557.002 - Rogue Wi-Fi
+8905,PQC BLE Pairing Downgrade in Dual-Mode Devices,Simulated,T1600 - Protocol Downgrade
+8906,Rogue Legacy Mesh Node Injection,Simulated,T1557 - Adversary in the Middle
+8907,Interoperability Layer Scan and Memory Dump,Simulated,T1211 - Exploitation for Privilege Escalation
+8908,RF Injection to Desynchronize QKD Messaging,Simulated Case,T0810 (Signal Interference)
+8909,Bluetooth Injection to Hijack QSM Mobile Apps,Simulated Case,T1557.001 (Bluetooth Impersonation)
+8910,Zigbee Relay Attack on Quantum IoT Messaging Nodes,Simulated Case,T1557.002 (Relay via Wireless)
+8911,Wi-Fi Deauthentication to Force QSM Session Reset,Simulated Case,T1565.001 (Protocol Downgrade)
+8912,RFID-Based Spoofing of Quantum Key Cards,Simulated Case,T1557.003 (RFID Spoofing)
+8913,Side-Channel Leakage via Electromagnetic Eavesdropping,Lab Simulation,T1204 (Side-Channel Attack)
+8914,Wi-Fi Evil Twin Attack on PQ Messaging Servers,Simulated Case,T1557.004 (Evil Twin)
+8915,Interfering Quantum Light Transmission in Wireless Optical QSM,Simulated Lab Setup,T1583.003 (Optical Channel Attack)
+8916,Signal Reflection Spoofing for PQ Device Impersonation,Simulated,T1584.001 (Signal Replay)
+8917,NFC Injection in QSM Contactless Smartcards,Research Simulation,T1557.005 (NFC Injection)
+8918,LoRa-Based Key Relay Bypass in Quantum Mesh Messaging,Simulation,T1565.003 (Mesh Interference)
+8919,Zigbee Beacon Spoofing to Hijack Post-Quantum Group Messaging,Simulated Case,T1557.006 (Beacon Injection)
+8920,Bluetooth-Based Downgrade Attack in Quantum Chat App,Educational Simulation,T1562.001 (Protocol Manipulation)
+8921,Drone-Based RF Sniffing of QSM RF Keys in Transit,Lab & Field Simulation,T1583.006 (Over-the-Air Key Leak)
+8922,Infrared Pulse Injection on Optical QSM Terminals,Lab Simulation,T1582.002 (Optical Signal Manipulation)
+8923,Jamming-Based Denial of Quantum Secure Messaging Service,Simulated Case,T1499.001 (Jamming DoS)
+8924,BLE Advertisement Spoofing for QSM Peer Discovery Poisoning,Research Simulation,T1557.001 (Bluetooth Spoofing)
+8925,Exploiting Line-of-Sight Optical Quantum Messaging Links via Reflection,Field Lab,T1583.004 (Reflected Signal Capture)
+8926,Wi-Fi Probe Request Injection to Disrupt QSM Chat Initialization,Simulated,T1464.002 (Wireless Channel Flood)
+8927,Wireless Keystroke Injection to Modify QSM App Settings,Controlled Lab,T1056.004 (HID Injection)
+9055,Wi-Fi Interference to Skew Quantum Randomness,Simulated,T1401 (Electromagnetic Interference)
+9056,Bluetooth Beacon Saturation for RNG Fault Injection,Simulated,T1461 (Signal Interference)
+9057,Zigbee Signal Collision to Induce Randomness Bias,Simulated,T1422 (RF Jamming)
+9058,Directional EM Pulse Injection via Parabolic Wi-Fi,Simulated,T1401 (EM Injection)
+9059,RFID-Based RNG Injection via Near-Field Crosstalk,Simulated,T1421 (Signal Spoofing)
+9060,Wi-Fi Beacon Interval Exploit to Sync RNG Sampling,Simulated,T1499.004 (Resource Hijacking)
+9072,AI-Driven Cross-Correlation Attack via Dual-Wireless Interfaces,Simulated scenario,"T1592, T1600"
+9073,AI-Powered Signal Fingerprinting of PQ Devices Using Frequency Drift,Simulated,"T1592.002, T1040"
+9074,Adversarial AI Induces Faults in PQ Encryption via Wi-Fi Jamming,Simulated,"T1600, T1557.002"
+9075,Machine Learning-based Packet Length Sequence Analysis on PQ Crypto Protocols,Simulated,"T1040, T1595.002"
+9076,Reinforcement Learning Agent to Optimize RF Signal Positioning for Crypto Leaks,Simulated,"T1592.002, T1600"
+9077,AI-Aided Multi-Protocol Recon to Build PQ Device Usage Graph,Simulated,"T1592, T1595"
+9090,PHY Layer Legacy Signature Spoofing,Simulated,T1600 - Protocol Downgrade
+9091,AP Repeater Hijack via Legacy Bridging,Simulated,T1557.002 - Rogue Infrastructure
+9092,Hidden Legacy Capability Exposure via OTA Beacon,Simulated,T1600 - Protocol Downgrade
+9093,Dual-Stack Device Desync with Timed Legacy Reconnect,Simulated,T1499 - Endpoint Denial of Service
+9094,Fake IoT Firmware Beacon Trigger,Simulated,T1542.001 - Firmware
+9095,Signal Strength Deception to Prefer Legacy Channel,Simulated,T1557.002 - Rogue Wireless
+9096,Infrared Backdoor Trigger in QSM Optical Devices,Research Simulation,T1552.001 (Backdoor Activation)
+9097,Wi-Fi Signal Reflection Attack on QSM Relay Nodes,Educational Simulation,T1499.003 (Signal Confusion)
+9098,Zigbee Command Flood to Induce QSM Session Error,Simulated Case,T1464.001 (Protocol Abuse)
+9099,Wireless Power Induction to Glitch QSM Device Boot Sequence,Lab Simulation,T0811 (Hardware Fault Injection)
+9100,NFC Spoof to Force Quantum Key Reuse in Mobile Devices,Controlled Lab,T1557.003 (Key Reuse Exploit)
+9101,Wi-Fi SSID Cloning for Quantum Gateway Redirection,Educational Setup,T1557.004 (Gateway Spoofing)
+9113,PQ Device Pairing Loop via Weak Entropy Reset on Reboot,Simulated,T1602 (Static Seed Replay)
+9114,Wi-Fi KEM Key Replay via Shared MAC & Predictable PQ Derivation,Simulated,T1605 (MAC Key Derivation Flaw)
+9115,Zigbee Replay Attack via Static Key Caching in PQ Device Memory,Simulated,T1200 (Firmware-Level Key Reuse)
+9116,Wireless RF Side-Channel Attack Reveals PQ Entropy Quality,Simulated,T1425.001 (RF Side Channel Timing)
+9117,PQ Handshake Injection in BLE via Predictable Session Initiation,Simulated,T1603.002 (Time-Based Key Reuse)
+9118,Wireless Replay of PQ TLS Session from Captured Initial Key Exchange,Simulated,T1611 (TLS Session Replay)
+9119,Low Entropy PQ Auth in IoT Wi-Fi Setup Wizard Enables Hijack,Simulated,T1643 (Provisioning Weakness)
+9120,Wireless PQ Pairing Abuse via Reused Ephemeral Keys in Broadcast,Simulated,T1625 (Ephemeral Key Replay)
+9121,RF Harvesting of Entropy Leakage via Side-Channeled PQ Noise,Simulated,T1203 (Side-Channel via EMF)
+9122,Zigbee Device Factory Key Reuse via Insecure Production RNG,Simulated,T1215 (Supply Chain PQ Flaw)
+9123,BLE Mesh Trust Injection via Weak PQ Group Key Rotation,Simulated,T1504 (Group Key Compromise)

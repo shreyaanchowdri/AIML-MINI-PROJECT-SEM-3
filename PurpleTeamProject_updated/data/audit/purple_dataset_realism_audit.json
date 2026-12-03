@@ -1,0 +1,179 @@
+{
+    "events": {
+        "attack_technique": {
+            "unique_values": 7,
+            "top_values": {
+                "T1021": 1454,
+                "T1190": 1443,
+                "T1059": 1435,
+                "T1486": 1429,
+                "T1566": 1421,
+                "T1071": 1417,
+                "T1133": 1401
+            }
+        },
+        "attack_category": {
+            "unique_values": 7,
+            "top_values": {
+                "Lateral Movement": 1454,
+                "Initial Access": 1443,
+                "Execution": 1435,
+                "Impact": 1429,
+                "Phishing": 1421,
+                "Command and Control": 1417,
+                "Persistence": 1401
+            }
+        },
+        "target_system": {
+            "unique_values": 5,
+            "top_values": {
+                "Web Server": 2056,
+                "Cloud Infrastructure": 2042,
+                "Workstation": 1976,
+                "Active Directory": 1971,
+                "Database Server": 1955
+            }
+        },
+        "success_status": {
+            "unique_values": 2,
+            "top_values": {
+                "False": 5024,
+                "True": 4976
+            }
+        }
+    },
+    "responses": {
+        "detection_method": {
+            "unique_values": 5,
+            "top_values": {
+                "Firewall": 2065,
+                "SIEM": 2061,
+                "Endpoint Protection": 1978,
+                "Behavioral Analysis": 1954,
+                "IDS": 1942
+            }
+        },
+        "response_action": {
+            "unique_values": 5,
+            "top_values": {
+                "Blocked IP": 2052,
+                "Increased Monitoring": 2035,
+                "Reset Credentials": 2013,
+                "Patched Vulnerability": 1990,
+                "Isolated System": 1910
+            }
+        },
+        "effectiveness": {
+            "unique_values": 10,
+            "top_values": {
+                "5": 1027,
+                "6": 1018,
+                "8": 1014,
+                "9": 1013,
+                "2": 1011,
+                "1": 1006,
+                "10": 1004,
+                "7": 993,
+                "4": 963,
+                "3": 951
+            }
+        }
+    },
+    "logs": {
+        "log_source": {
+            "unique_values": 5,
+            "top_values": {
+                "Cloud Security": 2038,
+                "Windows Event": 2005,
+                "Network IDS": 2002,
+                "Application Logs": 1993,
+                "Syslog": 1962
+            }
+        },
+        "log_type": {
+            "unique_values": 3,
+            "top_values": {
+                "System": 3391,
+                "Security": 3344,
+                "Application": 3265
+            }
+        }
+    },
+    "network_traffic": {
+        "protocol": {
+            "unique_values": 6,
+            "top_values": {
+                "TCP": 1688,
+                "UDP": 1682,
+                "HTTPS": 1671,
+                "FTP": 1660,
+                "HTTP": 1654,
+                "SSH": 1645
+            }
+        },
+        "port": {
+            "unique_values": 6,
+            "top_values": {
+                "3306": 1705,
+                "80": 1682,
+                "22": 1669,
+                "3389": 1668,
+                "443": 1665,
+                "21": 1611
+            }
+        }
+    },
+    "identifier_patterns": {
+        "events": {
+            "unique_count": 10000,
+            "minimum": 1,
+            "maximum": 10000,
+            "strictly_sequential": true
+        },
+        "responses": {
+            "unique_count": 10000,
+            "minimum": 1,
+            "maximum": 10000,
+            "strictly_sequential": true
+        },
+        "logs": {
+            "unique_count": 10000,
+            "minimum": 1,
+            "maximum": 10000,
+            "strictly_sequential": true
+        },
+        "network_traffic": {
+            "unique_count": 10000,
+            "minimum": 1,
+            "maximum": 10000,
+            "strictly_sequential": true
+        },
+        "response_metrics": {
+            "unique_count": 10000,
+            "minimum": 1,
+            "maximum": 10000,
+            "strictly_sequential": true
+        }
+    },
+    "log_message_patterns": {
+        "total_messages": 10000,
+        "unique_original_messages": 35,
+        "unique_normalized_templates": 1,
+        "most_common_templates": {
+            "Potential threat detected on <TARGET> using <TECHNIQUE>": 10000
+        }
+    },
+    "network_diversity": {
+        "unique_source_ips": 9308,
+        "unique_destination_ips": 9300,
+        "unique_source_destination_pairs": 10000,
+        "unique_protocols": 6,
+        "unique_ports": 6
+    },
+    "repeated_values": {
+        "event_timestamps": 9997,
+        "response_detection_times": 10000,
+        "response_action_combinations": 25,
+        "metric_combinations": 9974
+    }
+}

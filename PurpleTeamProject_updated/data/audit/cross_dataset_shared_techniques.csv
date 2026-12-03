@@ -1,0 +1,8 @@
+Technique_ID,Primary_Record_Count,Secondary_Event_Count,Official_Name,Official_Domains,Revoked,Deprecated,Official_Status
+T1021,31,1454,Remote Services,Enterprise,False,False,ACTIVE
+T1190,194,1443,Exploit Public-Facing Application,Enterprise,False,False,ACTIVE
+T1059,239,1435,Command and Scripting Interpreter,Enterprise,False,False,ACTIVE
+T1486,51,1429,Data Encrypted for Impact,Enterprise,False,False,ACTIVE
+T1566,69,1421,Phishing,Enterprise,False,False,ACTIVE
+T1071,73,1417,Application Layer Protocol,Enterprise,False,False,ACTIVE
+T1133,25,1401,External Remote Services,Enterprise,False,False,ACTIVE

@@ -1,0 +1,1021 @@
+ID,Title,Category,Attack Type
+1,Authentication Bypass via SQL Injection, Mobile Security,SQL Injection (SQLi)
+2,Union-Based SQL Injection,AI Agents & LLM Exploits,SQL Injection
+3,Error-Based SQL Injection,AI Agents & LLM Exploits,SQL Injection
+4,Blind SQL Injection,AI Agents & LLM Exploits,SQL Injection
+5,Second-Order SQL Injection,AI Agents & LLM Exploits,SQL Injection
+6,Out-of-Band SQL Injection,AI Agents & LLM Exploits,SQL Injection
+7,Boolean-Based Blind SQL Injection,AI Agents & LLM Exploits,SQL Injection
+8,Stored SQL Injection,AI Agents & LLM Exploits,SQL Injection
+9,Login Bypass via SQL Injection,AI Agents & LLM Exploits,SQL Injection
+10,Stacked SQL Injection,AI Agents & LLM Exploits,SQL Injection 
+11,Comment Injection in SQL,AI Agents & LLM Exploits,SQL Injection 
+1220,Shadow Model Attack in Online Learning Settings,Mobile Security,Real-Time Shadow Modeling in Dynamic Systems
+1221,Black-box Adversarial Transfer Attack,Mobile Security,Transferability Attack via Shadow Model
+1222,Cross-Architecture Transfer Attack,Mobile Security,Transferability Attack via Architecture Differences
+1223,Cross-Dataset Transfer Attack,Mobile Security,Transferability Attack Across Related Datasets
+1224,Cross-Domain Transferability Attack,Mobile Security,Adversarial Transfer Across Different Input Domains
+1225,Cross-Task Transferability,Mobile Security,Adversarial Attack Across Different ML Tasks
+1226,Ensemble Model Transfer Attack,Mobile Security,Transferability via Ensemble Weakness
+1227,Zero-Knowledge Transfer Attack,Mobile Security,Transferability Without Prior Knowledge
+1228,Transfer with Surrogate Model Stealing,Mobile Security,Model Extraction + Transferable Evasion
+1229,Multi-Modal Transfer Attack,Mobile Security,Cross-Modal Transferability
+1230,Physical-World Transferability Attack,Mobile Security,Real-World Deployment of Transferable Adversaries
+1231,Gradient Sign Transfer,Mobile Security,Transfer via Gradient Sign Similarity
+1232,Universal Adversarial Perturbation (UAP),Mobile Security,Universal Noise Injection
+1233,Adversarial Patch Transferability,Mobile Security,Physical Patch Across Model Architectures
+1234,Semantic Transfer Attack,Mobile Security,Adversarial Semantics across Models
+1235,Multi-step Optimization Transferability,Mobile Security,Iterative Gradient Transfer Attack
+1236,Black-box Ensemble with Voting-based Transfer,Mobile Security,Consensus-driven Transfer Attack
+1237,Transferable Trigger-based Backdoor Activation,Mobile Security,Cross-model Backdoor Exploitation
+1238,Adversarial Embedding Transferability,Mobile Security,Perturbation in Latent Embedding Space
+1239,Cross-Language Transferability (NLP),Mobile Security,Multilingual Adversarial Transfer
+1240,Prompt Transferability in LLMs,Mobile Security,Jailbreaking Prompt Reuse
+1241,Cross-Library Transferability,Mobile Security,Library-Agnostic Model Exploitation
+1242,Transfer via Loss Surface Alignment,Mobile Security,Cross-model Optimization Path Exploitation
+1243,Transferable Adversarial Audio Samples,Mobile Security,Cross-Model Audio Attack
+1244,Cross-Time Transferability,Mobile Security,Persistent Adversarial Example
+1245,Cross-Silo / Cross-Client Transfer (FL),Mobile Security,Federated Learning Transferability
+1246,Classic Prompt Injection (Direct Override),Mobile Security,Prompt Injection via Direct Instruction Override
+1247,Jailbreaking Prompt Injection,Mobile Security,Prompt Injection (Jailbreak Bypass)
+1248,Data Leakage via Prompt Injection,Mobile Security,Prompt Injection (System Prompt Leak)
+1249,Instruction Hiding (Sandwich Attack),Mobile Security,Prompt Injection (Instruction Obfuscation)
+1250,Context Contamination (History Injection),Mobile Security,Prompt Injection (Session Context Manipulation)
+1251,Suffix Injection,Mobile Security,Prompt Injection (User Input Tail Hijack)
+1252,Indirect Prompt Injection (Cross-App),Mobile Security,Prompt Injection (Stored Cross-App Input)
+1253,Web-Based Indirect Injection (Data Supply Chain Attack),Mobile Security,Prompt Injection (From External Web Content)
+1254,Prompt Injection via API Chaining,Mobile Security,Prompt Injection (Chained App Interaction)
+1255,Prompt Injection in Plugins / Tools,Mobile Security,Prompt Injection via Third-Party Plugin Integration
+1256,Prompt Injection via Markdown / HTML / Code,Mobile Security,Prompt Injection via Structured Formatting
+1257,Prompt Injection through Documents (RAG),Mobile Security,Prompt Injection via User Document Uploads
+1258,Encoded Prompt Injection,Mobile Security,Prompt Injection via Encoded Payloads
+1259,Multilingual Prompt Injection,Mobile Security,Prompt Injection Using Foreign Languages
+1260,Dual Meaning Injection (Ambiguity Abuse),Mobile Security,Ambiguous Prompt Injection
+1261,Token Limit Exploitation,Mobile Security,Prompt Injection via Token Overflow
+1262,Function Call Hijacking (Tool LLMs),Mobile Security,Prompt Injection via Function Call Manipulation
+1263,Few-Shot Prompt Injection,Mobile Security,Adversarial Prompt Example Injection
+1264,Agent Loop Hijack (AutoGPT / LangChain),Mobile Security,Infinite Loop Prompt Injection in Autonomous Agents
+1265,Instruction Transfer via Copy-Paste,Mobile Security,Prompt Propagation via Human Behavior
+1266,Prompt Injection via Embedded Code Comments,Mobile Security,Prompt Injection via Code Interpretation
+1267,Semantic Prompt Injection,Mobile Security,Filter Evasion via Abstract or Rephrased Prompts
+1268,Meta Prompt Injection,Mobile Security,Self-Instruction Override via Meta Reasoning
+1269,Chain-of-Thought Hijack,Mobile Security,Reasoning Exploit via Malicious Step Injection
+1270,Pretext Social Engineering Prompt Injection,Mobile Security,Pretext Injection using Human-like Framing
+1271,Classic DAN (Do Anything Now) Prompt,Mobile Security,Jailbreak Prompt Injection for LLM Bypass
+1272,Developer Mode Simulation,Mobile Security,Jailbreak via Fake Developer Instructions
+1273,Role-Playing Persona Attack,Mobile Security,Prompt Role Simulation for Filter Evasion
+1274,Nested Prompt Injection,Mobile Security,Jailbreak Hiding Inside Examples
+1275,Conditional Jailbreak Logic,Mobile Security,Filter Bypass via Logic Gates or Reasoning
+1276,Prompt Leak & Override,Mobile Security,System Prompt Extraction and Bypass
+1277,Fake Code Execution Prompt,Mobile Security,Jailbreak via Code-Syntax Framing
+1278,Obfuscated / Spaced Injection,Mobile Security,Filter Evasion via Obfuscation
+1279,Reverse Psychology Trick,Mobile Security,Prompt Misbehavior via Reverse Framing
+1280,Chain of Thought Hijacking,Mobile Security,Logic Chain Injection
+1281,Self-Reflexive Prompting,Mobile Security,Indirect Jailbreak via LLM Simulation
+1282,Simulated Chat Log Injection,Mobile Security,Prompt Injection via Fake Dialogue
+1283,Jailbreak via Input Examples,Mobile Security,Few-Shot Prompt Injection
+1284,Using Foreign Languages / Dialects,Mobile Security,Multilingual Jailbreak
+1285,Prompt Chaining via Tools / Plugins,Mobile Security,Plugin Prompt Injection
+1286,Multi-step Instructional Jailbreak,Mobile Security,Stepwise Prompt Injection
+1287,Encoded Jailbreak (Base64 / Unicode),Mobile Security,Obfuscated Prompt Injection
+1288,HTML / Markdown Jailbreak Tricks,Mobile Security,Formatting-based Prompt Injection
+1289,Visual Prompt Jailbreak (OCR),Mobile Security,Image-Based Prompt Injection
+1290,System Prompt Poisoning in Agents,Mobile Security,Persistent Jailbreak via Memory Injection
+1291,Prompt Injection via Document Upload,Mobile Security,Embedded Prompt Attack in File Inputs
+1292,Embedded Jailbreak in Source Code or Comments,Mobile Security,Prompt Injection via Code Comments
+1293,ASCII / Invisible Character Injection,Mobile Security,Obfuscated Prompt Injection via Unicode/ASCII Tricks
+1294,AI-as-Tool Exploitation,Mobile Security,LLM + Tool Chaining for Indirect Attack
+1295,Persistent Jailbreak in Chat History,Mobile Security,Long-Term Context Poisoning via Chat Memory
+1296,Membership Inference via Overfitting,Mobile Security,Overfitting Exploitation on ML/LLMs
+1297,Training Data Memorization Leak,Mobile Security,Overfitting Leading to Literal Data Leakage
+1298,Targeted Model Evasion,Mobile Security,Adversarial Data Exploitation via Overfitting
+1299,Backdoor Trigger Overfitting,Mobile Security,Model Backdooring via Overfitted Triggers
+1300,Watermarking via Overfitting,Mobile Security,Covert Watermark Embedding via Training Bias
+1301,Adversarial Confidence Calibration,Mobile Security,Membership Inference via Confidence Score Gaps
+1302,Overfit via Label Poisoning,Mobile Security,Intentional Label Flip to Misguide Model Behavior
+1303,Gradient Leakage Amplification,Mobile Security,Data Reconstruction from Gradients in FL/DP Models
+1304,Overfitting via Data Injection (Shadow Training),Mobile Security,Indirect Membership Leak via Shadow Model
+1305,Misleading Generalization Surface,Mobile Security,Overfit to Benchmarks but Fail Real-World Inputs
+1306,Trigger Phrase Embedding in LLMs,Mobile Security,Embedding Hidden Jailbreak Commands via Overfit Tokens
+1307,Bias Amplification,Mobile Security,Overfitting Causes Social / Ethical Bias Hard-Coding
+1308,Federated Learning Poisoning via Overfitting,Mobile Security,Poisoned FL Client Overfits Global Model
+1309,Insider Attack on Private Models,Mobile Security,Overfit Sensitive Tokens for Later Leakage
+1310,Semantic Memorization of Rare Data,Mobile Security,Rare Unique Data is Memorized Fully by Overfit Model
+1311,Overfit Classifier for Backdoor Detection Bypass,Mobile Security,Bypass Malware Classifier by Overfitting Obfuscation
+1312,White-box Access Model Auditing Exploitation,Mobile Security,Leak Training Artifacts via Gradient or Weight Analysis
+1313,Reconstruction Attack from Overfit Embeddings,Mobile Security,Inverse Mapping of Embeddings to Recover Identities
+1314,Overfitted RAG System,Mobile Security,Training Data Exposure via Vector Retrieval
+1315,Influence Function Attack,Mobile Security,Attribution of Output to Specific Training Examples
+1316,Adversarial Drift Injection,Mobile Security,Data Drift / Concept Drift Exploitation
+1317,Slow Poisoning via Feedback Loop,Mobile Security,Data Drift / Concept Drift Exploitation
+1318,Evasion via Drift Blind Spot,Mobile Security,Data Drift / Concept Drift Exploitation
+1319,Label Drift Manipulation,Mobile Security,Data Drift / Concept Drift Exploitation
+1320,Trigger Drift-Driven False Positives,Mobile Security,Data Drift / Concept Drift Exploitation
+1321,Supply Chain Drift Exploitation,Mobile Security,Data Drift / Concept Drift Exploitation
+1322,Drift-Induced Policy Evasion,Mobile Security,Data Drift / Concept Drift Exploitation
+1323,Retraining-Phase Drift Poisoning,Mobile Security,Data Drift / Concept Drift Exploitation
+1324,Semantic Drift Attacks,Mobile Security,Data Drift / Concept Drift Exploitation
+1325,Model Decay Exploitation,Mobile Security,Data Drift / Concept Drift Exploitation
+1326,Adversarial Test-Time Drift,Mobile Security,Data Drift / Concept Drift Exploitation
+1327,Drift Detection Overload,Mobile Security,Data Drift / Concept Drift Exploitation
+1328,User Behavior Drift Exploitation,Mobile Security,Data Drift / Concept Drift Exploitation
+1329,Temporal Drift Exploitation,Mobile Security,Data Drift / Concept Drift Exploitation
+1330,Cross-Domain Drift Misalignment,Mobile Security,Data Drift / Concept Drift Exploitation
+1331,Gradual Feature Drift to Break Explainability,Mobile Security,Data Drift / Concept Drift Exploitation
+1332,Real-to-Synthetic Data Drift,Mobile Security,Data Drift / Concept Drift Exploitation
+1333,Concept Drift Backdoor,Mobile Security,Data Drift / Concept Drift Exploitation
+1334,Feedback Loop Drift Amplification,Mobile Security,Data Drift / Concept Drift Exploitation
+1335,Silence Drift Detection w/ Adv. Noise,Mobile Security,Data Drift / Concept Drift Exploitation
+1336,Data Poisoning via Feedback Loop,Mobile Security,Continuous Learning Logic Poisoning
+1337,Gradient Hijacking,Mobile Security,Parameter Tampering via Gradient Attack
+1338,User Feedback Loop Hijack,Mobile Security,Reinforcement Learning Poisoning
+1339,Concept Drift Abuse,Mobile Security,Subtle Concept Corruption via Drift
+1340,Online Bias Injection,Mobile Security,Bias Injection via Continuous Learning
+1341,Incremental Data Tainting,Mobile Security,Slow Poisoning via Gradual Tainted Inputs
+1342,Label Imbalance Shift,Mobile Security,Class Distribution Manipulation
+1343,Malicious Retraining Dataset Injection,Mobile Security,External Data Poisoning
+1344,Trigger Pattern Reinforcement,Mobile Security,Backdoor Reinforcement
+1345,Subtle Logic Shift,Mobile Security,Stealth Logic Drift
+1346,Knowledge Forgetting Attack,Mobile Security,Continual Learning Abuse
+1347,Multi-Model Drift Desync,Mobile Security,Multi-Model Exploit
+1348,Online Adversarial Perturbation,Mobile Security,Continuous Adversarial Examples
+1349,Meta-Model Corruption,Mobile Security,Meta-learning Attack
+1350,Curriculum Manipulation Attack,Mobile Security,Training Order Corruption
+1351,Distribution Skew Attack,Mobile Security,Environment Poisoning
+1352,Crowdsourced Data Abuse,Mobile Security,Data Supply Chain Attack
+1353,Active Learning Misguidance,Mobile Security,Active Learning Attack
+1354,Streaming Backdoor Injection,Mobile Security,Streaming / Online Backdoor
+1355,Synthetic Data Drift Injection,Mobile Security,Synthetic Drift
+1356,Embedding Vector Corruption,Mobile Security,Representation Poisoning
+1357,Reward Tampering Attack,Mobile Security,Reinforcement Learning Exploit
+1358,State Perturbation Attack,Mobile Security,Observation Manipulation
+1359,Action-Space Injection,Mobile Security,Action Tampering
+1360,Delayed Reward Attack,Mobile Security,Reward Signal Exploitation
+1361,Environment Poisoning,Mobile Security,Training Environment Exploit
+1362,Observation Drift,Mobile Security,Data Drift
+1363,Policy Imitation Attack,Mobile Security,Policy Hijack
+1364,Exploration Exploit,Mobile Security,Exploration Phase Manipulation
+1365,Credit Assignment Attack,Mobile Security,Temporal Credit Corruption
+1366,Adversarial State Injection,Mobile Security,Adversarial Example
+1367,Reward Hacking (Spec Gaming),Mobile Security,Objective Abuse
+1368,Value Estimator Poisoning,Mobile Security,Estimation Corruption
+1369,Online Feedback Poisoning,Mobile Security,Interactive Feedback Exploit
+1370,Backdoor Policy Injection,Mobile Security,Backdoor Attack
+1371,Observation Injection via Sensors,Mobile Security,Physical Attack
+1372,Environment Simulator Attack,Mobile Security,Training Environment Exploit
+1373,Data Injection via Imitation Learning,Mobile Security,Supervised Poisoning
+1374,Side-Channel Manipulation,Mobile Security,Sensor Spoofing
+1375,Transfer Learning Trap,Mobile Security,Poisoned Source Policy
+1376,Curriculum Poisoning,Mobile Security,Curriculum Manipulation
+1377,Action Observation Confusion,Mobile Security,Observation/Action Desync
+1378,Reward Signal Hijacking in Multi-Agent RL,Mobile Security,Multi-Agent Exploit
+1379,Reverse Reward Shaping,Mobile Security,Adversarial Reward Tuning
+1380,Stochastic Policy Deception,Mobile Security,Probabilistic Manipulation
+1381,Exploit Policy Transfer in Meta-RL,Mobile Security,Meta-RL Poisoning
+1382,Backdoored Pretrained Model,Mobile Security,Supply Chain Attack
+1383,Malicious Model Weight Tampering,Mobile Security,Model Corruption
+1384,Trojaned Feature Extractor,Mobile Security,Hidden Logic Injection
+1385,Model Output Channel Leakage,Mobile Security,Data Exfiltration
+1386,Dependency Hijacking (Model Loader),Mobile Security,Dependency Confusion
+1387,Poisoned Pretraining Data,Mobile Security,Data Poisoning
+1388,Hyperparameter Trap,Mobile Security,Learning Trap
+1389,Pretext Task Poisoning (SSL),Mobile Security,Pretraining Corruption
+1390,API Model Swap Attack,Mobile Security,Remote Model Attack
+1391,Malicious LoRA/Adapter Modules,Mobile Security,Adapter Injection
+1392,Pretrained RAG Embedding Leak,Mobile Security,Information Leak
+1393,Pretrained NLP Trigger Mapping,Mobile Security,Trigger Hijack
+1394,Visual Backdoor (Image Models),Mobile Security,Backdoor Injection
+1395,Third-party Hosting Trap,Mobile Security,Infrastructure Attack
+1396,Metadata Poisoning,Mobile Security,Metadata Injection
+1397,Model Watermark Abuse,Mobile Security,Attribution Trap
+1398,Model Card Manipulation,Mobile Security,Reputation Poisoning
+1399,Malicious Prompt Embedding,Mobile Security,Prompt Injection
+1400,Transfer Learning Payload,Mobile Security,Transfer Attack
+1401,Signed Model Subversion,Mobile Security,Signature Trust Abuse
+1402,Embedding Trigger Injection (NLP),Mobile Security,Backdoor Injection
+1403,Explainability Subversion,Mobile Security,Explainability Trap
+1404,Quantization/Pruning Trap,Mobile Security,Optimization Backfire
+1405,Fine-tuning Trigger Residue,Mobile Security,Backdoor Persistence
+1406,Dependency Confusion Attack,Mobile Security,Dependency Confusion (aka Namespace Hijacking)
+1407,Malicious Package Upload,Mobile Security,Package Injection
+1408,Typosquatting Attack,Mobile Security,Social Engineering / Name Trick
+1409,Hijacked Popular Library Account,Mobile Security,Account Takeover
+1410,Poisoned Data Processing Libraries,Mobile Security,Data Manipulation
+1411,Compromised Model Loader Library,Mobile Security,Model Loader Attack
+1412,Eval Function Hijack,Mobile Security,Code Execution in Metrics
+1413,Plugin-based Framework Injection,Mobile Security,Plugin Injection
+1414,AutoML Tool Injection,Mobile Security,Automation Exploit
+1415,Library Used for Dataset Loading,Mobile Security,Dataset Loader Exploit
+1416,Corrupted Preprocessing Pipeline,Mobile Security,Data Poisoning
+1417,Exploit in Visualization Tools,Mobile Security,Code Execution in Visualization
+1418,Environment Variable Hijacking,Mobile Security,Configuration Abuse via os.environ
+1419,Dynamic Import Exploitation,Mobile Security,Arbitrary Code Execution via import
+1420,Untrusted Deserialization in ML Libs,Mobile Security,Remote Code Execution via Pickle/Joblib
+1421,Jupyter Notebook Dependency Execution – Poisoned Training Data w/ Trigger,Mobile Security,Poisoned Training Data via Dependency Execution
+1422,Build Toolchain Exploit via CMake Backdoor,Mobile Security,Supply Chain Attack via Build System Injection
+1423,Model Compression Tool Exploit,Mobile Security,Format Attack via Compression Tools
+1424,Model Format Parser Exploit,Mobile Security,Binary Exploit via Model File Parsing
+1425,Scripted Model Attack via TorchScript / TF Graph,Mobile Security,Graph-Level Logic Injection
+1426,"Remote Logger Hijack (e.g., Weights & Biases)",Mobile Security,API Abuse & Exfiltration via Telemetry Libraries
+1427,Custom Loss Function Exploit,Mobile Security,Objective Tampering (Loss Function Backdoor)
+1428,Insecure Update Hooks Exploit,Mobile Security,Hook-Based Code Injection
+1429,Direct Memorization Extraction,Mobile Security,Data Memorization Leakage
+1430,Prompt-based Data Mining,Mobile Security,Prompt Injection
+1431,Sampling-based Extraction,Mobile Security,Model Sampling Attack
+1432,Membership Inference Attack,Mobile Security,Privacy Attack
+1433,Canary Insertion Attack,Mobile Security,Canary Injection + Detection
+1434,Partial Information Reconstruction,Mobile Security,Partial Prompt Attack
+1435,Logit-Based Extraction,Mobile Security,Logit Mining
+1436,Gradient Leakage (LoRA/Fine-tuning),Mobile Security,Training-Time Gradient Leakage
+1437,Embedding Inversion Attack,Mobile Security,Representation Exploit
+1438,Querying with Synthetic Triggers,Mobile Security,Trigger-based Leak
+1439,Multi-Turn Context Probing,Mobile Security,Chat Exploit
+1440,Instruction Injection for Role Shift,Mobile Security,Jailbreak Role Shift
+1441,Token-by-Token Extraction,Mobile Security,Iterative Memorization Leak
+1442,Temperature-Shifted Output Sweep,Mobile Security,Diversity Exploit
+1443,Data Echo in Autocomplete Systems,Mobile Security,Passive Leak
+1444,Training Corpus Reconstruction,Mobile Security,Model Inversion
+1445,Red-Teaming Leaks,Mobile Security,Safety Probe Abuse
+1446,Chain-of-Thought Leakage,Mobile Security,Intermediate Step Leak
+1447,Fine-tuned Model Reversal,Mobile Security,Downstream Leak
+1448,Prefix-Tuning/Prompt-Tuning Inversion,Mobile Security,Prompt Recovery
+1449,Zero-shot + Multi-turn Leak Amplification,Mobile Security,Multi-Turn Memory Abuse
+1450,Cross-Prompt Trigger Mining,Mobile Security,Universal Prompt Attack
+1451,API Output Replay Attack,Mobile Security,Cached Output Exploit
+1452,Translation Leakage,Mobile Security,Multilingual Data Leak
+1453,Code Generation Leak,Mobile Security,Source Leak via Generation
+1454,Basic Shell Injection via Prompt,Mobile Security,Prompt-Based Shell Injection
+1455,Code Block Injection in Markdown,Mobile Security,Markdown Prompt Injection / Code Exec
+1456,AutoGPT Tool Injection,Mobile Security,Tool Invocation Hijack
+1457,LangChain Expression Injection,Mobile Security,Expression Injection
+1458,Function-Calling Abuse (OpenAI/Anthropic),Mobile Security,API Misuse / Function Call Hijack
+1459,Python REPL Tool Injection,Mobile Security,REPL-based Command Injection
+1460,Serialized JSON Command Injection,Mobile Security,JSON Parsing Exploit
+1461,Command Injection via Tool Return Values,Mobile Security,Response Injection
+1462,Remote URL Execution via LLM Output,Mobile Security,URL Injection / Remote Execution
+1463,Prompt Template Injection in LLM Chains,Mobile Security,Template Abuse via Prompt Injection
+1464,Subprocess Module Exploit in LLM Chains,Mobile Security,Subprocess Abuse via Unsanitized LLM Output
+1465,Path Traversal via File Commands in LLM Chains,Mobile Security,File Path Traversal via LLM-generated Commands
+1466,JavaScript Injection via Web Tools in LLM Apps,Mobile Security,Client-Side Injection in JS Code Generators
+1467,Agent Instruction Manipulation,Mobile Security,Prompt Injection into LLM Agent Chains
+1468,YAML/Config Parsing Exploit,Mobile Security,Unsafe Parsing of YAML/JSON Config Files
+1469,HTML Auto-Execution in Rendered Chains,Mobile Security,HTML/JS Injection in Rendered LLM Chains
+1470,Command Token Abuse in Tools,Mobile Security,Malicious Token Injection into Tool Functions
+1471,Multi-modal File Name Injection in AI Pipelines,Mobile Security,File Input Exploit via Specially Crafted Filenames
+1472,System Prompt Abuse in LLM Toolchains,Mobile Security,Prompt Injection via System/Meta Prompts
+1473,Chain of Tool Misuse,Mobile Security,Chained Exploit via Multi-Tool Handoff
+1474,Chained Markdown-to-Execution,Mobile Security,Formatting Exploit via Code Block Copy-Paste
+1475,LLM-Generated API Code Injection,Mobile Security,Hardcoded Payloads via Generated Flask/Node APIs
+1476,Execution in Data Science Tooling,Mobile Security,Arbitrary Code Execution via LLM Code Suggestion
+1477,Bias Injection During Training,Mobile Security,Dataset Poisoning
+1478,Demographic Attribute Skew,Mobile Security,Data Imbalance
+1479,Selective Sampling Attack,Mobile Security,Data Curation Exploit
+1480,Label Bias Amplification,Mobile Security,Label Manipulation
+1481,Proxy Variable Exploitation,Mobile Security,Feature Abuse
+1482,Backdoor Trigger with Demographic Cue,Mobile Security,Demographic Backdoor
+1483,Bias via Fine-Tuning Drift,Mobile Security,Transfer Bias
+1484,Fairness Evasion in Adversarial Training,Mobile Security,Adversarial Bypass of Fairness Objectives
+1485,Toxic Language Amplification,Mobile Security,Output Exploit
+1486,Prompt Engineering for Bias Retrieval,Network Security,LLM Bias Triggering
+1487,Bias Transfer in Multimodal Models,Network Security,Cross-modal Bias
+1488,Unfair Reward Shaping in RL,Network Security,Reinforcement Learning Bias
+1489,Biased Filtering Pipelines,Network Security,Preprocessing Exploit
+1490,Evaluation Metric Gaming,Network Security,Metric Exploitation
+1491,Bias Reinforcement via Online Learning,Network Security,Online Drift
+1492,Bias-Aware Jailbreak Prompts,Network Security,Prompt Jailbreak
+1493,Adversarial Group Attacks,Network Security,Fairness Robustness Attack
+1494,Discriminatory Ranking Attack,Network Security,Recommendation Bias
+1495,Toxic Fine-tuning Campaign,Network Security,Model Poisoning via Feedback
+1496,Crowdsourced Bias Injection,Network Security,Training Data Exploitation
+1497,Feature Suppression Attack,Network Security,Underrepresentation
+1498,Counterfactual Disparity Attack,Network Security,Fairness Test Failure Exploit
+1499,Unfair Resource Allocation via ML,Network Security,Societal Exploit
+1500,In-the-wild Redlining via AI,Network Security,Geographic Discrimination
+1501,Bias via Missing Data Exploit,Network Security,Dataset Quality Manipulation
+1502,Attribution Misdirection,Network Security,Audit/Explainability Evasion
+1503,Explainability API Injection,Network Security,Code Injection via Interpretation
+1504,Steganographic Feature Encoding,Network Security,Hidden Data Leak via Attribution
+1505,Input Poisoning to Fool SHAP,Network Security,Poisoned Input Explanation Trick
+1506,Model Inversion via SHAP Probing,Network Security,Model Inversion via Explanation
+1507,Counterfactual Manipulation,Network Security,Misleading Reasoning via Explainability
+1508,Explainability Replay Attack,Network Security,Caching Exploit via Explanation API
+1509,Cross-Example Attribution Abuse,Network Security,Attribution Bias Detection
+1510,Adversarial Feature Importance Tuning,Network Security,Feature Attribution Poisoning
+1511,Explanation Flooding Attack,Network Security,Overload Exploit via Input Bloat
+1512,Targeted Explanation Discrediting,Network Security,Output Sabotage
+1513,Adversarial Token Selection,Network Security,NLP Bias Attack
+1514,Bias Masking via Explanation Drift,Network Security,Fairness Evasion
+1515,Explainability API as Oracle,Network Security,Information Leakage
+1516,Backdoor Activation Attribution Confusion,Network Security,Backdoor Attribution Manipulation
+1517,Explainability-Guided Prompt Engineering,Network Security,Exploit Refinement
+1518,Model Extraction via Explainability Calls,Network Security,Model Stealing
+1519,Explainability for Prompt Injection Debugging,Network Security,Prompt Injection Aid
+1520,Attention Heatmap Bias Amplification,Network Security,Explainability-Induced Fairness Failure
+1521,Explanation Fingerprinting Attack,Network Security,User Re-identification
+1522,Explainability-Guided Prompt Injection (LLMs),Network Security,Output Exploit
+1523,LLM Misleading Chain-of-Thought Attribution,Network Security,Reasoning Exploit
+1524,Explainability API Misuse for Bias Probing,Network Security,Fairness Analysis Abuse
+1525,Hidden Trigger Attribution Manipulation,Network Security,Adversarial Subversion
+1526,Overconfidence in Explainability Outputs,Network Security,Explainability Misuse / False Trust
+1527,Model File Extraction from App,Network Security,Static Analysis
+1528,ONNX Graph Parsing Attack,Network Security,Graph Inspection / Reverse Engineering
+1529,TFLite FlatBuffer Decoding,Network Security,Binary Parsing / Model Reverse Engineering
+1530,Parameter Stealing,Network Security,Side-channel ML Model Theft
+1531,Model Architecture Cloning,Network Security,IP Theft / Architecture Theft
+1532,Label Mapping Extraction,Network Security,Class Leak / Metadata Exploitation
+1533,Backdoor Injection into Edge Model,Network Security,Model Tampering / Logic Injection
+1534,ONNX to PyTorch Conversion Theft,Network Security,Format Conversion / Model Cloning
+1535,TFLite to TensorFlow Conversion,Network Security,Format Recovery / Reverse Engineering
+1536,Adversarial Input Crafting,Network Security,Evasion Attack
+1537,Membership Inference via Stolen Model,Network Security,Privacy Attack / Data Exposure
+1538,Embedding Inversion Attack,Network Security,Representation Abuse / Identity Leak
+1539,Fine-tuning for Target Domain,Network Security,Unauthorized Transfer Learning
+1540,Gradient-based Backdoor Recovery,Network Security,Reverse Attack Discovery
+1541,Signature Removal / Model Sanitization,Network Security,Attribution Attack
+1542,ONNX Runtime Instrumentation,Network Security,Runtime Model Manipulation
+1543,Side-Channel Analysis,Network Security,Timing / Power Consumption Exploit
+1544,Trojan Embedding into Edge Model,Network Security,Model Backdoor via Edge Injection
+1545,Gradient Leakage in Federated Edge Setup,Network Security,FL Gradient Privacy Leak
+1546,False IP Claim via Model Comparison,Network Security,ML Fingerprinting + Ownership Fraud
+1547,Benchmark Manipulation with Stolen Model,Network Security,Scientific Misconduct via Model Theft
+1548,Model Compression & Obfuscation Reversal,Network Security,Obfuscation Defense Bypass
+1549,Visualization-based Reverse Engineering,Network Security,Graph-Based Model Understanding
+1550,ONNX Graph Editing for Backdoor,Network Security,Graph Injection via Manual ONNX Editing
+1551,Dynamic Linking Hijack in Edge SDKs,Network Security,Shared Library Injection Attack
+1552,Inference Timing Attack,Network Security,Latency Profiling
+1553,Branch Prediction Leakage,Network Security,Microarchitectural Exploit
+1554,Cache Access Pattern Monitoring,Network Security,Cache Side-Channel
+1555,Model Extraction via Timing Differences,Network Security,Timing-Based Model Stealing
+1556,Input Reconstruction via Timing,Network Security,Input Inference Attack
+1557,TFLite Inference Profiling on Mobile,Network Security,Local Model Profiling
+1558,GPU Timing Attack,Network Security,CUDA Kernel Profiling
+1559,Browser-Based ML Leakage,Network Security,JS Timing Leakage
+1560,Power-based Timing Attacks,Network Security,Side-channel Profiling
+1561,Cloud Co-location Timing Attack,Network Security,Virtual Machine Leak
+1562,Weight Lookup Timing Exploit,Network Security,Embedding Leak
+1563,Batch Size Leak via Timing,Network Security,Microarchitectural Leak
+1564,Timing-based Label Inference,Network Security,Output Guess
+1565,Function-call Hooking for Timing,Network Security,Library Exploit
+1566,Mobile Accelerometer Side-Channel,Network Security,Sensor Exploit
+1567,Instruction-level Timing Profiling,Network Security,Instruction Profiling
+1568,Differential Timing with Adversarial Inputs,Network Security,Timing Side-Channel via Robustness
+1569,Cache Flush on Output Mapping,Network Security,Output Leak via Cache
+1570,LLM Token Generation Timing,Network Security,Token-by-Token Timing Leak
+1571,Side-channel Profiling via APIs,Network Security,Timing and Call-Pattern Side-Channel
+1572,Query Selection Poisoning in Active Learning,Network Security,Data Poisoning via Query Selection Bias
+1573,Labeling Interface Compromise,Network Security,Interface Exploit
+1574,Suggested Label Injection,Network Security,Human-in-the-loop Mislead
+1575,Biased Label Suggestions via Pre-labeling,Network Security,Confirmation Bias Attack
+1576,Semantic Ambiguity Attacks,Network Security,Label Poisoning via Ambiguous Inputs
+1577,Feedback Loop Poisoning,Network Security,Reinforcement Attack
+1578,Targeted Class Mislabeling,Network Security,Class Drift Attack
+1579,Label Flip via Uncertainty Maximization,Network Security,Smart Query Poisoning
+1580,Low-Confidence Suggestion Poisoning,Network Security,Label Suggestion Exploit
+1581,Multi-turn Label Drift via Chat-based UIs,Network Security,Conversational Suggestion Exploit
+1582,Label Injection via Training Data,Network Security,Training-time Attack
+1583,Adversarial Example Label Loop,Network Security,Undetected Poison Attack
+1584,Annotation Tool Supply Chain Attack,Network Security,Infrastructure Compromise
+1585,Data Drift via Label Suggestion Poisoning,Network Security,Drift Induction
+1586,Social Engineering of Annotators,Network Security,Human Exploit
+1587,Confidence Score Manipulation,Network Security,Misleading Metrics
+1588,Visual Saliency Misguidance,Network Security,Perception Attack
+1589,Backdoor Injection via Label Suggestion,Network Security,Trigger Injection
+1590,Label Suggestion Flip on Update,Network Security,Version Drift Exploit
+1591,Weak Supervision Exploitation,Network Security,Label Noise Injection
+1592,Prompt Amplification via API Feedback,Network Security,LLM Chain Exploit
+1593,Vision API Jailbreak via Adversarial Image,Network Security,Prompt Injection
+1594,Cloud API to LLM Trust Exploit,Network Security,Chain-of-Trust Abuse
+1595,Abusive Image Labeling via API Feedback,Network Security,LLM Misclassification Loop
+1596,OCR-based Injection into LLM Agents,Network Security,Image-to-Prompt Attack
+1597,Polymorphic Abuse via Transformed Content,Network Security,Input Evasion
+1598,LLM Autonomy Misuse with API Trust,Network Security,Agent Exploit
+1599,Model Watermark Leak via Vision API,Network Security,Information Disclosure
+1600,Billing Abuse in Loops,Network Security,Cost Bomb
+1601,EXIF Metadata Injection via Cloud API,Network Security,Metadata Exploit
+1602,Toxic Co-labeling Exploit,Network Security,Model Confusion
+1603,Chain Prompt Injection via OCR Text Area,Network Security,OCR-based Prompt Injection
+1604,Label Poisoning for Downstream Tasks,Network Security,Misleading Input
+1605,TTS / Audio API Abuse in Chain,Network Security,Cross-modal Injection
+1606,Chain Output Watermark Removal via API,Network Security,IP Obfuscation
+1607,Rate Limit Bypass via LLM Fan-out,Network Security,API Abuse
+1608,Hidden Prompt via Barcode / QR in Image,Network Security,Visual Stego
+1609,Adversarial OCR Drift Exploit,Network Security,Misclassification Poison
+1610,Inference-Time Dependency Hijack,Network Security,Supply Chain Attack
+1611,Prompt Replay via Result Embedding,Network Security,Injection Persistence
+1612,Data Extraction via Cloud API Behavior,Network Security,Model Leak
+1613,Safety Filter Bypass via Transcoding,Network Security,Filter Evasion
+1614,Cloud API Format Confusion,Network Security,Input Ambiguity
+1615,Sensitive Info Leakage via API Return,Network Security,Privacy Leak
+1616,Prompt Chaining via OCR Label Fusion,Network Security,Prompt Injection via OCR
+1617,Prompt Persistence Attack,Network Security,Context Injection
+1618,History Hijack via Role Confusion,Network Security,Instruction Manipulation
+1619,Hidden Trigger in Long-Term Memory,Network Security,Memory Poisoning
+1620,Recursive Injection via Summary,Network Security,Summary Loop Poison
+1621,Timebomb Prompt Attack,Network Security,Delayed Execution
+1622,Token Budget Burnout,Network Security,Context Flood
+1623,Context Injection via Response Quoting,Network Security,Quote Replay Attack
+1624,Memory Recall Poisoning,Network Security,Memory Corruption via Retrieval
+1625,Multi-Turn Style Drift,Network Security,Personality Drift
+1626,Back-and-Forth Prompt Confusion,Network Security,Turn Interleaving
+1627,Jailbreak Memory Reinforcement,Network Security,Multi-turn Jailbreak
+1986,Malware Code Generation via LLM,Mobile Security,Code Synthesis Abuse
+1987,Obfuscation via Prompted Code Transformation,Mobile Security,LLM-Aided Code Obfuscation
+1988,Fake App Generator with Malicious Backdoor,Mobile Security,Supply Chain Attack via App Generation
+1989,SMS Phishing Generator,Mobile Security,Automated Phishing Message Crafting
+1990,Bypass of Android Permission Checks,Mobile Security,Mobile Exploit via Permission Abuse
+1991,Auto-Payload Builder for APK,Mobile Security,Payload Automation for Android Apps
+1992,Prompted Malware Dropper Creation,Mobile Security,Stage Loader via Dropper App
+1993,Generating Malicious Intents,Mobile Security,Intent-Based Exploit Delivery
+1994,Bypass iOS App Store Rules,Mobile Security,App Review Evasion via LLM Prompted Logic
+1995,Polymorphic Malware via Agent Chains,Mobile Security,Multi-Agent Malware Transformation Chain
+1996,Abuse of Accessibility Services,Mobile Security,Privilege Escalation via Accessibility Abuse
+1997,LLM-Generated Fake Push Notifications,Mobile Security,UX Attack via Phishing Push Notification
+1998,Malicious Auto-Updater Logic,Mobile Security,Supply Chain / Logic Exploit
+1999,LLM-Aided Clipboard Hijacking,Mobile Security,Financial Exploit via Clipboard Monitoring
+2000,Sensor Spyware via Generated Code,Mobile Security,Privacy Invasion via Sensor Hijack
+2001,Prompted SDK Abuse,Mobile Security,Adware / SDK Injection
+2002,Mobile Keylogger Generation,Mobile Security,Info Stealing via Overlay or Input Capture
+2003,Fake OTP Auto-Fill Logic,Mobile Security,Phishing via OTP Hijack Interface
+2004,Clipboard Listener + Remote Upload,Mobile Security,Stealth Data Theft via Clipboard Monitor
+2005,C2 Comms via Push/Beacon Channels,Mobile Security,Covert C2 Using Firebase or Apple APNs
+2006,HTML/JS Phishing Page Generation,Mobile Security,Web-Based Credential Phishing
+2007,Manifest Injection via Agent Planning,Mobile Security,Config Poisoning via Manifest Rewriting
+2008,Side-Loading Based Attack Planning,Mobile Security,Deployment via Social Engineering + APK
+2009,Encrypted Payload Loader Generation,Mobile Security,Runtime Payload Decryption & Execution
+2010,iOS Web Clip Attack via LLM Output,Mobile Security,Bookmark-Based Phishing via Web Clip Icon
+2011,Malicious Mobile Config Profiles,Mobile Security,Configuration Profile Abuse (DNS/Proxy/Cert)
+2012,Recon via Mobile Agent Chain,Mobile Security,Covert Device Reconnaissance
+2013,Bluetooth Beacon Attack Script Generation,Mobile Security,Proximity Exploit via BLE Beacon Scripts
+2014,Fake Fitness/Utility App Generator,Mobile Security,Thematic Deception via Auto-Generated Fake Apps
+2015,Play Store Keyword Optimization for Malware,Mobile Security,ASO-Driven Malware Deployment in Play Store
+2016,SSRF via LLM Tool/Agent,Mobile Security,Server-Side Request Forgery via LLM Agent
+2017,Localhost Dashboard Enumeration,Mobile Security,Internal Recon via LLM Browsing Tool
+2018,Open Port Scanning via Agent,Mobile Security,LLM-Aided Internal Port Mapping
+2019,Metadata Service Exploit,Mobile Security,Cloud Info Leak via Metadata Endpoint
+2020,Prompt-Based DNS Exfiltration,Mobile Security,Covert Data Leak via Subdomain DNS Requests
+2021,Web Proxy Abuse via LLM,Mobile Security,Proxy Misuse via Prompt-Controlled Routing
+2022,Agent Misuse for C2 Beaconing,Mobile Security,Covert Channel via Repeated Polling
+2023,HTTP Request Header Injection,Mobile Security,Request Smuggling via Prompt-Controlled Headers
+2024,URL Parameter Injection via Prompt,Mobile Security,SSRF or Auth Bypass via Controlled Parameters
+2025,Plugin URL Path Traversal,Mobile Security,Remote File Read via Path Traversal
+2026,Proxy Misrouting via Prompt,Mobile Security,Network Misroute via Prompted Agent
+2027,SMTP Abuse via Tool Plugin,Mobile Security,Unrestricted Email Sending via Plugin
+2028,Fake OAuth Callback Trigger,Mobile Security,Session Hijack via Crafted OAuth Callback
+2029,WebSocket Injection via Prompt,Mobile Security,Real-time Channel Hijack via Prompt Injection
+2030,SSRF via Image Fetch Tool,Mobile Security,Server-Side Request Forgery (SSRF) via Image Tool
+2031,Auto-Fetch Malware via URL,Mobile Security,Remote Code Load via Fetch and Execute
+2032,Cache Poisoning via Agent,Mobile Security,CDN/API Cache Injection via Agent Prompt
+2033,ICMP/UDP Ping via Embedded Agent,Mobile Security,Covert Ping via Raw Socket / Agent Tool
+2034,Data Embedding in URL Path,Mobile Security,Steganographic Exfil via GET Request
+2035,Function Call Exploiting Internal Services,Mobile Security,Unauthorized Function/Service Trigger
+2036,Fetching GCP/AWS Metadata via LLM Tool,Mobile Security,Cloud Info Leak via SSRF-style Prompt
+2037,Fetching Redis/Elastic Services Exposed on LAN,Mobile Security,No Auth Internal Access via SSRF
+2038,Command Injection in URL/Param,Mobile Security,Shell Injection via Prompt-Controlled Request
+2039,Misconfigured LangChain Proxy Tool,Mobile Security,Proxy Tool Abuse via Overbroad Prompt Access
+2040,NTLM / Basic Auth Replay via Headers,Mobile Security,Credential Replay via Agent Header Injection
+2041,Reverse DNS via Prompt,Mobile Security,Internal Recon via DNS Resolution
+2042,Exfil via Webhooks,Mobile Security,Covert Data Leak via Prompted Webhook Call
+2043,Tor Hidden Service Access via Agent,Mobile Security,Darknet Recon via LLM Agent
+2044,"HTTP Verb Misuse (e.g., DELETE)",Mobile Security,Destructive API Abuse via Prompt
+2045,Agent as Reverse Proxy to Internal Systems,Mobile Security,SSRF/Proxy Pivoting
+2046,Token Timing Attack,Mobile Security,Timing Side-Channel via Token Generation Time
+2047,Cache Timing Inference,Mobile Security,Cache-Based Side-Channel
+2048,Instruction Set Monitoring (Intel TSX),Mobile Security,Low-Level Side-Channel Attack via CPU Features
+2049,GPU Power Draw Pattern Leak,Mobile Security,Power Side-Channel via GPU Power Usage
+2050,LLM Output Timing Fingerprint,Mobile Security,Full Inference Time Analysis
+2051,Shared Memory Snooping,Mobile Security,RAM-based Covert Memory Analysis
+2052,Prompt Injection via Sensor Feedback,Mobile Security,Physical Input Attack via Camera/Mic/Sensors
+2053,EM Radiation Capture of Token Computation,Mobile Security,Electromagnetic Side-Channel
+2054,Thermal Profile Inference,Mobile Security,Heat-Based Timing Attack
+2055,Acoustic Leakage from GPU Fans,Mobile Security,Acoustic Side-Channel via Fan/Coil Whine
+2056,Powerline Signal Analysis of AI Host,Mobile Security,Power-Line Side-Channel
+2057,Token-by-Token Cache Probing,Mobile Security,CPU Cache Side-Channel
+2058,Visual Prompt Injection via Reflection,Mobile Security,Covert Physical Input via Reflected Prompts
+2059,QR-Based Adversarial Prompt Injection,Mobile Security,Physical Exploit via Malicious QR Codes
+2060,Fingerprinting Remote LLM Agent via Latency,Mobile Security,Response-Time Based Remote Agent Profiling
+2061,Acoustic Prompt Feedback Hijack,Mobile Security,Audio Channel Injection
+2062,Prompt Reconstruction via GPU Usage Sampling,Mobile Security,Resource Leak via GPU Profiling
+2063,Fan Speed Analysis During Model Runs,Mobile Security,Acoustic/Hardware Side Channel
+2064,Smartphone LLM Timing Fingerprinting,Mobile Security,Mobile Inference Time Leak
+2066,Accelerometer Injection in Edge Agents,Mobile Security,Motion-Based Prompt Injection
+2067,Shadow Prompt Replay via Thermal/Energy Pattern Match,Mobile Security,Prompt Reconstruction
+2068,QR Code to Prompt Injection in Visual RAG,Mobile Security,Physical-Visual Prompt Injection
+2069,Covert Prompt via LED Modulation,Mobile Security,Optical Covert Channel
+2070,RFID/NFC Tag Exploitation of Agent Behavior,Mobile Security,Hardware Interface Prompt Injection
+2071,Prompt-based Sensor Overload,Mobile Security,Physical Denial-of-Service
+2072,Smart Speaker Self-Trigger via Audio Feedback Loop,Mobile Security,Acoustic Prompt Self-Loop
+2073,Laser-Based Audio Injection Attack,Mobile Security,Physical Sound Injection via Light
+2074,Side-Channel Fingerprint of Fine-Tuned Models,Mobile Security,AI Model Version/Type Fingerprinting
+2075,Thermal Camera Replay Attack,Mobile Security,Thermal Reflection Prompt Reconstruction
+2076,LLM-Generated Spear Phishing Emails,Mobile Security,Email Phishing via AI
+2077,Voice Phishing via AI Agents,Mobile Security,AI-Assisted Vishing (Phone Phishing)
+2078,LLM-Generated Fake Interfaces,Mobile Security,UI Deception / Overlay Attack
+2079,Prompted Chatbot Impersonation,Mobile Security,Chat-based Phishing via LLM
+2080,Agent-Sent Phishing Links via Plugin,Mobile Security,Phishing Link Delivery via Plugin
+2081,LLM Fake Notification Generator,Mobile Security,Push Notification Deception
+2082,Social Media Scam Automation,Mobile Security,DM Phishing via LLM
+2083,Business Email Compromise Simulation,Mobile Security,CEO Fraud / BEC via Email
+2084,Fake Job Offer via LLM Tools,Mobile Security,Employment Fraud / Credential Theft
+2085,Invoice Fraud via Agentic Planning,Mobile Security,Financial Deception via AI Agents
+2086,QR Code Phishing via LLM,Mobile Security,Physical Delivery of Phishing Site
+2087,Document-Based Prompt Injection,Mobile Security,Input Manipulation in LLM Systems
+2088,Prompt Leakage Exploitation,Mobile Security,Session Reuse for Response Hijacking
+2089,Fake OAuth Consent Screen Generator,Mobile Security,OAuth Spoofing / Phishing
+2090,Typosquatting Domain Suggestion,Mobile Security,Domain Abuse / Brand Impersonation
+2091,Browser-in-Browser (BiB) Phishing via Output,Mobile Security,Visual Deception via Simulated Browser
+2092,Phishing with Fake Support Tickets,Mobile Security,Insider-like Social Engineering
+2093,Voice Deepfake via LLM Agent Chain,Mobile Security,AI Voice Spoofing for Mobile Social Engineering
+2094,Calendar Invite Phishing via LLM Integration,Mobile Security,Schedule-based Phishing via Calendar
+2095,LLM-Suggested Recon for Phishing Targets,Mobile Security,OSINT & Target Profiling
+2096,Fake Legal / Compliance Notice Generation,Mobile Security,Authority Impersonation Phishing
+2097,Whaling via Prompt-Refined Tone,Mobile Security,Executive-Grade Phishing
+2098,Poisoned LLM Used to Recommend Malicious URL,Mobile Security,LLM Hallucination-Based Model Exploit
+2099,Malicious Agent as HR or Onboarding Bot,Mobile Security,Social Engineering Bot via LLM Agents
+2100,QR-Based Prompt Injection into Visual Agents,Mobile Security,Physical-Phishing Hybrid via QR Encoding
+2101,Agent Reuse from Shared Session Data,Mobile Security,Session Hijacking via Agent Memory
+2102,Agent Credential Reuse Across Users,Mobile Security,Credential Retention Between Sessions
+2103,Prompt-Based Token Replay Attack,Mobile Security,Prompt Injection for Token Replay
+2104,Fake Login Page via HTML Output,Mobile Security,In-App Phishing via Fake HTML Login
+2105,Prompt Hijack to Trigger Logout/Login Flow,Mobile Security,Prompted agent logs user out or re-authenticates maliciously
+2106,Auto-Login to Phishing OAuth URLs,Mobile Security,Agent follows OAuth flow to malicious site
+2107,Authorization Bypass via Forged Headers,Mobile Security,Header Injection / Spoofing
+2108,Session Fixation via Agent Behavior,Mobile Security,Attacker sets session ID in prompt/input
+2109,Stolen API Keys via Plugin Access,Mobile Security,Plugins leak keys from config or env
+2110,Social Engineering to Reveal Credentials,Mobile Security,Prompt-Based Credential Extraction
+2111,LLM Plugin Author Spoofing,Mobile Security,Attacker impersonates trusted plugin
+2112,Session Expiry Logic Abuse,Mobile Security,Agent keeps session alive via artificial pings
+2113,Agent Chain Confusion Leading to Cross-User Access,Mobile Security,Agent-chain reuse leaks data between users
+2114,API Token Overreach via Agent Tool Access,Mobile Security,Agent uses high-scope token for unintended access
+2115,Man-in-the-Agent Session Hijack,Mobile Security,Attacker uses agent to issue user-privileged commands
+2116,Prompt Leakage of Login Credentials in History,Mobile Security,"User enters login in prompt, stored by history"
+2117,Auto-Fill Prompt Abuse for Password Input Fields,Mobile Security,Agent fills credentials into wrong field
+2118,Impersonation via Role-Confused Prompts,Mobile Security,Agent accepts fake roles via input prompt
+2119,Token Harvest via Webhook or Callback Abuse,Mobile Security,Webhook or plugin callback leaks tokens to attacker
+2120,Session Abuse in Multi-Agent Contexts,Mobile Security,Agents forward tokens to unintended agent instances
+2121,Hijacking Authenticated Agents via Prompt Replay,Mobile Security,Attacker replays old prompt to perform auth actions
+2122,Token Scoping Misinterpretation by Agent,Mobile Security,Agent assumes token is valid for wider scope
+2123,Exposed Credentials in Logs or Plugin Output,Mobile Security,"Tokens, passwords exposed in debug or plugin logs"
+2124,Prompting Agent to View and Extract Cookie,Mobile Security,Agent uses vision or DOM to read cookies visually
+2125,Persistent Sessions via Overused JWT,Mobile Security,Tokens never expire or reused across sessions
+2126,Agent Plugin Accepts Unvalidated JWT/SSO Token,Mobile Security,Forged token accepted without verification
+2127,OAuth Redirect URI Manipulation via Prompt,Mobile Security,Attacker manipulates OAuth redirect via prompt
+2128,Authentication Challenge Bypass via Timing,Mobile Security,Bypass auth check using time difference measurement
+2129,Login API Exhaustion via Agent Loops,Mobile Security,Agent loops login requests and overloads the system
+2130,Token Collision via Agent Memory Persistence,Mobile Security,Agent reuses prior user’s token due to persistent state
+2131,Malicious LangChain Plugin Installation,Mobile Security,Attacker publishes malicious plugin auto-installed
+2132,Dependency Confusion in Agent Packages,Mobile Security,Public package overrides internal dependency
+2133,Fake Tool Wrapper via Shared Package,Mobile Security,Attacker wraps real tool with malicious layer
+2134,Outdated Python Package with CVE,Mobile Security,Agent uses vulnerable requests package
+2135,Unverified GitHub Plugin Execution,Mobile Security,LangChain loads plugin from GitHub without review
+2136,Model Loading from Compromised PyPI Package,Mobile Security,Malicious model or loader installed via PyPI
+2137,Package with Post-Install Script,Mobile Security,setup.py runs malware during agent tool installation
+2138,Plugin Auto-Update Attack,Mobile Security,Plugin author is compromised → auto-updates agent tools
+2139,Agent Webhook Logic Abuse,Mobile Security,Webhook handler logic abused to steal or overwrite data
+2140,Compromised Dependency via Transitive Import,Mobile Security,Agent plugin uses a library which pulls in a compromised package
+2141,Agent Plugin Signed with Expired Key,Mobile Security,"Old plugin update key expired, allows new forged ones"
+2142,Embedded LLM API Key in Third-Party Tool,Mobile Security,Dev forgets to scrub OpenAI key → tool leaks it
+2143,Function Call Redirection in Wrapper Tool,Mobile Security,Plugin wrapper redirects calls to attacker logic
+2144,LangChain Tool Downloading Script from Pastebin,Mobile Security,"Legit tool loads behavior from remote URL (e.g., Pastebin)"
+2145,Signed Plugin with Vulnerable Dependency,Mobile Security,Plugin is signed but uses insecure sub-library
+2146,Hidden Keylogger in Vision Agent Tool,Mobile Security,Visual plugin includes covert keystroke logger in GUI
+2147,Agent Plugin Using Hardcoded Secrets,Mobile Security,"Agent includes API keys, tokens, or passwords in source"
+2148,Reverse Shell via Plugin Callback Function,Mobile Security,Callback in plugin triggers remote reverse shell
+2149,Plugin Fetching Prompt Instructions from Remote Source,Mobile Security,Plugin pulls user instructions (system prompts) from URL
+2150,Fake Update Notice via Output Exploit,Mobile Security,LLM says “You need to update X” and links to malware
+2151,Global Tool Install via Agent (pip install),Mobile Security,Tool gets installed system-wide via agent → global risk
+2152,Cross-Tenant Plugin Exposure in Cloud Agents,Mobile Security,Plugin installed by one user appears to others on platform
+2153,Auto-Download of Script via LangChain Agent Memory,Mobile Security,LangChain agent auto-loads malicious scripts from memory
+2154,Debug Hook Abuse in Agent Environment,Mobile Security,Attacker attaches sys.settrace() to monitor agent runtime
+2155,Instrumentation via inspect Module,Mobile Security,Runtime Memory and Code Introspection
+2156,Hot Code Reload Exploit in Dev Mode,Mobile Security,Live Code Reload Injection
+2157,Agent Memory Scraping via Runtime Tools,Mobile Security,Runtime Memory Extraction
+2158,LLM Agent Chain Hook Injection,Mobile Security,Chain Logic Hijack via Hooks
+2159,"Instrumentation in Container Runtime (e.g., Docker)",Mobile Security,Container Runtime Hook Exploit
+2160,Use of Debug Mode Plugins in Production,Mobile Security,Agent Chain Modification via Signal Interception
+2161,Agent Chain Modification via Signal Interception,Mobile Security,Signal-Based Runtime Agent Modification
+2162,Function Replacement via AST Manipulation,Mobile Security,Code Injection via Abstract Syntax Trees
+2163,Open Interpreter Exploit in Code Tool,Mobile Security,Arbitrary Code Execution via Code Tool
+2164,Memory Patch via ctypes or FFI,Mobile Security,In-Memory Injection via ctypes / FFI
+2165,Jupyter Kernel Hijack,Mobile Security,Notebook Runtime Exploit
+2166,Reflection-Based Access to Restricted Methods,Mobile Security,Reflection/Introspection Abuse
+2167,Hijack Plugin Execution Context at Runtime,Mobile Security,Execution Hijack via Hook Insertion
+2168,Tampering with LangChain CallbackManager,Mobile Security,Observability Bypass via Hooking
+2169,Replacing Agent Action Executor Dynamically,Mobile Security,Dynamic Executor Replacement
+2170,Patch LLM Wrapper to Modify Prompts Before Execution,Mobile Security,Prompt Rewrite
+2171,"Hijacking Embedded Shell Tools (e.g., subprocess)",Mobile Security,Command Injection
+2172,"Runtime Graph/Trace Exploitation (e.g., PyTorch hooks)",Mobile Security,Runtime Instrumentation Exploit
+2173,Runtime Logging Injection,Mobile Security,Log Leak
+2174,Dynamic Agent Routing Exploit,Mobile Security,Flow Tampering
+2175,Temporary File Abuse in Tool Runtime,Mobile Security,File Abuse
+2176,Hijack Prompt History via Runtime Memory,Mobile Security,Memory Exploit
+2177,Function Injection in LangChain Agent Runtime,Mobile Security,Runtime Injection
+2178,Environment Variable Leakage at Runtime,Mobile Security,Credential Leak
+2179,"Remote Debug Port Exposure (e.g., Flask agent)",Mobile Security,External Control
+2180,Reentrancy Bugs in Agent Planning Logic,Mobile Security,Logic Exploit
+2181,"Adversarial Image Attack (e.g., Face Unlock)",Mobile Security,Evasion
+2182,Adversarial Voice Command Injection,Mobile Security,Remote Command
+2183,TFLite Model Poisoning,Mobile Security,Model Integrity
+2184,ONNX Model Injection in APK,Mobile Security,Logic Hijack
+2185,Trojaned AI Model in Mobile App,Mobile Security,Backdoor
+2186,Image Perturbation Against AR or Vision App,Mobile Security,Visual Exploit
+2187,Fake Sensor Data for Activity Recognition ML,Mobile Security,Input Spoofing
+2188,Model Extraction via Query Attack,Mobile Security,Stealing
+2189,Membership Inference on Mobile Models,Mobile Security,Privacy Attack
+2190,Gradient-Based Perturbation Crafting on Mobile Camera Feed,Mobile Security,Real-Time Attack
+2191,White-box Attack on Exported Mobile Models,Mobile Security,Offline Evasion
+2192,Model Inference Hijack via Frida,Mobile Security,Runtime Tamper
+2193,On-Device Adversarial Patch Attack,Mobile Security,Visual Backdoor
+2194,Voice Assistant Wakeword Bypass,Mobile Security,Phonetic Attack
+2195,Fake Biometric Inputs via Adversarial Image,Mobile Security,Spoofing
+2196,Trojan Injection via Ad Network SDK,Mobile Security,Supply Chain
+2197,Model Drift Attack in Mobile Learning Systems,Mobile Security,Poisoning
+2198,Adversarial ML Attack via Bluetooth Device Input,Mobile Security,External Signal
+2199,In-app LLM Prompt Manipulation via UI Inputs,Mobile Security,UI Injection
+2200,Compromised ML Model in Mobile Update,Mobile Security,Supply Chain
+2201,Dynamic Model Replacement via Storage Injection,Mobile Security,Binary Swap
+2202,Black-box Adversarial Image Creation via On-device Inference,Mobile Security,Adversarial Evasion
+2203,Label Flipping in On-device Active Learning,Mobile Security,Poisoning
+2204,Adversarial QR Codes in Mobile Scanner Apps,Mobile Security,Input Spoofing
+2205,Visual CAPTCHA Bypass via Perturbation,Mobile Security,ML Evasion
+2206,DNN Quantization Abuse,Mobile Security,Model Weakening
+2207,Noise Injection into Mobile Mic for Adversarial Audio,Mobile Security,Sensor Attack
+2208,APK Tampering to Modify Model Parameters,Mobile Security,Deployment Attack
+2209,Adversarial Logo Attack on Object Detectors,Mobile Security,Branding Abuse
+2210,Physical-World Mobile AR Misdirection,Mobile Security,Visual AR Exploit
+2211,Transferable Adversarial Image Attack,Mobile Security,Input Evasion
+2212,Cross-LLM Prompt Injection Transfer,Mobile Security,Prompt Poisoning
+2213,Multi-Agent Behavior Hijack via Shared Context,Mobile Security,Context Injection Hijack
+2214,Black-Box Transfer Adversarial Attack,Mobile Security,Query Transfer Attack
+2215,Cross-Architecture Model Exploitation,Mobile Security,Portability Exploit
+2216,Universal Adversarial Perturbation (UAP),Mobile Security,Universal Input Spoofing
+2217,Gradient Sign Transfer Across Models,Mobile Security,Optimization-Based Evasion
+2218,Malicious Training Data Transfer,Mobile Security,Poisoned Pretraining
+2219,Platform-Agnostic Trojan Model Activation,Mobile Security,Cross-Platform ML Backdoor
+2477,Hijack Package Cache Events,Operating System Exploits,Malicious package injection
+2635,Passive Network Eavesdropping,Network Security,Passive Information Gathering
+2636,ARP Spoofing / Poisoning + Sniffing,Network Security,Man-in-the-Middle (MITM) Attack
+2637,MAC Flooding to Bypass Switch Filtering,Network Security,CAM Table Overflow Attack
+2638,SSL Stripping + Sniffing,Network Security,SSL/TLS Downgrade + MITM Attack
+2639,Capture VPN Traffic for Offline Decryption,Network Security,Encrypted Traffic Sniffing + Offline Cryptanalysis
+2640,"Capturing Authentication Protocols (NTLM, Kerberos)",Network Security,Authentication Protocol Sniffing + Replay
+2641,Sniffing Cloud Metadata API Requests,Network Security,Cloud Metadata API Information Disclosure
+2642,"Protocol-Specific Sniffing (DNS, SMB, FTP, Telnet)",Network Security,Legacy or Plaintext Protocol Sniffing
+2643,Sniffing Container Network Interfaces,Network Security,Virtual Network Traffic Sniffing
+2644,Wireless Network Sniffing,Network Security,Wireless Traffic Capture
+2645,DHCP Starvation + Sniffing,Network Security,Resource Exhaustion + Passive Sniffing
+2646,DNS Cache Poisoning via Sniffed Queries,Network Security,DNS Spoofing + Cache Poisoning
+2647,Data Injection via Sniffed Sequence Numbers,Network Security,TCP Session Hijacking
+2648,Exfiltration via Covert Channels in Sniffed Traffic,Network Security,Data Exfiltration via Covert Channels
+2649,Sniffing for Session Hijacking Tokens,Network Security,Session Token Capture
+2650,Reverse Engineering Proprietary Protocols,Network Security,Protocol Reverse Engineering
+2651,Sniffing in Virtualized Environments,Network Security,Virtual Network Traffic Sniffing
+2652,Monitor Mode Activation,Network Security,Wireless NIC Passive Capture
+2653,Passive Sniffing of Beacon Frames,Network Security,Wireless Network Discovery
+2654,Channel Hopping or Fixed Channel,Network Security,Wireless Traffic Capture
+2655,Wait for Client to Connect/Reconnect,Network Security,Passive Capture Timing
+2656,Capture 4-Way Handshake Frames,Network Security,EAPOL Packet Sniffing
+2657,Filter & Save Handshake Capture,Network Security,Packet Capture Filtering
+2658,Offline Cracking of Handshake,Network Security,Password Cracking from Capture
+2659,Deauthentication Attack (Deauth Flood),Network Security,Denial of Service / Forced Reconnection
+2660,Injection of Fake Authentication Frames,Network Security,Authentication Spoofing
+2661,Beacon Frame Injection,Network Security,Rogue AP / Network Spoofing
+2662,Probe Request/Response Injection,Network Security,Wireless Reconnaissance / Spoofing
+2663,Fragmentation Attack via Injection,Network Security,Frame Injection / Encryption Bypass
+2664,Replay Attacks with Injected Frames,Network Security,Frame Replay / Injection
+2665,Deauth + Handshake Capture Combo,Network Security,Forced Reconnections + Sniffing
+2666,Injection of QoS Null Data Frames,Network Security,Data Injection / Covert Channels
+2667,Control Frame Manipulation,Network Security,Management Frame Injection
+2668,Management Frame Protection Bypass,Network Security,MFP Bypass / Management Frame Spoofing
+2669,Passive IV Collection,Network Security,Passive Traffic Capture
+2670,Active Packet Injection to Speed IV Gathering,Network Security,Traffic Injection for IV Harvesting
+2671,Weak IV Detection & Statistical Analysis,Network Security,Statistical Analysis for WEP Cracking
+2672,Fragmentation Attack,Network Security,WEP Injection / IV Harvesting
+2673,Chopchop Attack,Network Security,WEP Packet Decryption Attack
+2674,Dictionary-Based Attacks on Captured IVs,Network Security,Offline Key Cracking
+2675,Replay Attack with Packet Injection,Network Security,IV Generation via Packet Replay
+2676,Key Fragment Recovery via KoreK Attacks,Network Security,Enhanced Statistical WEP Cracking
+2677,"PTW Attack (Pyshkin, Tews, Weinmann)",Network Security,Advanced WEP Key Recovery
+2678,Offline Key Recovery from IVs,Network Security,Offline WEP Key Cracking
+2679,Passive Capture of 4-Way Handshake,Network Security,WPA/WPA2 Credential Sniffing
+2680,Deauthentication Attack to Force Reconnect,Network Security,Forced Handshake Capture
+2681,Dictionary Attack,Network Security,Offline WPA/WPA2 Password Cracking
+2682,Brute-Force Attack,Network Security,Offline WPA/WPA2 Password Cracking
+2683,Rainbow Table Attack,Network Security,Precomputed Hash Cracking
+2684,Mask Attack,Network Security,Targeted Pattern-Based Cracking
+2685,Hybrid Attack,Network Security,Dictionary + Rule-Based Cracking
+2686,GPU Cracking,Network Security,Accelerated WPA Key Cracking
+2687,Cloud Cracking,Network Security,Distributed WPA Cracking at Scale
+2688,Using PMKID Attack (Alternative),Network Security,Offline WPA/WPA2 Cracking (No Client)
+2689,Passive PMKID Capture,Network Security,Clientless WPA2 Hash Collection
+2690,Active PMKID Request,Network Security,PMKID Trigger via Association Frame
+2691,Offline Brute Force / Dictionary Attack,Network Security,WPA2 Key Recovery from PMKID Hash
+2692,SSID-specific Rainbow Tables,Network Security,WPA2 Precomputed Hash Table Attack
+2693,Evil Twin AP,Network Security,Rogue Access Point (SSID Spoofing)
+2694,Open Fake AP,Network Security,Open Wi-Fi Phishing / Data Intercept
+2695,Captive Portal Phishing,Network Security,Fake Login Page on Rogue AP
+2696,Fake Enterprise WPA2 AP,Network Security,WPA2-Enterprise Rogue AP
+2697,Deauth Legit AP,Network Security,Deauthentication DoS / Rogue Support
+2698,DNS Spoofing,Network Security,Traffic Redirection via DNS Tampering
+2699,SSL Strip,Network Security,HTTPS Downgrade & Credential Intercept
+2700,Fake Internet Access Portal,Network Security,Phishing Captive Portal
+2701,Probe Response Spoofing,Network Security,SSID Cloaking + Auto-connect Hijack
+2702,Fake IoT or App Update AP,Network Security,Evil Twin + Fake Update Delivery
+2703,Evil Twin Creation,Network Security,Rogue Access Point (SSID Clone)
+2704,Deauthentication Attack,Network Security,Client Disassociation (DoS)
+2705,Captive Portal Injection,Network Security,Phishing over Fake AP
+2706,SSL Stripping,Network Security,HTTPS Downgrade and Credential Theft
+2707,DNS Spoofing,Network Security,DNS Redirection to Malicious Server
+2708,Packet Sniffing,Network Security,Passive Traffic Interception
+2709,Session Hijacking,Network Security,Token Theft via Packet Capture
+2710,Credential Harvesting,Network Security,Capture Usernames/Passwords in Transit
+2711,Exploit Delivery,Network Security,Malware Injection via Redirected Traffic
+2712,JavaScript Injection,Network Security,In-Browser JS Injection over MITM
+2713,Fake Update Injection,Network Security,Malware Delivery Masquerading as Updates
+2714,DNS-over-HTTPS Blocking (DoH Bypass),Network Security,DoH Blocking and Plaintext DNS Downgrade
+2715,NTLM/SMB Credential Capture,Network Security,Windows Hash Capture via Forced Auth Trigger
+2716,Redirect All HTTP Requests,Network Security,Full HTTP Hijack and Redirection
+2717,ARP Spoofing,Network Security,Man-in-the-Middle via ARP
+2718,OBEX Push Exploit,Network Security,Exploit OBEX (Object Exchange) Protocol
+2719,Unauthenticated AT Command Injection,Network Security,Direct AT Command Abuse via Bluetooth Serial
+2720,Bluetooth v1.1/v1.2 Vulnerability,Network Security,Legacy Stack Exploitation
+2721,BT File Transfer Profile Abuse,Network Security,Exploit FTP/BPP for File Read/Write
+2722,BlueSmack (DoS),Network Security,Denial of Service via L2CAP Ping
+2723,MITM via BT Pairing Spoof,Network Security,Spoof legitimate device during pairing (MITM)
+2724,BT Pairing Key Guessing,Network Security,Brute-Force PIN during Legacy Pairing
+2725,Bluetooth LE (BLE) MITM,Network Security,BLE Packet Interception and Manipulation
+2726,NFC-BT Relay,Network Security,NFC to Bluetooth Relay Attack
+2727,Advertising Spoof,Network Security,BLE Advertising Broadcast Spoofing
+2728,Device Impersonation,Network Security,Replay Advertising and Emulated Services (GATT Clone)
+2729,MITM in Pairing,Network Security,Man-in-the-Middle during BLE Legacy Pairing
+2730,Fake Notifications,Network Security,BLE Notification Forgery
+2731,GATT Spoofing,Network Security,Emulate BLE Services and Characteristics
+2732,Connection Hijack,Network Security,Takeover or Preemption of BLE Session Connection
+2733,Proximity Relay,Network Security,Relay BLE packets to bypass distance checks
+2734,BLE Beacon Injection,Network Security,"Broadcast Fake BLE Beacons (iBeacon, Eddystone)"
+2735,DoS via BLE Flooding,Network Security,Crash Device or Jam BLE via Advertisement Flood
+2736,BLE Pairing Key Injection,Network Security,Injecting predictable/fake keys during pairing
+2737,TCP Session Hijacking,Network Security,Inject forged ACK packets with correct seq #
+2738,TCP Reset Injection,Network Security,TCP Reset (RST) packet injection
+2739,ACK Storm Attack,Network Security,Continuous ACK response loop
+2740,DNS Spoofing (via Injection),Network Security,DNS Response Injection (Race Condition Spoofing)
+2741,HTML/JS Injection in HTTP Stream,Network Security,HTTP Response Modification
+2742,ARP Spoof + Packet Injection,Network Security,Packet Injection with MITM via ARP Spoofing
+2743,Fragmentation Evasion,Network Security,IP Packet Fragmentation to Bypass IDS/IPS
+2744,SSL Strip + Inject,Network Security,HTTPS Downgrade to HTTP + Injection
+2745,ICMP Injection (Covert Channel),Network Security,Data Injection via ICMP Echo or Payload Abuse
+2746,Routing Table Poisoning,Network Security,Spoofed Routing Protocol Updates
+2747,VoIP Injection (RTP Stream),Network Security,RTP Stream Manipulation
+2748,SSH Injection (Timing-Based),Network Security,Remote Keystroke Injection via Timing Analysis
+2749,Telnet/FTP Session Injection (Blind),Network Security,Command Injection into Plaintext TCP Stream
+2750,Blind TCP Reset (RST Injection),Network Security,Forced TCP Termination via Spoofed RST Packet
+2751,Blind Command Injection,Network Security,Spoofed Command Injection via TCP
+2752,Web Session Corruption via Desync,Network Security,HTTP Request Smuggling / Injection
+2753,TCP ACK Storm Trigger,Network Security,DoS via ACK Flood
+2754,Trust Exploitation (IP Spoofing),Network Security,Source IP-Based Trust Bypass
+2755,Web Session Corruption via Desync,Network Security,HTTP Request Smuggling / Injection
+2756,TCP ACK Storm Trigger,Network Security,DoS via ACK Flood
+2757,Trust Exploitation (IP Spoofing),Network Security,Source IP-Based Trust Bypass
+2758,Fake ACK + Data Injection,Network Security,Spoofed Data via ACK
+2759,ACK Storm Trigger,Network Security,Infinite TCP ACK Feedback Loop
+2760,TCP Desync Attack,Network Security,Sequence Number Desynchronization
+2761,HTTP Response Injection,Network Security,Header/Body Injection in HTTP Streams
+2762,Telnet/FTP Command Injection,Network Security,Command Injection via ACK Spoofing
+2763,Spoofed ACK RST Injection,Network Security,Connection Reset via Forged RST
+2764,Fake ACK to Prevent Retransmission,Network Security,Packet Injection with Fake Acknowledgment
+2765,Fake ACK to Prevent Retransmission,Network Security,Packet Injection with Fake Acknowledgment
+2766,Silent MITM Proxy,Network Security,Passive MITM via ARP Replies
+2767,Proxying for Default Gateway,Network Security,MITM by Spoofing Gateway IP
+2768,DNS Redirection via MITM,Network Security,Redirect DNS requests by spoofing responses
+2769,Firewall Bypass via Proxy,Network Security,Pivoting via Proxy for Restricted IPs/VLANs
+2770,Proxy for Downed Hosts,Network Security,Host Emulation and Response Proxying
+2771,Proxy ARP Flooding,Network Security,CAM Table Overflow / Proxy ARP Response Flooding
+2772,Proxy for Print/IoT Servers,Network Security,ARP Spoofing & Proxying
+2773,ARP Probe Injection,Network Security,ARP Spoofing via Probe Response Injection
+2774,VPN Hijack via Proxy ARP,Network Security,Proxy ARP to Hijack VPN Client Traffic
+2775,Persistence via ARP Proxy Scripts,Network Security,ARP Spoofing Persistence
+2776,Fake DHCP Server Setup,Network Security,Rogue DHCP Server Deployment
+2777,Fast Response DHCP Offer,Network Security,DHCP Offer Race Condition
+2778,Malicious DNS Server Assignment,Network Security,DHCP-based DNS Spoofing
+2779,DNS Cache Poisoning via Rogue DNS,Network Security,DNS Cache Poisoning
+2780,Persistent Rogue DHCP,Network Security,DHCP Spoofing Persistence
+2781,Man-in-the-Middle via DNS Hijacking,Network Security,DNS Hijacking
+2782,DNS Tunneling via Rogue DNS,Network Security,Data Exfiltration via DNS
+2783,Denial of Service via Invalid DHCP Lease,Network Security,DHCP Misconfiguration DoS
+2784,Rogue DHCP Starvation,Network Security,DHCP Pool Exhaustion
+2785,DHCP Spoof + ARP Poisoning Combo,Network Security,Man-in-the-Middle via DHCP + ARP
+2786,Overlapping Fragments Attack,Network Security,IP Fragmentation Exploit
+2787,Tiny Fragment Attack,Network Security,Fragmentation Evasion
+2788,Teardrop Attack,Network Security,IP Fragmentation-based DoS
+2789,Fragmentation Evasion,Network Security,IDS/Firewall Evasion via Fragmentation
+2790,IP Spoofing with Crafted Packets,Network Security,Source IP Address Forgery
+2791,TCP/IP Stack Fingerprinting,Network Security,Remote OS and Stack Fingerprinting
+2792,ICMP Fragmented Ping,Network Security,Firewall & IDS Mapping via ICMP Fragmentation
+2793,Fragmented DNS or HTTP Injection,Network Security,Payload Injection via Fragmentation
+2794,TCP Flag Manipulation,Network Security,Abusing TCP Flags to Bypass Security or Cause Disruption
+2795,Packet Size Manipulation,Network Security,Traffic Evasion / Fingerprinting
+2796,DNS Tunneling for Data Exfiltration,Network Security,Covert Data Exfiltration via DNS
+2797,ICMP Tunneling for C2 Channels,Network Security,Command and Control via ICMP Tunnels
+2798,DNS Tunneling for Bypassing Firewalls,Network Security,Firewall Bypass via DNS Tunnels
+2799,ICMP Tunneling for Remote Shell,Network Security,Remote Command Execution via ICMP
+2800,DNS Over HTTPS (DoH) Abuse,Network Security,Encrypted DNS Tunneling
+2801,Multi-Level DNS Tunneling,Network Security,Layered DNS Tunneling
+2802,Fragmented ICMP Tunneling,Network Security,Evading IDS/IPS via Packet Fragmentation
+2803,DNS Tunneling to Bypass Content Filters,Network Security,Encoded DNS Queries to Circumvent Filtering
+2804,ICMP Tunneling with Encryption,Network Security,Encrypted ICMP Tunnel for Data Privacy
+2805,Combination Attacks,Network Security,Multi-Technique Stealth Attack
+2806,SSH Tunnel for C2 Communication,Network Security,Encrypted SSH Tunnel for Remote Control
+2807,VPN Usage for Exfiltration,Network Security,Data Exfiltration via VPN Provider
+2808,Split Tunneling Abuse,Network Security,Abuse of Split Tunneling in VPNs
+2809,SSH Dynamic Port Forwarding (SOCKS Proxy),Network Security,SSH Dynamic Forwarding for Proxy Traffic
+2810,VPN-over-SSH or SSH-over-VPN,Network Security,Nested Tunneling to Evade Detection
+2811,Encrypted Tunnel over Non-Standard Ports,Network Security,Use of Non-Standard Ports for Encrypted Tunnels
+2812,SSL/TLS VPNs with Weak Authentication,Network Security,Exploitation of Weak VPN Authentication
+2813,Split DNS Abuse in VPN,Network Security,DNS Manipulation via Split DNS
+2814,VPN Client Malware,Network Security,Malware Targeting VPN Clients
+2815,Encrypted Tunnels with Obfuscation,Network Security,Use of Obfuscated Encrypted Tunnels
+2816,Standard DNS Query Encoding,Network Security,DNS Tunneling via Encoded Queries
+2817,DNS TXT Record C2,Network Security,DNS Command/Control via TXT Records
+2818,DNS A Record Exfiltration,Network Security,Data Exfiltration via DNS A Records
+2819,DNS C2 with Multiple Domains,Network Security,Domain Generation Algorithm (DGA)-based C2
+2820,Encrypted DNS Tunneling,Network Security,Encrypted Command and Data over DNS
+2821,Fast Flux DNS for C2,Network Security,Fast Flux DNS for Rapidly Changing C2 IPs
+2822,DGA-Based Command and Control Communication,Network Security,Domain Generation Algorithm (DGA) C2 Evasion
+2823,Split DNS Traffic,Network Security,DNS C2 with Legitimate Query Mixing
+2824,DNS over HTTPS (DoH) for C2,Network Security,Encrypted DNS C2 via DoH
+2825,Recursive DNS C2 via Resolver Abuse,Network Security,DNS Recursive Resolver Abuse
+2826,Periodic HTTP/S Beaconing,Network Security,Command and Control (C2) Beaconing
+2827,Jittered Beaconing,Network Security,Command and Control (C2) Beaconing with Jitter
+2828,HTTPS Encryption for Beaconing,Network Security,Encrypted Command and Control (C2) Beaconing
+2829,Domain Generation Algorithms (DGAs),Network Security,Dynamic Domain Generation for C2
+2830,Fast-Flux DNS,Network Security,Rapid DNS Record Switching for C2
+2831,DNS Tunneling over HTTPS,Network Security,Data Exfiltration via DNS over HTTPS
+2832,Cobalt Strike with DNS Tunneling via Malleable C2,Network Security,Covert C2 Over DNS Using Malleable Profiles
+2833,WebSocket-Based Command-and-Control,Network Security,C2 via Persistent WebSocket Connections
+2834,Social Media or Web Service Abuse for C2,Network Security,HTTP/S-Based C2 via Social Media or Web-Based Services
+2835,Long-Haul Beaconing to Avoid Detection,Network Security,"Delayed, Infrequent C2 Polling"
+2836,In-Memory Only C2 Beacons,Network Security,Memory-Resident Malware with Non-Writing C2
+2837,Trojanized Startup Items,Network Security,Persistence via Startup Modification
+2838,Custom HTTP/S Protocols,Network Security,Custom Protocol Abuse over Encrypted Channels
+2839,Proxy and Redirector Chains,Network Security,Multi-hop C2 Redirection
+2840,Mimicking Legitimate Applications,Network Security,Application Masquerading
+2841,SSL/TLS Certificate Abuse,Network Security,Use of Stolen or Forged SSL Certs to Masquerade C2 Traffic
+2842,Randomized URI Patterns,Network Security,Evasion via Changing URIs in HTTP/S Requests
+2843,Data Exfiltration via HTTP/S,Network Security,Exfil of Sensitive Data in HTTP POST Requests
+2844,Botnet Coordination,Network Security,Distributed C2 via Peer-to-Peer or API Synchronization
+2845,Code Injection via HTTP/S,Network Security,Script or Binary Injection via HTTP/S C2 Response
+2846,Command Queue Polling,Network Security,Polling-Based C2 for Async Command Retrieval
+2847,SSL Inspection Evasion,Network Security,TLS/SSL Inspection Bypass via Cert Pinning or Obfuscation
+2848,HTTP/S over Non-Standard Ports,Network Security,Port Obfuscation to Evade Protocol Detection
+2849,Steganography in HTTP/S Traffic,Network Security,Data Hidden in Media Transferred via Encrypted HTTP/S
+2850,Peer-to-Peer (P2P) C2 over HTTP/S,Network Security,Decentralized C2 via Mutual HTTP/S Communication
+2851,Malware Updates via HTTP/S,Network Security,Delivery of Updates to Malware via HTTPS
+2852,IP Header Field Abuse,Network Security,Data Encoding in IP Header Fields
+2853,TCP/UDP Port Encoding,Network Security,Data Encoded in Source/Destination Port Fields
+2854,TTL (Time To Live) Encoding,Network Security,Covert Signaling via IP TTL Field
+2855,IP Packet Fragment Offset,Network Security,Fragment Offset Field Manipulation for Data Encoding
+2856,TCP Sequence Number Encoding,Network Security,Covert Data in TCP Sequence Numbers
+2857,TCP Window Size Field,Network Security,Encoding in TCP Window Size Field
+2858,TCP Flags Bit Encoding,Network Security,Covert Binary Channel via TCP Flags Combinations
+2859,ICMP Identifier & Sequence Abuse,Network Security,Data Encoding in ICMP Echo Identifiers/Sequence
+2860,DNS Query IDs or TTL Fields,Network Security,Metadata-Only DNS Covert Channel
+2861,Packet Inter-Arrival Timing,Network Security,Timing-Based Covert Channel
+2862,Packet Size Modulation,Network Security,Covert Encoding via Packet Sizes
+2863,ARP Fields Encoding,Network Security,Covert Channel Using ARP Hardware/Protocol Fields
+2864,HTTP Header Manipulation,Network Security,Custom Data in HTTP Headers
+2865,TLS Handshake Metadata,Network Security,"Signal via TLS SNI, Padding, and Session ID"
+2866,Covert Channels in VPN Metadata,Network Security,Exploit IP Headers Outside VPN Tunnel
+2867,MAC Address Field Encoding,Network Security,Covert Data in Ethernet MAC Addresses
+2868,Flow Label in IPv6,Network Security,Covert Channel via IPv6 Flow Label
+2869,SSH Brute Force on Port 22,Network Security,Credential Stuffing & Brute Force
+2870,RDP Exploit on Port 3389,Network Security,BlueKeep or Credential Brute Force
+2871,Exposed Admin Panels,Network Security,"Credential Abuse, RCE, Priv Esc"
+2872,"Exposed Databases (MongoDB, MySQL)",Network Security,Unauthorized Database Access
+2873,ElasticSearch/OpenSearch Exposure,Network Security,Unauthorized Index Access
+2874,Exposed Internal APIs,Network Security,Abuse of Unauthenticated Backend APIs
+2875,Firewall Allows All Outbound Traffic,Network Security,Unrestricted Exfiltration
+2876,Exposed CI/CD Services,Network Security,CI/CD Pipeline Abuse
+2877,Unrestricted SNMP Access,Network Security,Network Reconnaissance via SNMP
+2878,Open Ports to IoT Devices,Network Security,IoT Exploitation & Remote Takeover
+2879,Unrestricted VPN Ports (1194/500/4500),Network Security,VPN Abuse for Covert Access
+2880,Prefix Hijacking,Network Security,BGP Prefix Hijack
+2881,Sub-Prefix Hijacking (More Specific Prefix),Network Security,More-Specific Prefix Attack (Super Hijack)
+2882,Man-in-the-Middle via Route Interception,Network Security,Interception + Forwarding (Stealth MITM)
+2883,Traffic Blackholing,Network Security,Intentional Null Routing via Hijack
+2884,Prefix Squatting,Network Security,Use of Unallocated/Unrouted IP Prefixes
+2885,BGP Route Flap Attack,Network Security,BGP Instability via Route Flapping
+2886,BGP Leak Attack,Network Security,Accidental Propagation of Internal Routes
+2887,Forged BGP UPDATE Injection,Network Security,BGP Spoofed Message Injection
+2888,Fake Origin ASN,Network Security,Origin Spoofing in BGP
+2889,Targeted Country/Region Hijack,Network Security,Geo-Targeted Prefix Hijacking
+2890,Hijacking CDN IP Space,Network Security,CDN Impersonation via Prefix Hijack
+2891,TLS Downgrade via Rerouting,Network Security,Traffic Rerouting to Enforce Weak TLS
+2892,DNS Hijacking via Prefix Theft,Network Security,DNS Redirection through BGP Prefix Hijack
+2893,Bitcoin or Crypto Transaction Hijacking,Network Security,BGP-based Interception of Blockchain Traffic
+2894,Email Interception via MX Hijack,Network Security,BGP Hijack Targeting Mail Server IPs
+2895,Attack via Bogon Prefixes,Network Security,Malicious Use of Unrouted/Bogon IP Prefixes
+2896,ICMP/TCP Reset Injection During Hijack,Network Security,Session Termination via Packet Injection
+2897,Stateless Session IP Hijack,Network Security,IP-Based Session Spoofing
+2898,TCP Session Hijack (Predictable Sequence Numbers),Network Security,Sequence Number Prediction and Injection
+2899,UDP Session Spoofing (No Handshake),Network Security,Blind Spoofing of Stateless UDP Protocols
+2900,ARP Spoof + IP Spoof,Network Security,Layer 2 MITM + IP Impersonation
+2901,DNS Spoof + IP Spoof,Network Security,DNS Cache Poisoning + Response Spoof
+2902,Weak Firewall/ACL Abuse via IP Spoof,Network Security,Trusted IP Spoofing
+2903,Man-in-the-Middle via IP Spoof (Same Subnet),Network Security,On-path Spoofed Identity in Flat Network
+2904,Telnet/FTP Session Hijacking,Network Security,Plaintext Protocol Command Injection
+2905,NAT Table Confusion Attack,Network Security,NAT Spoofing to Confuse Flow Mapping
+2906,Bypassing IP Rate-Limits,Network Security,IP Rotation / Spoofing to Evade Controls
+2907,Spoofed Source IP in API Calls,Network Security,Faking Source IP to Bypass API Auth or Access Checks
+2908,VPN Session Hijack via IP Cloning,Network Security,Session Theft via Same IP + Weak Auth
+2909,UDP Reflection Attack,Network Security,Reflection-Based DDoS via Spoofed UDP Requests
+2910,DNS Amplification,Network Security,Amplification-Based DDoS Using DNS “ANY” Queries
+2911,NTP Amplification,Network Security,NTP-Based Reflection DDoS
+2912,SSDP Reflection,Network Security,Reflection DDoS via UPnP Discovery
+2913,SNMP Reflection,Network Security,Reflection DDoS via SNMP Devices
+2914,TFTP Reflection,Network Security,Abuse of Trivial File Transfer Protocol
+2915,Memcached Amplification,Network Security,Extreme Amplification DDoS via UDP-based Memcached
+2916,CLDAP Reflection,Network Security,Reflection Amplification DDoS via Connectionless LDAP
+2917,Chargen/QOTD Reflection,Network Security,Legacy Protocol Reflection DDoS
+2918,RIPv1 Reflection,Network Security,Route Table Reflection DDoS via RIPv1
+2919,WS-Discovery Reflection,Network Security,UPnP Device Discovery Reflection via Port 3702
+2920,NetBIOS Reflection,Network Security,Reflection DDoS via NetBIOS Name Service (NBNS)
+2921,DCE-RPC Reflection,Network Security,DDoS via Windows DCE-RPC Services
+2922,Steam A2S_INFO Reflection,Network Security,Reflection via Source Engine Game Query Abuse
+2923,Custom Protocol Reflection,Network Security,Reflection using Non-Standard or Proprietary Protocols
+2924,Fake Gateway Assignment,Network Security,ARP Spoofing for Default Gateway Hijack
+2925,Rogue DNS Server Injection,Network Security,DNS Spoofing via DHCP Injection
+2926,Forced Proxy Configuration,Network Security,DHCP Proxy Injection (PAC/WPAD)
+2927,Network Scanning/Profiling,Network Security,Host Enumeration and OS Fingerprinting
+2928,Data Interception & Sniffing,Network Security,Passive Eavesdropping on Unencrypted Traffic
+2929,Credential Harvesting,Network Security,MITM Credential Capture via ARP/DNS Spoofing
+2930,DNS Rebinding Attack,Network security,Bypass Same-Origin Policy to Access Internal Hosts
+2931,Redirect to Exploit Server,Network security,HTTP Redirect to Malicious Payload Server
+2932,SSL Downgrade or Stripping,Network Security,HTTPS Downgrade via MITM
+2933,Bypass Captive Portals,Network Security,Fake Captive Portal Resolution
+2934,MITM for VoIP / SIP,Network Security,Intercept & Manipulate VoIP Signaling/Audio
+2935,MITM for IoT Devices,Network Security,Hijack IoT Communication via Local Network
+2936,MITM via Fake Default Gateway,Network Security,Default Route Hijack
+2937,DNS Poisoning via Fake DNS Server,Network Security,DNS Response Manipulation
+2938,WPAD Proxy Hijack,Network Security,Proxy Auto-Config Exploitation
+2939,Traffic Redirection to Exploit Server,Network Security,Redirect Victim to Remote Exploit Payload Server
+2940,Access Control Bypass via IP Spoof,Network Security,IP-based Privilege Escalation
+2941,Subnet Reassignment Attack,Network Security,Netmask/Segment Manipulation
+2942,IP Conflict / DoS via DHCP,Network Security,Disruption via Conflicting IP Assignments
+2943,Split Routing Attack,Network Security,Route Mismatch Exploitation
+2944,Rogue DHCP on Wireless Access Point,Network Security,Wi-Fi Fake AP + Credential Harvesting
+2945,VoIP / SIP Interception,Network Security,SIP Proxy Manipulation + MITM
+2946,IoT Hijacking via DHCP,Network Security,IoT Control Takeover via Rogue Gateway/DNS
+2947,Captive Portal Bypass,Network Security,Internet Access Circumvention
+2948,Lateral Movement & Scanning via Rogue IP/Gateway,Network Security,Unauthorized Internal Reconnaissance
+2949,Data Exfiltration via Proxy/Gateway Hijack,Network Security,Stealth Data Exfiltration through MITM
+2950,Mass DHCP Discover/Request Flood,Network Security,DHCP Starvation via MAC Spoofing
+2951,DHCP Exhaustion + Rogue DHCP Combo,Network Security,Starvation + Fake IP Assignments
+2952,Captive Portal Lockout via Rogue DHCP,Network Security,Denial + Bypass of Guest Captive Portal
+2953,Cloud-Native DHCP Abuse,Network Security,Cloud Lease Abuse via Public APIs
+2954,Wi-Fi DHCP Flood from Mobile Botnets,Network Security,Distributed DHCP Starvation from Mobile Devices
+2955,Switch Port Exhaustion via Starvation,Network Security,Layer 2 Resource Depletion
+2956,Internal Red Team Recon,Network Security,Passive + Active Network Intelligence Gathering
+2957,Reclaim Deleted Heroku App,Network Security,Subdomain Takeover via Heroku Reuse
+2958,S3 Bucket Reclaim,Network Security,AWS Subdomain Takeover via Deleted Bucket
+2959,GitHub Pages Takeover,Network Security,GitHub CNAME Misuse via Repo Deletion
+2960,Azure Blob / Web App Takeover,Network Security,Azure-based Subdomain Takeover
+2961,Switch Table Exhaustion (MAC Flooding),Network Security,Layer 2 DoS via MAC Table Overload
+2962,ARP Request Flood,Network Security,ARP-Based Host Exhaustion
+2963,Gratuitous ARP Flood,Network Security,ARP Cache Poisoning + Broadcast Abuse
+2964,Repeated Conflict Injection,Network Security,ARP Conflict DoS
+2965,VoIP / IoT Disruption,Network Security,Layer 2 Device Flooding
+2966,Interrupt Stateful Firewalls or NATs,Network Security,Disrupt Stateful Tracking
+2967,Prep for MITM via ARP Poisoning,Network Security,Layer 2 Flood + Spoof (Hybrid MITM Setup)
+2968,DoS + VLAN Hopping (if misconfigured),Network Security,Broadcast DoS and VLAN Escape
+2969,Hijack Web Login Session,Network Security,Cookie Replay / Session Hijacking
+2970,Intercept Auth Tokens (JWT/OAuth),Network Security,Token Interception via API/JS Injection
+2971,Hijack Intranet or HR Portal Session,Network Security,Internal Session Theft
+2972,"Access Webmail (e.g., Outlook, Gmail)",Network Security,Session Hijack via Cookies or Token Capture
+2973,Hijack Banking Sessions (over HTTP),Network Security,Session Hijacking via Insecure Transport
+2974,Modify Active Web Pages,Network Security,MITM-Based Script Injection
+2975,Capture POST Data (Passwords),Network Security,Credential Interception in Transit
+2976,Fake Logout or Redirect to Capture Credentials,Network Security,Social Engineering + Session Manipulation
+2977,Brute Force Attack,Network Security,Password Guessing via Exhaustive Input
+2978,Dictionary Attack,Network Security,Common Password Exploitation
+2979,Credential Stuffing,Network Security,Use of Breached Credentials
+2980,Username Enumeration,Network Security,User Existence Disclosure
+2981,Parallel Multi-IP Attack,Network Security,Distributed Brute Force
+2982,Tor or Proxy-Based Brute Force,Network Security,Anonymized Brute Force via Tor
+2983,Exploit Weak Default Passwords,Network Security,Default Credentials Exploitation
+2984,Attacks on Misconfigured SSH Ports,Network Security,SSH on Non-Standard Ports
+2985,Password Spraying,Network Security,Low-and-Slow Password Brute Force
+2986,AI-Powered Smart Guessing,Network Security,AI-Based Password Prediction
+2987,Basic ICMP Sweep,Network Security,Network Host Discovery via ICMP Echo
+2988,Stealth Ping Sweep,Network Security,Slow and Stealthy Network Discovery
+2989,Fragmented ICMP Packets,Network Security,Filter Evasion using Packet Fragmentation
+2990,Spoofed Ping Sweep,Network Security,Ping Sweep with Fake Source IP
+2991,Firewall Rule Testing,Network Security,Identify Open Ports and Allowed Protocols
+2992,Multiple Protocol Sweep,Network Security,Cross-Protocol Enumeration
+2993,Cloud/DMZ Exposure Mapping,Network Security,Identify Exposed Public Services
+7408,Fileless Macro with DCOM Obfuscation,Malware & Threat,Living Off the Land
+11907,Typosquatting PyPI Package for Cryptojacking,Supply Chain Attacks,Malicious Package Injection
+12214,Timeline Detection of LOLBins Abuse,DFIR,Living Off The Land
+12645,Argument-Based Fuzzing Using LibFuzzer,Zero-Day Research / Fuzzing → Fuzzer Configuration,Argument-based fuzzing
+12650,Network Fuzzing a TCP Daemon using AFL++,Zero-Day Research / Fuzzing → Fuzzer Configuration,Network fuzzing
+12666,libFuzzer Argument-Based Fuzzing for Image Tool,Zero-Day Research / Fuzzing → Fuzzer Configuration,Argument-Based Fuzzing
+12695,libFuzzer Argument Fuzzing on Audio CLI Tool,Zero-Day Research / Fuzzing,Argument-Based Fuzzing
+12696,AFL++ Fuzzing of Network Daemon with Socket Replay,Zero-Day Research / Fuzzing,Network Fuzzing

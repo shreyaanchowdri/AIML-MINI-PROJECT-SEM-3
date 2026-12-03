@@ -1,0 +1,81 @@
+{
+    "primary_unique_techniques": 773,
+    "secondary_unique_techniques": 7,
+    "shared_techniques": [
+        {
+            "Technique_ID": "T1021",
+            "Primary_Record_Count": 31,
+            "Secondary_Event_Count": 1454,
+            "Official_Name": "Remote Services",
+            "Official_Domains": "Enterprise",
+            "Revoked": "False",
+            "Deprecated": "False",
+            "Official_Status": "ACTIVE"
+        },
+        {
+            "Technique_ID": "T1190",
+            "Primary_Record_Count": 194,
+            "Secondary_Event_Count": 1443,
+            "Official_Name": "Exploit Public-Facing Application",
+            "Official_Domains": "Enterprise",
+            "Revoked": "False",
+            "Deprecated": "False",
+            "Official_Status": "ACTIVE"
+        },
+        {
+            "Technique_ID": "T1059",
+            "Primary_Record_Count": 239,
+            "Secondary_Event_Count": 1435,
+            "Official_Name": "Command and Scripting Interpreter",
+            "Official_Domains": "Enterprise",
+            "Revoked": "False",
+            "Deprecated": "False",
+            "Official_Status": "ACTIVE"
+        },
+        {
+            "Technique_ID": "T1486",
+            "Primary_Record_Count": 51,
+            "Secondary_Event_Count": 1429,
+            "Official_Name": "Data Encrypted for Impact",
+            "Official_Domains": "Enterprise",
+            "Revoked": "False",
+            "Deprecated": "False",
+            "Official_Status": "ACTIVE"
+        },
+        {
+            "Technique_ID": "T1566",
+            "Primary_Record_Count": 69,
+            "Secondary_Event_Count": 1421,
+            "Official_Name": "Phishing",
+            "Official_Domains": "Enterprise",
+            "Revoked": "False",
+            "Deprecated": "False",
+            "Official_Status": "ACTIVE"
+        },
+        {
+            "Technique_ID": "T1071",
+            "Primary_Record_Count": 73,
+            "Secondary_Event_Count": 1417,
+            "Official_Name": "Application Layer Protocol",
+            "Official_Domains": "Enterprise",
+            "Revoked": "False",
+            "Deprecated": "False",
+            "Official_Status": "ACTIVE"
+        },
+        {
+            "Technique_ID": "T1133",
+            "Primary_Record_Count": 25,
+            "Secondary_Event_Count": 1401,
+            "Official_Name": "External Remote Services",
+            "Official_Domains": "Enterprise",
+            "Revoked": "False",
+            "Deprecated": "False",
+            "Official_Status": "ACTIVE"
+        }
+    ],
+    "primary_only_techniques": 766,
+    "secondary_only_techniques": 0,
+    "shared_technique_status": {
+        "ACTIVE": 7
+    }
+}

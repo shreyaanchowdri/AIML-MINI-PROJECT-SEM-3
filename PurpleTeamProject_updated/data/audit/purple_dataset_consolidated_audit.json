@@ -1,0 +1,845 @@
+{
+    "report_title": "Purple Dataset Consolidated Audit",
+    "generated_utc": "2026-11-07T17:27:53.800981+00:00",
+    "dataset": "purple_team_dataset.csv",
+    "raw_dataset_sha256": "d38cc05bad728a4973bc407a99d34d733ffdaa9dad63d80add49b862554c3fa6",
+    "raw_dataset_unchanged": true,
+    "total_records": 50000,
+    "section_count": 5,
+    "sections": {
+        "events": {
+            "columns": [
+                "event_id",
+                "timestamp",
+                "attack_technique",
+                "attack_category",
+                "target_system",
+                "success_status"
+            ],
+            "data_rows": 10000,
+            "output_file": "data/processed/purple_events.csv",
+            "first_source_line": 2,
+            "last_source_line": 10001
+        },
+        "responses": {
+            "columns": [
+                "response_id",
+                "event_id",
+                "detection_time",
+                "response_time",
+                "detection_method",
+                "response_action",
+                "effectiveness"
+            ],
+            "data_rows": 10000,
+            "output_file": "data/processed/purple_responses.csv",
+            "first_source_line": 10003,
+            "last_source_line": 20002
+        },
+        "logs": {
+            "columns": [
+                "log_id",
+                "event_id",
+                "timestamp",
+                "log_source",
+                "log_type",
+                "log_message"
+            ],
+            "data_rows": 10000,
+            "output_file": "data/processed/purple_logs.csv",
+            "first_source_line": 20004,
+            "last_source_line": 30003
+        },
+        "network_traffic": {
+            "columns": [
+                "traffic_id",
+                "event_id",
+                "timestamp",
+                "source_ip",
+                "destination_ip",
+                "protocol",
+                "port",
+                "payload_size"
+            ],
+            "data_rows": 10000,
+            "output_file": "data/processed/purple_network_traffic.csv",
+            "first_source_line": 30005,
+            "last_source_line": 40004
+        },
+        "response_metrics": {
+            "columns": [
+                "metric_id",
+                "event_id",
+                "detection_time_seconds",
+                "response_time_seconds",
+                "false_positive_rate",
+                "missed_detection_rate"
+            ],
+            "data_rows": 10000,
+            "output_file": "data/processed/purple_response_metrics.csv",
+            "first_source_line": 40006,
+            "last_source_line": 50005
+        }
+    },
+    "structural_validation": "PASSED",
+    "quality_audit": {
+        "tables": {
+            "events": {
+                "rows": 10000,
+                "columns": 6,
+                "primary_key": "event_id",
+                "duplicate_primary_keys": 0,
+                "missing_values": {
+                    "event_id": 0,
+                    "timestamp": 0,
+                    "attack_technique": 0,
+                    "attack_category": 0,
+                    "target_system": 0,
+                    "success_status": 0,
+                    "_source_line": 0
+                },
+                "blank_values": {
+                    "event_id": 0,
+                    "timestamp": 0,
+                    "attack_technique": 0,
+                    "attack_category": 0,
+                    "target_system": 0,
+                    "success_status": 0
+                },
+                "timestamps": {
+                    "timestamp": {
+                        "invalid_count": 0,
+                        "min": "2023-01-01 01:39:35",
+                        "max": "2023-12-31 23:58:43"
+                    }
+                },
+                "numeric_columns": {},
+                "unique_identifier_count": 10000
+            },
+            "responses": {
+                "rows": 10000,
+                "columns": 7,
+                "primary_key": "response_id",
+                "duplicate_primary_keys": 0,
+                "missing_values": {
+                    "response_id": 0,
+                    "event_id": 0,
+                    "detection_time": 0,
+                    "response_time": 0,
+                    "detection_method": 0,
+                    "response_action": 0,
+                    "effectiveness": 0,
+                    "_source_line": 0
+                },
+                "blank_values": {
+                    "response_id": 0,
+                    "event_id": 0,
+                    "detection_time": 0,
+                    "response_time": 0,
+                    "detection_method": 0,
+                    "response_action": 0,
+                    "effectiveness": 0
+                },
+                "timestamps": {
+                    "detection_time": {
+                        "invalid_count": 0,
+                        "min": "2023-01-01 01:43:30",
+                        "max": "2024-01-01 00:03:30"
+                    },
+                    "response_time": {
+                        "invalid_count": 0,
+                        "min": "2023-01-01 01:45:34",
+                        "max": "2024-01-01 00:06:37"
+                    }
+                },
+                "numeric_columns": {
+                    "effectiveness": {
+                        "invalid_count": 0,
+                        "min": 1.0,
+                        "max": 10.0
+                    }
+                },
+                "unique_identifier_count": 10000
+            },
+            "logs": {
+                "rows": 10000,
+                "columns": 6,
+                "primary_key": "log_id",
+                "duplicate_primary_keys": 0,
+                "missing_values": {
+                    "log_id": 0,
+                    "event_id": 0,
+                    "timestamp": 0,
+                    "log_source": 0,
+                    "log_type": 0,
+                    "log_message": 0,
+                    "_source_line": 0
+                },
+                "blank_values": {
+                    "log_id": 0,
+                    "event_id": 0,
+                    "timestamp": 0,
+                    "log_source": 0,
+                    "log_type": 0,
+                    "log_message": 0
+                },
+                "timestamps": {
+                    "timestamp": {
+                        "invalid_count": 0,
+                        "min": "2023-01-01 01:39:35",
+                        "max": "2023-12-31 23:58:43"
+                    }
+                },
+                "numeric_columns": {},
+                "unique_identifier_count": 10000
+            },
+            "network_traffic": {
+                "rows": 10000,
+                "columns": 8,
+                "primary_key": "traffic_id",
+                "duplicate_primary_keys": 0,
+                "missing_values": {
+                    "traffic_id": 0,
+                    "event_id": 0,
+                    "timestamp": 0,
+                    "source_ip": 0,
+                    "destination_ip": 0,
+                    "protocol": 0,
+                    "port": 0,
+                    "payload_size": 0,
+                    "_source_line": 0
+                },
+                "blank_values": {
+                    "traffic_id": 0,
+                    "event_id": 0,
+                    "timestamp": 0,
+                    "source_ip": 0,
+                    "destination_ip": 0,
+                    "protocol": 0,
+                    "port": 0,
+                    "payload_size": 0
+                },
+                "timestamps": {
+                    "timestamp": {
+                        "invalid_count": 0,
+                        "min": "2023-01-01 01:39:35",
+                        "max": "2023-12-31 23:58:43"
+                    }
+                },
+                "numeric_columns": {
+                    "port": {
+                        "invalid_count": 0,
+                        "min": 21.0,
+                        "max": 3389.0
+                    },
+                    "payload_size": {
+                        "invalid_count": 0,
+                        "min": 101.0,
+                        "max": 5000.0
+                    }
+                },
+                "unique_identifier_count": 10000
+            },
+            "response_metrics": {
+                "rows": 10000,
+                "columns": 6,
+                "primary_key": "metric_id",
+                "duplicate_primary_keys": 0,
+                "missing_values": {
+                    "metric_id": 0,
+                    "event_id": 0,
+                    "detection_time_seconds": 0,
+                    "response_time_seconds": 0,
+                    "false_positive_rate": 0,
+                    "missed_detection_rate": 0,
+                    "_source_line": 0
+                },
+                "blank_values": {
+                    "metric_id": 0,
+                    "event_id": 0,
+                    "detection_time_seconds": 0,
+                    "response_time_seconds": 0,
+                    "false_positive_rate": 0,
+                    "missed_detection_rate": 0
+                },
+                "timestamps": {},
+                "numeric_columns": {
+                    "detection_time_seconds": {
+                        "invalid_count": 0,
+                        "min": 30.0,
+                        "max": 300.0
+                    },
+                    "response_time_seconds": {
+                        "invalid_count": 0,
+                        "min": 10.0,
+                        "max": 200.0
+                    },
+                    "false_positive_rate": {
+                        "invalid_count": 0,
+                        "min": 0.0,
+                        "max": 0.1
+                    },
+                    "missed_detection_rate": {
+                        "invalid_count": 0,
+                        "min": 0.0,
+                        "max": 0.05
+                    }
+                },
+                "unique_identifier_count": 10000
+            }
+        },
+        "relationships": {
+            "responses_to_events": {
+                "records": 10000,
+                "unique_event_ids": 10000,
+                "orphan_event_ids": 0,
+                "missing_event_ids": 0,
+                "orphan_examples": []
+            },
+            "logs_to_events": {
+                "records": 10000,
+                "unique_event_ids": 10000,
+                "orphan_event_ids": 0,
+                "missing_event_ids": 0,
+                "orphan_examples": []
+            },
+            "network_traffic_to_events": {
+                "records": 10000,
+                "unique_event_ids": 10000,
+                "orphan_event_ids": 0,
+                "missing_event_ids": 0,
+                "orphan_examples": []
+            },
+            "response_metrics_to_events": {
+                "records": 10000,
+                "unique_event_ids": 10000,
+                "orphan_event_ids": 0,
+                "missing_event_ids": 0,
+                "orphan_examples": []
+            }
+        },
+        "overall": {
+            "total_records": 50000,
+            "table_count": 5,
+            "event_records": 10000
+        }
+    },
+    "temporal_consistency": {
+        "joined_records": 10000,
+        "checks": {
+            "event_before_detection": 10000,
+            "detection_before_response": 10000,
+            "event_log_timestamp_equal": 10000,
+            "event_network_timestamp_equal": 10000,
+            "detection_metric_exact_match": 10000,
+            "response_metric_exact_match": 10000,
+            "response_id_equals_event_id": 10000,
+            "log_id_equals_event_id": 10000,
+            "traffic_id_equals_event_id": 10000,
+            "metric_id_equals_event_id": 10000
+        },
+        "calculated_detection_seconds": {
+            "min": 30.0,
+            "max": 300.0,
+            "mean": 165.967
+        },
+        "calculated_response_seconds": {
+            "min": 10.0,
+            "max": 200.0,
+            "mean": 105.4133
+        },
+        "detection_metric_difference": {
+            "min": 0.0,
+            "max": 0.0,
+            "mean_absolute": 0.0
+        },
+        "response_metric_difference": {
+            "min": 0.0,
+            "max": 0.0,
+            "mean_absolute": 0.0
+        }
+    },
+    "realism_and_patterns": {
+        "events": {
+            "attack_technique": {
+                "unique_values": 7,
+                "top_values": {
+                    "T1021": 1454,
+                    "T1190": 1443,
+                    "T1059": 1435,
+                    "T1486": 1429,
+                    "T1566": 1421,
+                    "T1071": 1417,
+                    "T1133": 1401
+                }
+            },
+            "attack_category": {
+                "unique_values": 7,
+                "top_values": {
+                    "Lateral Movement": 1454,
+                    "Initial Access": 1443,
+                    "Execution": 1435,
+                    "Impact": 1429,
+                    "Phishing": 1421,
+                    "Command and Control": 1417,
+                    "Persistence": 1401
+                }
+            },
+            "target_system": {
+                "unique_values": 5,
+                "top_values": {
+                    "Web Server": 2056,
+                    "Cloud Infrastructure": 2042,
+                    "Workstation": 1976,
+                    "Active Directory": 1971,
+                    "Database Server": 1955
+                }
+            },
+            "success_status": {
+                "unique_values": 2,
+                "top_values": {
+                    "False": 5024,
+                    "True": 4976
+                }
+            }
+        },
+        "responses": {
+            "detection_method": {
+                "unique_values": 5,
+                "top_values": {
+                    "Firewall": 2065,
+                    "SIEM": 2061,
+                    "Endpoint Protection": 1978,
+                    "Behavioral Analysis": 1954,
+                    "IDS": 1942
+                }
+            },
+            "response_action": {
+                "unique_values": 5,
+                "top_values": {
+                    "Blocked IP": 2052,
+                    "Increased Monitoring": 2035,
+                    "Reset Credentials": 2013,
+                    "Patched Vulnerability": 1990,
+                    "Isolated System": 1910
+                }
+            },
+            "effectiveness": {
+                "unique_values": 10,
+                "top_values": {
+                    "5": 1027,
+                    "6": 1018,
+                    "8": 1014,
+                    "9": 1013,
+                    "2": 1011,
+                    "1": 1006,
+                    "10": 1004,
+                    "7": 993,
+                    "4": 963,
+                    "3": 951
+                }
+            }
+        },
+        "logs": {
+            "log_source": {
+                "unique_values": 5,
+                "top_values": {
+                    "Cloud Security": 2038,
+                    "Windows Event": 2005,
+                    "Network IDS": 2002,
+                    "Application Logs": 1993,
+                    "Syslog": 1962
+                }
+            },
+            "log_type": {
+                "unique_values": 3,
+                "top_values": {
+                    "System": 3391,
+                    "Security": 3344,
+                    "Application": 3265
+                }
+            }
+        },
+        "network_traffic": {
+            "protocol": {
+                "unique_values": 6,
+                "top_values": {
+                    "TCP": 1688,
+                    "UDP": 1682,
+                    "HTTPS": 1671,
+                    "FTP": 1660,
+                    "HTTP": 1654,
+                    "SSH": 1645
+                }
+            },
+            "port": {
+                "unique_values": 6,
+                "top_values": {
+                    "3306": 1705,
+                    "80": 1682,
+                    "22": 1669,
+                    "3389": 1668,
+                    "443": 1665,
+                    "21": 1611
+                }
+            }
+        },
+        "identifier_patterns": {
+            "events": {
+                "unique_count": 10000,
+                "minimum": 1,
+                "maximum": 10000,
+                "strictly_sequential": true
+            },
+            "responses": {
+                "unique_count": 10000,
+                "minimum": 1,
+                "maximum": 10000,
+                "strictly_sequential": true
+            },
+            "logs": {
+                "unique_count": 10000,
+                "minimum": 1,
+                "maximum": 10000,
+                "strictly_sequential": true
+            },
+            "network_traffic": {
+                "unique_count": 10000,
+                "minimum": 1,
+                "maximum": 10000,
+                "strictly_sequential": true
+            },
+            "response_metrics": {
+                "unique_count": 10000,
+                "minimum": 1,
+                "maximum": 10000,
+                "strictly_sequential": true
+            }
+        },
+        "log_message_patterns": {
+            "total_messages": 10000,
+            "unique_original_messages": 35,
+            "unique_normalized_templates": 1,
+            "most_common_templates": {
+                "Potential threat detected on <TARGET> using <TECHNIQUE>": 10000
+            }
+        },
+        "network_diversity": {
+            "unique_source_ips": 9308,
+            "unique_destination_ips": 9300,
+            "unique_source_destination_pairs": 10000,
+            "unique_protocols": 6,
+            "unique_ports": 6
+        },
+        "repeated_values": {
+            "event_timestamps": 9997,
+            "response_detection_times": 10000,
+            "response_action_combinations": 25,
+            "metric_combinations": 9974
+        }
+    },
+    "field_relationships": {
+        "technique_category": {
+            "unique_techniques": 7,
+            "unique_categories": 7,
+            "techniques_with_multiple_categories": 0,
+            "categories_with_multiple_techniques": 0,
+            "cross_tabulation": {
+                "Command and Control": {
+                    "T1021": 0,
+                    "T1059": 0,
+                    "T1071": 1417,
+                    "T1133": 0,
+                    "T1190": 0,
+                    "T1486": 0,
+                    "T1566": 0
+                },
+                "Execution": {
+                    "T1021": 0,
+                    "T1059": 1435,
+                    "T1071": 0,
+                    "T1133": 0,
+                    "T1190": 0,
+                    "T1486": 0,
+                    "T1566": 0
+                },
+                "Impact": {
+                    "T1021": 0,
+                    "T1059": 0,
+                    "T1071": 0,
+                    "T1133": 0,
+                    "T1190": 0,
+                    "T1486": 1429,
+                    "T1566": 0
+                },
+                "Initial Access": {
+                    "T1021": 0,
+                    "T1059": 0,
+                    "T1071": 0,
+                    "T1133": 0,
+                    "T1190": 1443,
+                    "T1486": 0,
+                    "T1566": 0
+                },
+                "Lateral Movement": {
+                    "T1021": 1454,
+                    "T1059": 0,
+                    "T1071": 0,
+                    "T1133": 0,
+                    "T1190": 0,
+                    "T1486": 0,
+                    "T1566": 0
+                },
+                "Persistence": {
+                    "T1021": 0,
+                    "T1059": 0,
+                    "T1071": 0,
+                    "T1133": 1401,
+                    "T1190": 0,
+                    "T1486": 0,
+                    "T1566": 0
+                },
+                "Phishing": {
+                    "T1021": 0,
+                    "T1059": 0,
+                    "T1071": 0,
+                    "T1133": 0,
+                    "T1190": 0,
+                    "T1486": 0,
+                    "T1566": 1421
+                }
+            }
+        },
+        "success_vs_detection_method": {
+            "Behavioral Analysis": {
+                "False": 0.1943,
+                "True": 0.1965
+            },
+            "Endpoint Protection": {
+                "False": 0.1975,
+                "True": 0.1982
+            },
+            "Firewall": {
+                "False": 0.2048,
+                "True": 0.2082
+            },
+            "IDS": {
+                "False": 0.1935,
+                "True": 0.1949
+            },
+            "SIEM": {
+                "False": 0.21,
+                "True": 0.2022
+            }
+        },
+        "success_vs_response_action": {
+            "Blocked IP": {
+                "False": 0.204,
+                "True": 0.2064
+            },
+            "Increased Monitoring": {
+                "False": 0.2068,
+                "True": 0.2002
+            },
+            "Isolated System": {
+                "False": 0.1939,
+                "True": 0.1881
+            },
+            "Patched Vulnerability": {
+                "False": 0.1951,
+                "True": 0.203
+            },
+            "Reset Credentials": {
+                "False": 0.2002,
+                "True": 0.2024
+            }
+        },
+        "effectiveness_by_success": {
+            "count": {
+                "False": 5024,
+                "True": 4976
+            },
+            "mean": {
+                "False": 5.478,
+                "True": 5.562
+            },
+            "median": {
+                "False": 5.0,
+                "True": 6.0
+            },
+            "min": {
+                "False": 1,
+                "True": 1
+            },
+            "max": {
+                "False": 10,
+                "True": 10
+            }
+        },
+        "source_ip_classification": {
+            "counts": {
+                "PRIVATE": 10000
+            },
+            "unique_addresses": 9308,
+            "invalid_addresses": 0
+        },
+        "destination_ip_classification": {
+            "counts": {
+                "PRIVATE": 10000
+            },
+            "unique_addresses": 9300,
+            "invalid_addresses": 0
+        },
+        "protocol_port_assessment": {
+            "NON_CONVENTIONAL_PORT": 5570,
+            "UNASSESSED_PROTOCOL": 3370,
+            "CONVENTIONAL_PORT": 1060
+        },
+        "protocol_port_examples": [
+            {
+                "protocol": "SSH",
+                "port": "443"
+            },
+            {
+                "protocol": "SSH",
+                "port": "3306"
+            },
+            {
+                "protocol": "HTTPS",
+                "port": "22"
+            },
+            {
+                "protocol": "FTP",
+                "port": "3306"
+            },
+            {
+                "protocol": "HTTP",
+                "port": "443"
+            },
+            {
+                "protocol": "FTP",
+                "port": "80"
+            },
+            {
+                "protocol": "FTP",
+                "port": "443"
+            },
+            {
+                "protocol": "SSH",
+                "port": "21"
+            },
+            {
+                "protocol": "HTTPS",
+                "port": "3389"
+            },
+            {
+                "protocol": "HTTPS",
+                "port": "21"
+            },
+            {
+                "protocol": "SSH",
+                "port": "3389"
+            },
+            {
+                "protocol": "FTP",
+                "port": "22"
+            },
+            {
+                "protocol": "HTTP",
+                "port": "21"
+            },
+            {
+                "protocol": "FTP",
+                "port": "3389"
+            },
+            {
+                "protocol": "HTTPS",
+                "port": "3306"
+            },
+            {
+                "protocol": "SSH",
+                "port": "80"
+            },
+            {
+                "protocol": "HTTPS",
+                "port": "80"
+            },
+            {
+                "protocol": "HTTP",
+                "port": "22"
+            },
+            {
+                "protocol": "HTTP",
+                "port": "3306"
+            },
+            {
+                "protocol": "HTTP",
+                "port": "3389"
+            }
+        ]
+    },
+    "taxonomy_audit": {
+        "assessments": {
+            "VALID_TACTIC": 6,
+            "TAXONOMY_MISMATCH": 1
+        },
+        "records_requiring_normalized_tactic": 1421,
+        "enrichment": {
+            "source": "data/processed/purple_events.csv",
+            "output": "data/processed/purple_events_taxonomy_enriched.csv",
+            "records": 10000,
+            "original_category_preserved": true,
+            "new_field": "validated_attack_tactic",
+            "mapping": {
+                "T1021": "Lateral Movement",
+                "T1059": "Execution",
+                "T1071": "Command and Control",
+                "T1133": "Persistence",
+                "T1190": "Initial Access",
+                "T1486": "Impact",
+                "T1566": "Initial Access"
+            },
+            "validation_distribution": {
+                "ORIGINAL_CATEGORY_MATCH": 8579,
+                "NORMALIZED_TACTIC_ADDED": 1421
+            },
+            "unmapped_techniques": 0,
+            "source_data_modified": false
+        }
+    },
+    "limitations": [
+        "Real-world provenance has not been established.",
+        "All 10,000 log messages reduce to one normalized template.",
+        "The event dataset has only seven attack techniques.",
+        "The event dataset has only seven attack categories.",
+        "The dataset contains perfectly sequential identifiers.",
+        "Response effectiveness is not independently validated.",
+        "Protocol-port combinations require contextual interpretation.",
+        "Exact temporal metric agreement does not establish independent measurement.",
+        "The dataset must not be used as the primary classifier input."
+    ],
+    "permitted_initial_uses": [
+        "Controlled multi-table correlation demonstrations.",
+        "Timestamp and response-interval calculations.",
+        "Response evaluation workflow testing.",
+        "Feedback validation workflow testing.",
+        "Incident memory and retrieval demonstrations."
+    ],
+    "restricted_uses": [
+        "Claims of real-world detection accuracy.",
+        "Claims of operational response effectiveness.",
+        "Training the primary attack classifier.",
+        "Treating existing responses as verified agent feedback.",
+        "Treating records as confirmed real-world incidents."
+    ],
+    "agent_allocation": {
+        "Agent 0": "Orchestration and supporting-data validation",
+        "Agent 1": "No primary input from this dataset",
+        "Agent 2": "Limited controlled risk-assessment testing",
+        "Agent 3": "Workflow testing; recommendations need external validation",
+        "Agent 4": "Response interval and correlation testing",
+        "Agent 5": "Feedback-validation workflow testing",
+        "Agent 6": "Controlled evidence-processing tests",
+        "Agent 7": "Incident memory using explicitly qualified records"
+    }
+}

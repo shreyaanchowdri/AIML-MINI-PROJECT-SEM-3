@@ -1,0 +1,64 @@
+Category,Record_Count
+Insider Threat,569
+Physical / Hardware Attacks,548
+Quantum Cryptography & Post-Quantum Threats,542
+Wireless Attacks (Advanced),535
+Malware & Threat,528
+Satellite & Space Infrastructure Security,515
+DFIR,510
+Blockchain / Web3,503
+Red Team,503
+Blue Team,503
+AI Data Leakage & Privacy Risks,502
+Cloud Security,501
+Operating System Exploits,501
+Web Application Security,501
+Cryptography Attacks,501
+Mobile Security,500
+Email & Messaging Protocol Exploits,500
+Network Security,499
+AI/ML Security,496
+AI Agents & LLM Exploits,494
+DevSecOps & CI/CD Security,479
+Virtualization & Container Security → Defensive Evasion & Persistence → 🛡️ Evading Container Security Tools,479
+Supply Chain Attacks,469
+IoT / Embedded Devices,455
+SCADA/ICS,452
+Zero-Day Research / Fuzzing,280
+Automotive / Cyber-Physical Systems,243
+Zero-Day Research / Fuzzing → Reporting & Responsible Disclosure,60
+Browser Security → Cross-Site Scripting (XSS),50
+Browser Security → Clickjacking / UI Redressing,50
+Browser Security → Tabnabbing / Tab Hijacking,50
+Browser Security → SOP (Same-Origin Policy) Bypass,50
+Browser Security → Browser Extension Abuse,50
+Browser Security → Cookie Theft & Session Hijacking,50
+Browser Security → WebAssembly (WASM) Abuse,50
+Browser Security → Client-Side CSRF,50
+Browser Security → Defense Strategies (Blue Team),50
+Zero-Day Research / Fuzzing → Vulnerability Classification,50
+Browser Security → Browser Fingerprinting / Tracking,40
+Zero-Day Research / Fuzzing → Reverse Engineering the Binary,40
+Automotive / Cyber-Physical Systems → Wireless Communication Attacks,40
+Automotive / Cyber-Physical Systems → Remote Keyless Entry Exploits,40
+Automotive / Cyber-Physical Systems → Defensive & Real-Time Monitoring Tactics,40
+Automotive / Cyber-Physical Systems → Firmware Over-The-Air (FOTA) Abuse,30
+Supply Chain Attacks → Dependency Confusion & Malicious Libraries,21
+Zero-Day Research / Fuzzing → Target Reconnaissance & Environment Setup,20
+Zero-Day Research / Fuzzing → Fuzzer Configuration,20
+Zero-Day Research / Fuzzing → Exploit Development,20
+Zero-Day Research / Fuzzing → Automation and Scaling,20
+Automotive / Cyber-Physical Systems → CAN Bus Injection,20
+Automotive / Cyber-Physical Systems → Infotainment System Hacking,20
+Supply Chain Attacks → Dependency Confusion,10
+Zero-Day Research / Fuzzing → Exploit Development (Optional / Advanced),10
+Automotive / CPS,10
+Automotive / Cyber-Physical Systems → Sensor Spoofing & Physical Layer Attacks,10
+Automotive / CPS → Sensor Spoofing & Physical Layer Attacks,10
+Automotive / Cyber-Physical Systems → Vehicle Control Manipulation,10
+Automotive / Cyber-Physical Systems → Vehicle Control Manipulation (Safety-Critical),10
+Automotive / Cyber-Physical Systems → ECU Reverse Engineering,7
+Automotive / CPS → Sensor Spoofing,7
+Automotive / CPS → Firmware Over-The-Air (FOTA) Abuse,5
+Automotive / CPS → Physical Layer Attack,3
+Network security,2

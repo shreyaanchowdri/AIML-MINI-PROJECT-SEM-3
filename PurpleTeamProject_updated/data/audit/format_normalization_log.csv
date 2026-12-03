@@ -1,0 +1,10 @@
+ID,Column,Original_Value,Normalized_Value
+2930,Category,Network security,Network Security
+2931,Category,Network security,Network Security
+1,Category, Mobile Security,Mobile Security
+10,Attack Type,SQL Injection ,SQL Injection
+11,Attack Type,SQL Injection ,SQL Injection
+12645,Attack Type,Argument-based fuzzing,Argument-Based Fuzzing
+7408,Attack Type,Living Off the Land,Living Off The Land
+2477,Attack Type,Malicious package injection,Malicious Package Injection
+12650,Attack Type,Network fuzzing,Network Fuzzing

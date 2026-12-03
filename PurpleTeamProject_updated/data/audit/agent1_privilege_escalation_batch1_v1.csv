@@ -1,0 +1,16 @@
+ID,Category,Title,Attack_Type
+849,Cloud Security,Escalate Privileges by Exploiting Function Execution Context,Privilege Escalation
+859,Cloud Security,Privilege Escalation via Overly Permissive AssumeRole Permissions,Privilege Escalation
+2246,Cloud Security,LLM Orchestrator Running as Root,Privilege Escalation
+2261,Operating System Exploits,"Exploit in Userland System Tools (e.g., sudo)",Privilege Escalation
+3339,Web Application Security,Manipulating User Roles by Skipping Authorization Steps,Privilege Escalation
+5665,IoT / Embedded Devices,Overprivileged Cloud API Tokens,Privilege Escalation
+5705,IoT / Embedded Devices,User Role Switching via API Parameter Manipulation,Privilege Escalation
+6222,Insider Threat,Local Admin Privilege Abuse via Shared Password,Privilege Escalation
+6223,Insider Threat,Bypass UAC Using Misconfigured Task Scheduler,Privilege Escalation
+6224,Insider Threat,Exploiting Sudo Misconfiguration in Linux,Privilege Escalation
+6225,Insider Threat,Token Impersonation via Helpdesk Credential,Privilege Escalation
+6226,Insider Threat,Misuse of IT Maintenance Script with Hardcoded Credentials,Privilege Escalation
+6227,Insider Threat,DLL Hijacking from Writable App Folder,Privilege Escalation
+6228,Insider Threat,Exploiting Misconfigured Service Binary Path,Privilege Escalation
+6229,Insider Threat,Abuse of AlwaysInstallElevated Policy,Privilege Escalation

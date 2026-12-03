@@ -1,0 +1,141 @@
+ID,Title,Original_MITRE_Field,Extracted_ID,Catalogue_Status,Official_Technique_Name
+13114,Physical OBD-II Port Sniffing,TA0001: Initial Access,TA0001,TACTIC_ID_NOT_TECHNIQUE,
+13115,Inject CAN Frames via OBD-II,T1543.003: Create or Modify System Process,T1543.003,FOUND_ACTIVE_TECHNIQUE,Windows Service
+13116,Replay Attack via OBD-II Port,T1003.003: Credential Dumping via Traffic Capture,T1003.003,FOUND_ACTIVE_TECHNIQUE,NTDS
+13119,Media File Exploit via USB,T1203: Exploitation for Client Execution,T1203,FOUND_ACTIVE_TECHNIQUE,Exploitation for Client Execution
+13120,Remote Telematics API Token Abuse,T1552.001: Credentials in Files,T1552.001,FOUND_ACTIVE_TECHNIQUE,Credentials In Files
+13121,CAN Bus Brute Force via OBD-II,T1211: Exploitation for Privilege Escalation,T1211,FOUND_ACTIVE_TECHNIQUE,Exploitation for Stealth
+13123,LTE Telematics SIM Swap,T1585.001: SIM Card Swap,T1585.001,FOUND_ACTIVE_TECHNIQUE,Social Media Accounts
+13124,Persistent Backdoor via OBD-II Dongle,T1098: Account Manipulation (physical backdoor variant),T1098,FOUND_ACTIVE_TECHNIQUE,Account Manipulation
+13125,Exploiting Tethered Wi-Fi on Infotainment,T1078: Valid Accounts,T1078,FOUND_ACTIVE_TECHNIQUE,Valid Accounts
+13126,Mobile App Certificate Pinning Bypass,T1557.003: Adversary-in-the-Middle,T1557.003,FOUND_ACTIVE_TECHNIQUE,DHCP Spoofing
+13127,Firmware Downgrade Attack via USB,T1542.001: Pre-OS Boot,T1542.001,FOUND_ACTIVE_TECHNIQUE,System Firmware
+13128,CAN Gateway Misconfiguration Pivot,T1021: Remote Services,T1021,FOUND_ACTIVE_TECHNIQUE,Remote Services
+13129,Remote Control via Compromised Cloud Portal,T1530: Data from Cloud Storage,T1530,FOUND_ACTIVE_TECHNIQUE,Data from Cloud Storage
+13131,Rogue Wi-Fi Tethering Device,T1557.002: Rogue Wi-Fi,T1557.002,FOUND_ACTIVE_TECHNIQUE,ARP Cache Poisoning
+13132,Infotainment via Serial Debug Port,T1055: Process Injection (via physical shell),T1055,FOUND_ACTIVE_TECHNIQUE,Process Injection
+13133,Exploit via Automotive Companion App,T1020: Automated Exfiltration,T1020,FOUND_ACTIVE_TECHNIQUE,Automated Exfiltration
+13134,Exploiting OBD-II Firmware Update Routine,TA0001: Initial Access,TA0001,TACTIC_ID_NOT_TECHNIQUE,
+13136,Gaining Telematics Root Shell via Serial UART,TA0001: Initial Access,TA0001,TACTIC_ID_NOT_TECHNIQUE,
+13143,CAN Message Injection from Malicious Aftermarket Device,T1200: Hardware Additions,T1200,FOUND_ACTIVE_TECHNIQUE,Hardware Additions
+13144,Exploiting Head Unit Browser,TA0001: Initial Access,TA0001,TACTIC_ID_NOT_TECHNIQUE,
+13145,Abuse of Diagnostic Firmware Upload,TA0005: Defense Evasion,TA0005,TACTIC_ID_NOT_TECHNIQUE,
+13146,Bluetooth Stack Overflow in Infotainment,TA0001: Initial Access,TA0001,TACTIC_ID_NOT_TECHNIQUE,
+13147,Exploiting Wi-Fi Tethered Device Trust,TA0006: Credential Access,TA0006,TACTIC_ID_NOT_TECHNIQUE,
+13148,Remote Telematics Over GSM Injection,TA0011: Command and Control,TA0011,TACTIC_ID_NOT_TECHNIQUE,
+13149,Wired Ethernet Port Exposure,TA0001: Initial Access,TA0001,TACTIC_ID_NOT_TECHNIQUE,
+13150,NFC Key Emulation Bypass,TA0006: Credential Access,TA0006,TACTIC_ID_NOT_TECHNIQUE,
+13151,Android Auto Privilege Escalation,TA0005: Defense Evasion,TA0005,TACTIC_ID_NOT_TECHNIQUE,
+13152,Malicious Firmware Update over USB,TA0040: Impact,TA0040,TACTIC_ID_NOT_TECHNIQUE,
+13153,Voice Assistant Exploitation,TA0001: Initial Access,TA0001,TACTIC_ID_NOT_TECHNIQUE,
+13154,OBD-II Based ECU Configuration Dump,TA0001: Initial Access,TA0001,TACTIC_ID_NOT_TECHNIQUE,
+13155,Telematics API Credential Reuse,TA0001: Initial Access,TA0001,TACTIC_ID_NOT_TECHNIQUE,
+13156,Reverse Tethering via Infotainment USB Debug,TA0005: Defense Evasion,TA0005,TACTIC_ID_NOT_TECHNIQUE,
+13157,GSM Backdoor via SMS Trigger,TA0001: Initial Access,TA0001,TACTIC_ID_NOT_TECHNIQUE,
+13158,Wi-Fi SSID Spoofing for Infotainment Hijack,TA0001: Initial Access,TA0001,TACTIC_ID_NOT_TECHNIQUE,
+13159,OBD-II Based Replay Attack for Remote Start,TA0001: Initial Access,TA0001,TACTIC_ID_NOT_TECHNIQUE,
+13160,Bluetooth Stack Overflow in Infotainment,TA0001: Initial Access,TA0001,TACTIC_ID_NOT_TECHNIQUE,
+13161,CAN Bus Bridge via Head Unit to ECU,TA0001: Initial Access,TA0001,TACTIC_ID_NOT_TECHNIQUE,
+13162,Infotainment Firmware Downgrade Abuse,TA0001: Initial Access,TA0001,TACTIC_ID_NOT_TECHNIQUE,
+13163,Telematics SIM Swap for Location Spoof,TA0001: Initial Access,TA0001,TACTIC_ID_NOT_TECHNIQUE,
+13164,Replay Attack to Open Doors,T1611 (Replay Attack),T1611,FOUND_ACTIVE_TECHNIQUE,Escape to Host
+13165,Engine Start via Replay,T1611,T1611,FOUND_ACTIVE_TECHNIQUE,Escape to Host
+13167,Throttle Spoofing Attack,T1565.001,T1565.001,FOUND_ACTIVE_TECHNIQUE,Stored Data Manipulation
+13168,Disable Airbag System,T1562.001,T1562.001,NOT_FOUND_IN_ACTIVE_CATALOGUE,
+13169,Overwrite Gear Position,T1620,T1620,FOUND_ACTIVE_TECHNIQUE,Reflective Code Loading
+13173,Immobilizer Bypass with Fake Start Message,T1557.002,T1557.002,FOUND_ACTIVE_TECHNIQUE,ARP Cache Poisoning
+13184,Replay Attack to Unlock Vehicle Doors,T1210 (Exploitation of Remote Services),T1210,FOUND_ACTIVE_TECHNIQUE,Exploitation of Remote Services
+13185,Spoofing Brake Message While Moving,T1562.001 (Input Injection),T1562.001,NOT_FOUND_IN_ACTIVE_CATALOGUE,
+13186,Fuzzing Random CAN IDs to Crash ECUs,T1203 (Exploitation for Client Execution),T1203,FOUND_ACTIVE_TECHNIQUE,Exploitation for Client Execution
+13187,Replay Throttle Signal to Accelerate,T1609.002 (Command and Control Protocol),T1609.002,NOT_FOUND_IN_ACTIVE_CATALOGUE,
+13188,Spoof Gear Shift to Neutral,T1562.004 (Disable or Modify System),T1562.004,NOT_FOUND_IN_ACTIVE_CATALOGUE,
+13189,Frame Injection Loop for Persistent Unlock,T1210,T1210,FOUND_ACTIVE_TECHNIQUE,Exploitation of Remote Services
+13190,Flood CAN Bus to Deny ECU Communication,T1499 (Endpoint Denial of Service),T1499,FOUND_ACTIVE_TECHNIQUE,Endpoint Denial of Service
+13191,Message Injection to Disable Headlights,T1565.001 (Data Manipulation),T1565.001,FOUND_ACTIVE_TECHNIQUE,Stored Data Manipulation
+13192,Override Steering Input via Spoofing,T1562,T1562,NOT_FOUND_IN_ACTIVE_CATALOGUE,
+13193,CAN Bus Collision with Conflicting IDs,T1499,T1499,FOUND_ACTIVE_TECHNIQUE,Endpoint Denial of Service
+13214,Malicious MP4 Exploit in Car Player,T1203 (Exploitation for Client Execution),T1203,FOUND_ACTIVE_TECHNIQUE,Exploitation for Client Execution
+13215,JPEG Parsing Bug to Freeze Infotainment,T1499 (Endpoint Denial of Service),T1499,FOUND_ACTIVE_TECHNIQUE,Endpoint Denial of Service
+13216,USB Firmware Dropper Attack,T1542.001 (Firmware),T1542.001,FOUND_ACTIVE_TECHNIQUE,System Firmware
+13217,Reverse Shell via MP3 Metadata,T1203,T1203,FOUND_ACTIVE_TECHNIQUE,Exploitation for Client Execution
+13218,Exploit CarPlay App Debug Flag,T1525 (Implant Internal Image),T1525,FOUND_ACTIVE_TECHNIQUE,Implant Internal Image
+13219,Android Auto App Hijacking,T1078.001 (Valid Accounts: Default Accounts),T1078.001,FOUND_ACTIVE_TECHNIQUE,Default Accounts
+13220,Firmware Backdoor in Update Package,T1542.001,T1542.001,FOUND_ACTIVE_TECHNIQUE,System Firmware
+13221,Video Subtitle Attack,T1203,T1203,FOUND_ACTIVE_TECHNIQUE,Exploitation for Client Execution
+13222,Exploit via Malicious USB-C Android Connection,T1543,T1543,FOUND_ACTIVE_TECHNIQUE,Create or Modify System Process
+13223,Android Auto Log File Leak,T1552.003 (Unprotected Logs),T1552.003,FOUND_ACTIVE_TECHNIQUE,Shell History
+13234,JPEG-Based Infotainment Crash,T1203,T1203,FOUND_ACTIVE_TECHNIQUE,Exploitation for Client Execution
+13235,MP4 Subtitle Overflow Attack,T1203,T1203,FOUND_ACTIVE_TECHNIQUE,Exploitation for Client Execution
+13236,USB Firmware Side-Loading,T1542.001,T1542.001,FOUND_ACTIVE_TECHNIQUE,System Firmware
+13237,Android Auto Debug Interface Abuse,T1518.001,T1518.001,FOUND_ACTIVE_TECHNIQUE,Security Software Discovery
+13238,CarPlay URL Handler Exploit,T1071.001,T1071.001,FOUND_ACTIVE_TECHNIQUE,Web Protocols
+13249,JPEG-Based Exploit on Car Display,T1203,T1203,FOUND_ACTIVE_TECHNIQUE,Exploitation for Client Execution
+13250,MP4 Payload via Video Playback,T1203,T1203,FOUND_ACTIVE_TECHNIQUE,Exploitation for Client Execution
+13251,Malicious Firmware via USB,T1203.001,T1203.001,NOT_FOUND_IN_ACTIVE_CATALOGUE,
+13252,Wi-Fi APK Delivery for Android Auto,T1476,T1476,FOUND_ACTIVE_TECHNIQUE,Deliver Malicious Application via Other Means
+13253,Bluetooth Audio Stream Overflow,T1499,T1499,FOUND_ACTIVE_TECHNIQUE,Endpoint Denial of Service
+13254,Drive-By Exploit via Radio Broadcast,T1203.003,T1203.003,NOT_FOUND_IN_ACTIVE_CATALOGUE,
+13255,Firmware Dump via Debug Port,T1601,T1601,FOUND_ACTIVE_TECHNIQUE,Modify System Image
+13256,Jailbroken CarPlay App Abuse,T1647,T1647,FOUND_ACTIVE_TECHNIQUE,Plist File Modification
+13259,Malicious MP3 Metadata Attack,T1203.003,T1203.003,NOT_FOUND_IN_ACTIVE_CATALOGUE,
+13260,Captive Portal Redirect to Malicious App,T1557,T1557,FOUND_ACTIVE_TECHNIQUE,Adversary-in-the-Middle
+13261,Subtitle Parsing Buffer Overflow,T1499,T1499,FOUND_ACTIVE_TECHNIQUE,Endpoint Denial of Service
+13262,DNS Rebinding Attack on Mobile Bridge,T1185,T1185,FOUND_ACTIVE_TECHNIQUE,Browser Session Hijacking
+13263,APK Side-Load via QR Scanner,T1553.002,T1553.002,FOUND_ACTIVE_TECHNIQUE,Code Signing
+13299,Static ECU Firmware Analysis with Ghidra,T1049 - System Network Connections Discovery,T1049,FOUND_ACTIVE_TECHNIQUE,System Network Connections Discovery
+13300,UDS Service 0x27 Exploitation for Unlock,T1056.001 - Input Capture,T1056.001,FOUND_ACTIVE_TECHNIQUE,Keylogging
+13301,Dumping Flash via JTAG,T1600 - Hardware Additions,T1600,FOUND_ACTIVE_TECHNIQUE,Weaken Encryption
+13302,CAN Injection after ECU Unlock,T1609 - Container Administration Command,T1609,FOUND_ACTIVE_TECHNIQUE,Container Administration Command
+13303,Identifying Debug Strings in ECU Firmware,T1083 - File and Directory Discovery,T1083,FOUND_ACTIVE_TECHNIQUE,File and Directory Discovery
+13304,Exploiting Memory Write UDS Services,T1105 - Ingress Tool Transfer,T1105,FOUND_ACTIVE_TECHNIQUE,Ingress Tool Transfer
+13305,Binary Diffing of ECU Firmware Versions,T1601 - Modify System Image,T1601,FOUND_ACTIVE_TECHNIQUE,Modify System Image
+13306,Password Brute Force via Diagnostic Protocols,T1110 - Brute Force,T1110,FOUND_ACTIVE_TECHNIQUE,Brute Force
+13307,Analyzing Bootloaders for Insecure Code,T1542 - Pre-OS Boot,T1542,FOUND_ACTIVE_TECHNIQUE,Pre-OS Boot
+13308,Reverse Engineering Infotainment-to-ECU Links,T1008 - Fallback Channels,T1008,FOUND_ACTIVE_TECHNIQUE,Fallback Channels
+13404,DSRC Message Injection to Spoof Emergency Vehicle,T0866 – Transmit Fake Traffic,T0866,FOUND_ACTIVE_TECHNIQUE,Exploitation of Remote Services
+13405,Remote Car Unlock via Telematics API Abuse,T1586 – Compromise Application API,T1586,FOUND_ACTIVE_TECHNIQUE,Compromise Accounts
+13406,Classic Bluetooth Pairing Attack on Infotainment,T1476 – Exploit Bluetooth,T1476,FOUND_ACTIVE_TECHNIQUE,Deliver Malicious Application via Other Means
+13407,V2X Beacon Flood to Disrupt Nearby Vehicles,T1583 – Transmit Corrupt Data,T1583,FOUND_ACTIVE_TECHNIQUE,Acquire Infrastructure
+13408,Remote Engine Start via VIN Guessing and API Abuse,T1586 – Exploit Public-Facing API,T1586,FOUND_ACTIVE_TECHNIQUE,Compromise Accounts
+13409,BLE-Based Location Tracking of Vehicle Owner,T1410 – Eavesdropping via BLE,T1410,NOT_FOUND_IN_ACTIVE_CATALOGUE,
+13410,LTE Baseband Attack via Malformed Paging Message,T1602 – Radio Protocol Exploit,T1602,FOUND_ACTIVE_TECHNIQUE,Data from Configuration Repository
+13411,App Exploit via Unvalidated OTA Infotainment Update,T1622 – Forge Firmware / App Package,T1622,FOUND_ACTIVE_TECHNIQUE,Debugger Evasion
+13412,Vehicle Wake-Up via Bluetooth HCI Command Injection,T1476 – Exploit Bluetooth Stack,T1476,FOUND_ACTIVE_TECHNIQUE,Deliver Malicious Application via Other Means
+13413,Spoofed Cloud Command to Disable Vehicle Alarm,T1609 – Remote Command Injection,T1609,FOUND_ACTIVE_TECHNIQUE,Container Administration Command
+13424,Basic Relay Attack Using Commercial Toolkits,T1648 (Compromise Client Software Binary),T1648,FOUND_ACTIVE_TECHNIQUE,Serverless Execution
+13425,Passive Relay Attack in Apartment Parking Lot,T1133 (External Remote Services),T1133,FOUND_ACTIVE_TECHNIQUE,External Remote Services
+13426,Garage Relay with Close-Proximity Amplifier,T1557 (Man-in-the-Middle),T1557,FOUND_ACTIVE_TECHNIQUE,Adversary-in-the-Middle
+13427,Entry and Engine Start via Relay Loop,T1556 (Modify Authentication Process),T1556,FOUND_ACTIVE_TECHNIQUE,Modify Authentication Process
+13428,Relay with Delayed Disconnect to Bypass Anti-Relay Firmware,T1557.001 (Bluetooth),T1557.001,FOUND_ACTIVE_TECHNIQUE,Name Resolution Poisoning and SMB Relay
+13429,Relay Theft in Underground Parking,T1562 (Impair Defenses),T1562,NOT_FOUND_IN_ACTIVE_CATALOGUE,
+13430,Low-Cost DIY Relay Toolkit Attack,T1203 (Exploitation for Client Execution),T1203,FOUND_ACTIVE_TECHNIQUE,Exploitation for Client Execution
+13431,Relay Chain Across Large Parking Lot,T1071.001 (Application Layer Protocol: Web Protocols),T1071.001,FOUND_ACTIVE_TECHNIQUE,Web Protocols
+13432,Relay Attack During Restaurant Visit,T1176 (Browser Extensions),T1176,FOUND_ACTIVE_TECHNIQUE,Software Extensions
+13433,Combined Relay + Jam for Faster Access,T1496 (Resource Hijacking),T1496,FOUND_ACTIVE_TECHNIQUE,Resource Hijacking
+13484,MiTM-Based Fake Firmware Injection via Rogue Wi-Fi,T1557,T1557,FOUND_ACTIVE_TECHNIQUE,Adversary-in-the-Middle
+13485,OTA Server Spoofing via DNS Hijack,T1565,T1565,FOUND_ACTIVE_TECHNIQUE,Data Manipulation
+13486,Downgrade Attack to Reintroduce Known Exploit,T1601,T1601,FOUND_ACTIVE_TECHNIQUE,Modify System Image
+13487,Exploiting USB-based FOTA Process,T1200,T1200,FOUND_ACTIVE_TECHNIQUE,Hardware Additions
+13488,OTA Update Brute-Force Timing Analysis,T1595,T1595,FOUND_ACTIVE_TECHNIQUE,Active Scanning
+13489,Targeting Insecure FOTA APIs,T1190,T1190,FOUND_ACTIVE_TECHNIQUE,Exploit Public-Facing Application
+13490,Reverse Engineering Firmware Signing Check,T1542,T1542,FOUND_ACTIVE_TECHNIQUE,Pre-OS Boot
+13491,Compromising Firmware Update Distribution Chain,T1195,T1195,FOUND_ACTIVE_TECHNIQUE,Supply Chain Compromise
+13492,Rogue Insider Uploads Fake Firmware via Internal Portal,T1203,T1203,FOUND_ACTIVE_TECHNIQUE,Exploitation for Client Execution
+13493,FOTA Update Replay via Traffic Capture,T1211,T1211,FOUND_ACTIVE_TECHNIQUE,Exploitation for Stealth
+13519,CAN Injection for Brake Override,T1430,T1430,FOUND_ACTIVE_TECHNIQUE,Location Tracking
+13522,Cluster Display Spoof – Fake Speedometer,T1397,T1397,NOT_FOUND_IN_ACTIVE_CATALOGUE,
+13523,Fuel Gauge Manipulation,T1387,T1387,NOT_FOUND_IN_ACTIVE_CATALOGUE,
+13524,ABS Override via CAN Spoofing,T1486,T1486,FOUND_ACTIVE_TECHNIQUE,Data Encrypted for Impact
+13526,Disabling Dashboard Warning Lights,T1553,T1553,FOUND_ACTIVE_TECHNIQUE,Subvert Trust Controls
+13527,Hill Assist Spoofing on Incline,T1491,T1491,FOUND_ACTIVE_TECHNIQUE,Defacement
+13547,Tire Pressure Falsification via CAN,T1595.002: Sensor Manipulation,T1595.002,FOUND_ACTIVE_TECHNIQUE,Vulnerability Scanning
+13549,CAN-Based Brake Injection via Arduino,T1609,T1609,FOUND_ACTIVE_TECHNIQUE,Container Administration Command
+13550,Remote Gear Shift Override via CAN Flood,T1609,T1609,FOUND_ACTIVE_TECHNIQUE,Container Administration Command
+13551,Dashboard Warning Light Spoof,T1609,T1609,FOUND_ACTIVE_TECHNIQUE,Container Administration Command
+13552,Throttle Manipulation with Rogue ECU,T1609,T1609,FOUND_ACTIVE_TECHNIQUE,Container Administration Command
+13553,Speedometer Spoofing via CAN Messages,T1609,T1609,FOUND_ACTIVE_TECHNIQUE,Container Administration Command
+13554,Cluster Tampering: Fuel & Temp Misreport,T1609,T1609,FOUND_ACTIVE_TECHNIQUE,Container Administration Command
+13555,Hill Assist Spoof for Rolling Attack,T1609,T1609,FOUND_ACTIVE_TECHNIQUE,Container Administration Command
+13556,Uncommanded Downshift Exploit,T1609,T1609,FOUND_ACTIVE_TECHNIQUE,Container Administration Command
+13557,Ignoring Brake Pedal: Sensor Override,T1609,T1609,FOUND_ACTIVE_TECHNIQUE,Container Administration Command
+13558,Eco Mode Lock-in via CAN Control,T1609,T1609,FOUND_ACTIVE_TECHNIQUE,Container Administration Command

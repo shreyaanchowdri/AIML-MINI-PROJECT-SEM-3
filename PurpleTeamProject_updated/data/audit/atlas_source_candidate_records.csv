@@ -1,0 +1,43 @@
+ID,Title,Category,Attack Type,MITRE Technique,Source
+952,Label Flipping Attack,Cloud Security,Data Poisoning via Label Manipulation,T1606.001 – Data Poisoning (Training Data Manipulation),"OWASP ML Top 10, MITRE ATLAS"
+953,Backdoor Injection (Trigger Poison),Cloud Security,Trigger-based Data Poisoning,T1606.001 – Data Poisoning,MITRE ATLAS
+954,Availability Attack (Random Noise),Cloud Security,Random Label/Feature Noise Poisoning,T1606.001 – Data Poisoning,MITRE ATLAS
+955,Clean-Label Poisoning,Cloud Security,Data Poisoning with Legitimate Labels,T1606.001 – Data Poisoning,MITRE ATLAS
+956,Targeted Data Poisoning (Trojan),Cloud Security,Targeted Class-Redirection Attack,T1606.001 – Data Poisoning,MITRE ATLAS
+957,Gradient Manipulation (Optimizing Poison),Cloud Security,Gradient-Based Targeted Poisoning,T1606.001 – Data Poisoning,MITRE ATLAS
+960,Label Drift Poisoning in Continual Learning,Cloud Security,Time-Based Data Poisoning,T1606 – Data Poisoning,MITRE ATLAS
+961,Metadata Poisoning,Cloud Security,Data Mislabeling via Metadata,T1606.001 – Data Poisoning,MITRE ATLAS
+964,Multi-Modal Poisoning,Cloud Security,Multi-View Mismatch Attack,T1606 – Data Poisoning,MITRE ATLAS
+965,Embedding Space Pollution,Cloud Security,Latent Space Contamination,T1606.001 – Data Poisoning,MITRE ATLAS
+967,Label Manipulation in Federated Learning,Cloud Security,Targeted Poisoning in FL Clients,T1606 – Data Poisoning,MITRE ATLAS
+969,Poisoning Transfer Learning Base Models,Cloud Security,Pretrained Model Backdoor Injection,T1606.001 – Data Poisoning,MITRE ATLAS
+971,Poisoning in Data Augmentation Pipelines,Cloud Security,Poisoning via Augmentation Channel,T1606.001 – Data Poisoning,MITRE ATLAS
+1121,Adversarial Example Attack (Classic Evasion),Cloud Security,Model Evasion via Adversarial Perturbation,T1611.002 – Adversarial Input Evasion,"MITRE ATLAS, OpenAI, IBM ART"
+1122,Feature Removal / Injection Attack,Cloud Security,Evasion via Feature Manipulation,T1621 – Input Manipulation,"MITRE ATLAS, IBM ART"
+1247,Jailbreaking Prompt Injection,Mobile Security,Prompt Injection (Jailbreak Bypass),T1631 – Prompt Injection in LLM Interfaces,"OWASP LLM Top 10, MITRE ATLAS"
+1248,Data Leakage via Prompt Injection,Mobile Security,Prompt Injection (System Prompt Leak),T1631 – Prompt Injection in LLM Interfaces,"OWASP LLM Top 10, MITRE ATLAS"
+1249,Instruction Hiding (Sandwich Attack),Mobile Security,Prompt Injection (Instruction Obfuscation),T1631 – Prompt Injection in LLM Interfaces,"OWASP LLM Top 10, MITRE ATLAS"
+1250,Context Contamination (History Injection),Mobile Security,Prompt Injection (Session Context Manipulation),T1631 – Prompt Injection in LLM Interfaces,"OWASP LLM Top 10, MITRE ATLAS"
+1251,Suffix Injection,Mobile Security,Prompt Injection (User Input Tail Hijack),T1631 – Prompt Injection in LLM Interfaces,"OWASP, MITRE ATLAS"
+1254,Prompt Injection via API Chaining,Mobile Security,Prompt Injection (Chained App Interaction),T1631 – Prompt Injection in LLM Interfaces,"MITRE ATLAS, OWASP"
+1258,Encoded Prompt Injection,Mobile Security,Prompt Injection via Encoded Payloads,T1631 – Prompt Injection in LLM Interfaces,"MITRE ATLAS, OWASP"
+1501,Bias via Missing Data Exploit,Network Security,Dataset Quality Manipulation,T1606.017 – Missing Data Bias Injection,"MITRE ATLAS, UCI ML Repo"
+1502,Attribution Misdirection,Network Security,Audit/Explainability Evasion,T1606.018 – Explanation Subversion,"MITRE ATLAS, OWASP AI"
+1506,Model Inversion via SHAP Probing,Network Security,Model Inversion via Explanation,T1606.020 – Model Inversion via Attribution Layer,"Arxiv, MITRE ATLAS"
+1509,Cross-Example Attribution Abuse,Network Security,Attribution Bias Detection,T1606.021 – Bias Discovery via Explanation Diff,"FairML, SHAP, MITRE ATLAS"
+1512,Targeted Explanation Discrediting,Network Security,Output Sabotage,T1556 – Explanation Subversion,"MITRE ATLAS, SHAP Labs"
+1516,Backdoor Activation Attribution Confusion,Network Security,Backdoor Attribution Manipulation,T1606.005 – Attribution Redirection,"MITRE ATLAS, AI Risk Labs"
+1518,Model Extraction via Explainability Calls,Network Security,Model Stealing,T1606.007 – Model Stealing via Explanation,"Arxiv, MITRE ATLAS"
+1572,Query Selection Poisoning in Active Learning,Network Security,Data Poisoning via Query Selection Bias,T1606 – Data Manipulation,"NIST AI RMF, MITRE ATLAS"
+1573,Labeling Interface Compromise,Network Security,Interface Exploit,T1557 – Adversary-in-the-Middle,"MITRE ATLAS, OWASP"
+1574,Suggested Label Injection,Network Security,Human-in-the-loop Mislead,T1606 – Data Manipulation,"NIST AI RMF, MITRE ATLAS"
+1577,Feedback Loop Poisoning,Network Security,Reinforcement Attack,T1606 – Data Manipulation,"NIST AI RMF, MITRE ATLAS"
+1578,Targeted Class Mislabeling,Network Security,Class Drift Attack,T1647 – Predictable Behavior Manipulation,"MITRE ATLAS, OWASP"
+1579,Label Flip via Uncertainty Maximization,Network Security,Smart Query Poisoning,T1606 – Data Manipulation,"MITRE ATLAS, DeepMind"
+1580,Low-Confidence Suggestion Poisoning,Network Security,Label Suggestion Exploit,T1557 – Human Interface Manipulation,"MITRE ATLAS, OpenAI Labs"
+1582,Label Injection via Training Data,Network Security,Training-time Attack,T1606 – Data Manipulation,"MITRE ATLAS, Cleanlab Docs"
+1585,Data Drift via Label Suggestion Poisoning,Network Security,Drift Induction,T1606 – Data Manipulation,"MITRE ATLAS, OpenAI Labs"
+1588,Visual Saliency Misguidance,Network Security,Perception Attack,T1606 – Data Manipulation,"MITRE ATLAS, Vision Papers"
+1591,Weak Supervision Exploitation,Network Security,Label Noise Injection,T1606 – Data Manipulation,"Snorkel Docs, MITRE ATLAS"
+1594,Cloud API to LLM Trust Exploit,Network Security,Chain-of-Trust Abuse,T1647 – Behavior Manipulation,"MITRE ATLAS, Google AI Docs"
+1598,LLM Autonomy Misuse with API Trust,Network Security,Agent Exploit,T1647 – Behavior Manipulation,"LangChain, MITRE ATLAS"

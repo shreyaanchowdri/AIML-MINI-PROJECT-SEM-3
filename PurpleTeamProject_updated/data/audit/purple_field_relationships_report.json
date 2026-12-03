@@ -1,0 +1,240 @@
+{
+    "technique_category": {
+        "unique_techniques": 7,
+        "unique_categories": 7,
+        "techniques_with_multiple_categories": 0,
+        "categories_with_multiple_techniques": 0,
+        "cross_tabulation": {
+            "Command and Control": {
+                "T1021": 0,
+                "T1059": 0,
+                "T1071": 1417,
+                "T1133": 0,
+                "T1190": 0,
+                "T1486": 0,
+                "T1566": 0
+            },
+            "Execution": {
+                "T1021": 0,
+                "T1059": 1435,
+                "T1071": 0,
+                "T1133": 0,
+                "T1190": 0,
+                "T1486": 0,
+                "T1566": 0
+            },
+            "Impact": {
+                "T1021": 0,
+                "T1059": 0,
+                "T1071": 0,
+                "T1133": 0,
+                "T1190": 0,
+                "T1486": 1429,
+                "T1566": 0
+            },
+            "Initial Access": {
+                "T1021": 0,
+                "T1059": 0,
+                "T1071": 0,
+                "T1133": 0,
+                "T1190": 1443,
+                "T1486": 0,
+                "T1566": 0
+            },
+            "Lateral Movement": {
+                "T1021": 1454,
+                "T1059": 0,
+                "T1071": 0,
+                "T1133": 0,
+                "T1190": 0,
+                "T1486": 0,
+                "T1566": 0
+            },
+            "Persistence": {
+                "T1021": 0,
+                "T1059": 0,
+                "T1071": 0,
+                "T1133": 1401,
+                "T1190": 0,
+                "T1486": 0,
+                "T1566": 0
+            },
+            "Phishing": {
+                "T1021": 0,
+                "T1059": 0,
+                "T1071": 0,
+                "T1133": 0,
+                "T1190": 0,
+                "T1486": 0,
+                "T1566": 1421
+            }
+        }
+    },
+    "success_vs_detection_method": {
+        "Behavioral Analysis": {
+            "False": 0.1943,
+            "True": 0.1965
+        },
+        "Endpoint Protection": {
+            "False": 0.1975,
+            "True": 0.1982
+        },
+        "Firewall": {
+            "False": 0.2048,
+            "True": 0.2082
+        },
+        "IDS": {
+            "False": 0.1935,
+            "True": 0.1949
+        },
+        "SIEM": {
+            "False": 0.21,
+            "True": 0.2022
+        }
+    },
+    "success_vs_response_action": {
+        "Blocked IP": {
+            "False": 0.204,
+            "True": 0.2064
+        },
+        "Increased Monitoring": {
+            "False": 0.2068,
+            "True": 0.2002
+        },
+        "Isolated System": {
+            "False": 0.1939,
+            "True": 0.1881
+        },
+        "Patched Vulnerability": {
+            "False": 0.1951,
+            "True": 0.203
+        },
+        "Reset Credentials": {
+            "False": 0.2002,
+            "True": 0.2024
+        }
+    },
+    "effectiveness_by_success": {
+        "count": {
+            "False": 5024,
+            "True": 4976
+        },
+        "mean": {
+            "False": 5.478,
+            "True": 5.562
+        },
+        "median": {
+            "False": 5.0,
+            "True": 6.0
+        },
+        "min": {
+            "False": 1,
+            "True": 1
+        },
+        "max": {
+            "False": 10,
+            "True": 10
+        }
+    },
+    "source_ip_classification": {
+        "counts": {
+            "PRIVATE": 10000
+        },
+        "unique_addresses": 9308,
+        "invalid_addresses": 0
+    },
+    "destination_ip_classification": {
+        "counts": {
+            "PRIVATE": 10000
+        },
+        "unique_addresses": 9300,
+        "invalid_addresses": 0
+    },
+    "protocol_port_assessment": {
+        "NON_CONVENTIONAL_PORT": 5570,
+        "UNASSESSED_PROTOCOL": 3370,
+        "CONVENTIONAL_PORT": 1060
+    },
+    "protocol_port_examples": [
+        {
+            "protocol": "SSH",
+            "port": "443"
+        },
+        {
+            "protocol": "SSH",
+            "port": "3306"
+        },
+        {
+            "protocol": "HTTPS",
+            "port": "22"
+        },
+        {
+            "protocol": "FTP",
+            "port": "3306"
+        },
+        {
+            "protocol": "HTTP",
+            "port": "443"
+        },
+        {
+            "protocol": "FTP",
+            "port": "80"
+        },
+        {
+            "protocol": "FTP",
+            "port": "443"
+        },
+        {
+            "protocol": "SSH",
+            "port": "21"
+        },
+        {
+            "protocol": "HTTPS",
+            "port": "3389"
+        },
+        {
+            "protocol": "HTTPS",
+            "port": "21"
+        },
+        {
+            "protocol": "SSH",
+            "port": "3389"
+        },
+        {
+            "protocol": "FTP",
+            "port": "22"
+        },
+        {
+            "protocol": "HTTP",
+            "port": "21"
+        },
+        {
+            "protocol": "FTP",
+            "port": "3389"
+        },
+        {
+            "protocol": "HTTPS",
+            "port": "3306"
+        },
+        {
+            "protocol": "SSH",
+            "port": "80"
+        },
+        {
+            "protocol": "HTTPS",
+            "port": "80"
+        },
+        {
+            "protocol": "HTTP",
+            "port": "22"
+        },
+        {
+            "protocol": "HTTP",
+            "port": "3306"
+        },
+        {
+            "protocol": "HTTP",
+            "port": "3389"
+        }
+    ]
+}

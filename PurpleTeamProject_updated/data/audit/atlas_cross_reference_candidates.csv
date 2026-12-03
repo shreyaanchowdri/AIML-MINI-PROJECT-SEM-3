@@ -1,0 +1,4 @@
+Record_ID,Title,Category,Attack_Type,Original_MITRE_Text,Extracted_ATTCK_ID,Dataset_Source,Candidate_ATLAS_ID,Candidate_ATLAS_Name,ATLAS_Level,ATLAS_Maturity,ATLAS_Description,Official_ATTCK_Reference
+11209,Documentation Tab Changes to Jira Login,Browser Security → Tabnabbing / Tab Hijacking,JavaScript-Based Tab Replacement,T1189,T1189,Atlassian Docs,AML.T0078,Drive-by Compromise,Parent technique,Demonstrated,"Adversaries may gain access to an AI system through a user visiting a website over the normal course of browsing, or an AI agent retrieving information from the web on behalf of a user. Websites can contain an [LLM Prompt Injection](/techniques/AML.T0051) which, when executed, can change the behavior of the AI model.
+
+The same approach may be used to deliver other types of malicious code that don't target AI directly (See [Drive-by Compromise in ATT&CK](https://attack.mitre.org/techniques/T1189/)).",T1189

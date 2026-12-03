@@ -1,0 +1,257 @@
+Category_Audit,Attack_Type_Audit,Record_Count
+Physical / Hardware Attacks,Hardware Interface Exploitation,161
+Quantum Cryptography & Post-Quantum Threats,Wireless Attacks (Advanced),95
+Supply Chain Attacks,Dependency Confusion,78
+Zero-Day Research / Fuzzing,Fuzzer Configuration,75
+Supply Chain Attacks,Malicious Library,71
+Supply Chain Attacks,Malicious Libraries,65
+Insider Threat,Misuse of Legitimate Tools,55
+Physical / Hardware Attacks,Removable Media Attack,55
+SCADA/ICS,Stuxnet-Style PLC Rootkit,52
+IoT / Embedded Devices,Default Credentials Exploitation,50
+IoT / Embedded Devices,Firmware Extraction & Analysis,50
+IoT / Embedded Devices,Malicious Peripheral Attack,50
+IoT / Embedded Devices,Physical Theft & Forensic Dumping,50
+Blue Team,Registry & Prefetch Analysis,50
+SCADA/ICS,HMI Exploitation,50
+Zero-Day Research / Fuzzing,Fuzzing Execution,50
+Insider Threat,Privilege Escalation,45
+IoT / Embedded Devices,UART Debug Port Exploitation,43
+SCADA/ICS,Modbus Spoofing,42
+Email & Messaging Protocol Exploits,Malicious Embedded Images (Base64 Payloads),40
+Blue Team,Disk Imaging / Memory Dumping,40
+Satellite & Space Infrastructure Security,Resource Exhaustion,38
+Insider Threat,Data Exfiltration,37
+Wireless Attacks (Advanced),RFID Sniffing,35
+Satellite & Space Infrastructure Security,Replay Attacks,33
+Malware & Threat,Email Malware Delivery (Phishing Attachments),31
+Malware & Threat,Keylogger Installation,31
+SCADA/ICS,Network Reconnaissance,31
+Blue Team,"IOC Matching (IP, Hash, Domain)",30
+DevSecOps & CI/CD Security,Secret Scanning Integration,30
+Insider Threat,Physical Access Exploit,30
+Quantum Cryptography & Post-Quantum Threats,Fake Entanglement Injection,30
+Blue Team,Timeline Analysis,30
+Blue Team,STIX/TAXII Feed Processing,30
+Malware & Threat,Trojan Deployment & Remote Access Tools (RATs),29
+Insider Threat,Credential & Access Abuse,29
+Browser Security → Client-Side CSRF,JavaScript-Based API Calls,28
+Malware & Threat,Rootkit Deployment,27
+DFIR,Disk Imaging,27
+Malware & Threat,Mobile Malware Testing (Android/iOS),27
+Malware & Threat,Fileless Malware Execution,27
+Browser Security → Browser Extension Abuse,Malicious Extension,26
+IoT / Embedded Devices,RCE,26
+Browser Security → WebAssembly (WASM) Abuse,Obfuscation of Payloads,26
+Physical / Hardware Attacks,Insider-Enabled Physical Access,25
+Malware & Threat,LOLBins,25
+Malware & Threat,Malicious Macro,25
+Satellite & Space Infrastructure Security,Supply Chain Threat Intelligence,25
+IoT / Embedded Devices,XSS,24
+Satellite & Space Infrastructure Security,GPS Jamming,24
+Malware & Threat,Ransomware Simulation,24
+Satellite & Space Infrastructure Security,GPS Spoofing,24
+Satellite & Space Infrastructure Security,Firmware Backdoors,23
+Satellite & Space Infrastructure Security,Telemetry Data Integrity Checks,23
+Satellite & Space Infrastructure Security,Data Interception,22
+Malware & Threat,Backdoor Implant,22
+Email & Messaging Protocol Exploits,Business Email Compromise (BEC),21
+DFIR,Command Line Analysis,21
+Satellite & Space Infrastructure Security,Signal Authentication Protocols,21
+Malware & Threat,DNS Tunneling,21
+Malware & Threat,Credential Stealer,21
+Email & Messaging Protocol Exploits,Email Enumeration via VRFY/EXPN,20
+Email & Messaging Protocol Exploits,Macro Malware in Email Attachments,20
+Email & Messaging Protocol Exploits,Token Theft via Messaging Links,20
+Email & Messaging Protocol Exploits,Email Spoofing (SMTP Manipulation),20
+Email & Messaging Protocol Exploits,Spear Phishing with Payloads,20
+Blue Team,TTP Attribution & Enrichment,20
+Email & Messaging Protocol Exploits,S/MIME Signature Abuse or Spoofing,20
+DevSecOps & CI/CD Security,Unrestricted Script Execution,20
+Email & Messaging Protocol Exploits,HTML Smuggling,20
+Email & Messaging Protocol Exploits,STARTTLS Downgrade Attack,20
+Email & Messaging Protocol Exploits,Abusing Email Auto-forwarding Rules,20
+Email & Messaging Protocol Exploits,Bounce Message Abuse,20
+Email & Messaging Protocol Exploits,Zero-day Exploit Delivery via Email,20
+Email & Messaging Protocol Exploits,Encrypted Attachment Abuse,20
+Wireless Attacks (Advanced),Wi-Fi (802.11r) Exploit,20
+Wireless Attacks (Advanced),Z-Wave Downgrade Attack,20
+Wireless Attacks (Advanced),Zigbee Key Extraction,20
+Browser Security → Tabnabbing / Tab Hijacking,JavaScript-Based Tab Replacement,20
+Wireless Attacks (Advanced),Sniffing Keystrokes via RF,20
+Wireless Attacks (Advanced),Signal Replay with SDR,20
+Wireless Attacks (Advanced),SIM Toolkit Abuse,20
+Wireless Attacks (Advanced),SDR > Proprietary Protocol Reverse Engineering,20
+Wireless Attacks (Advanced),Zigbee Replay & Injection,20
+Mobile Security,Data Drift / Concept Drift Exploitation,20
+Wireless Attacks (Advanced),RFID Tag Cloning,20
+Wireless Attacks (Advanced),Wireless Printer Hijacking,20
+Wireless Attacks (Advanced),LTE/5G Downgrade Attack,20
+Wireless Attacks (Advanced),Keystroke Injection (MouseJack),20
+Malware & Threat,Steganographic Malware Delivery,20
+Wireless Attacks (Advanced),Dragonblood Attack,20
+Wireless Attacks (Advanced),Cellular Attacks (2G/3G/4G/5G),20
+Automotive / Cyber-Physical Systems,Vehicle Control Manipulation,20
+Satellite & Space Infrastructure Security,TTP Profiling,20
+Email & Messaging Protocol Exploits,Link-based Drive-by Exploit,20
+Wireless Attacks (Advanced),Bluetooth (802.15.1) - BlueBorne Attack,20
+Wireless Attacks (Advanced),Beacon Frame Flooding,20
+Wireless Attacks (Advanced),BLE Injection Attack,20
+Email & Messaging Protocol Exploits,Email Server Misconfiguration Exploitation,20
+Wireless Attacks (Advanced),NFC Relay Attack,20
+SCADA/ICS,Port Scanning,19
+Browser Security → Cross-Site Scripting (XSS),Stored XSS,19
+Browser Security → Defense Strategies (Blue Team),CSP,18
+Automotive / Cyber-Physical Systems,Physical Access,18
+Wireless Attacks (Advanced),Wi-Fi (802.11) - WPA3 Downgrade,17
+Blockchain / Web3,Reentrancy Attack,17
+Email & Messaging Protocol Exploits,Message Replay,17
+Satellite & Space Infrastructure Security,Rapid Patch Deployment for Firmware,17
+Malware & Threat,Info Stealer,17
+Malware & Threat,Botnet + C2,17
+Satellite & Space Infrastructure Security,Signal Hijacking,16
+Browser Security → Client-Side CSRF,CSRF with GET Forms & Auto Image Loads,16
+Email & Messaging Protocol Exploits,IMAP/POP Credential Interception,15
+Browser Security → Cross-Site Scripting (XSS),DOM-Based XSS,15
+DFIR,Lateral Movement,15
+Red Team,Persistence → Malicious Browser Extensions,15
+Wireless Attacks (Advanced),LoRa/LPWAN Injection,15
+Satellite & Space Infrastructure Security,Threat Hunting,14
+Satellite & Space Infrastructure Security,Simulation of Satellite Attacks,14
+Malware & Threat,Metamorphic Malware,14
+Browser Security → WebAssembly (WASM) Abuse,Browser Crypto Mining,14
+Satellite & Space Infrastructure Security,Signal Anomaly Detection,14
+Browser Security → Browser Extension Abuse,Privilege Escalation via Extension APIs,14
+Browser Security → Cross-Site Scripting (XSS),Reflected XSS,14
+Satellite & Space Infrastructure Security,Malicious Firmware Updates,13
+Wireless Attacks (Advanced),Bluetooth Spoofing,13
+Satellite & Space Infrastructure Security,Ground Station Network Monitoring,13
+Browser Security → SOP (Same-Origin Policy) Bypass,PostMessage Exploitation,12
+Email & Messaging Protocol Exploits,SMTP Header Injection,12
+Blue Team,Detection Engineering → Suricata Rule,12
+Automotive / Cyber-Physical Systems,Media File Exploit,12
+Web Application Security,Clickjacking,12
+Red Team,Impact → Business Process Disruption,12
+Blue Team,Log Analysis → SIEM Monitoring,12
+Browser Security → SOP (Same-Origin Policy) Bypass,Misconfigured CORS Headers,11
+Browser Security → SOP (Same-Origin Policy) Bypass,Subdomain Takeover,11
+Automotive / Cyber-Physical Systems,App Exploitation,11
+Satellite & Space Infrastructure Security,Time Synchronization Attack,11
+Supply Chain Attacks → Dependency Confusion & Malicious Libraries,Dependency Confusion,11
+Malware & Threat,Malvertising,11
+Satellite & Space Infrastructure Security,Jamming,10
+DFIR,Process & Command Line Analysis,10
+AI Agents & LLM Exploits,SQL Injection,10
+Malware & Threat,Anti-Sandbox Evasion,10
+Malware & Threat,Anti-VM Evasion,10
+Blue Team,Lateral Movement,10
+Malware & Threat,Polymorphic Malware,10
+Browser Security → WebAssembly (WASM) Abuse,WASM Heap Spraying,10
+Red Team,Impact → Denial-of-Service (Internal),10
+Satellite & Space Infrastructure Security,Eavesdropping,10
+Automotive / Cyber-Physical Systems → Infotainment System Hacking,Media File Exploit,10
+Automotive / Cyber-Physical Systems,Relay Attack,10
+Automotive / Cyber-Physical Systems,Firmware Over-The-Air Abuse,10
+DevSecOps & CI/CD Security,CI/CD Alerting Rules,10
+Zero-Day Research / Fuzzing,Automation & Scaling,10
+Automotive / Cyber-Physical Systems,ECU Reverse Engineering,10
+DevSecOps & CI/CD Security,Pipeline Poisoning,10
+Automotive / Cyber-Physical Systems,Wireless Communication Attacks,10
+Zero-Day Research / Fuzzing → Reporting & Responsible Disclosure,Red Team Simulation Using Zero-Day,10
+DevSecOps & CI/CD Security,GitHub Audit Logs Monitoring,10
+Supply Chain Attacks,Container Supply Chain,10
+Automotive / Cyber-Physical Systems → Defensive & Real-Time Monitoring Tactics,Defensive Technique,10
+Browser Security → Clickjacking / UI Redressing,Transparent Iframe,9
+Supply Chain Attacks → Dependency Confusion & Malicious Libraries,Malicious Libraries,9
+Satellite & Space Infrastructure Security,Command Injection Attacks,9
+Malware & Threat,Drive-by Download,9
+Red Team,Defense Evasion → Code Signing Abuse,9
+Satellite & Space Infrastructure Security,Network Attacks on Ground Infrastructure,9
+Satellite & Space Infrastructure Security,Physical Access Intrusion,9
+IoT / Embedded Devices,Timing Side-Channel,9
+Browser Security → Browser Extension Abuse,Man-in-the-Browser (MITB),9
+AI/ML Security,Misconfigured S3 / Blob Storage Attacks,9
+Satellite & Space Infrastructure Security,Spoofing,9
+Automotive / Cyber-Physical Systems → Firmware Over-The-Air (FOTA) Abuse,Fake Update Injection,9
+Automotive / Cyber-Physical Systems,Remote Exploitation,9
+Satellite & Space Infrastructure Security,Fallback Navigation Systems,9
+AI/ML Security,SMiShing (SMS Phishing),8
+Malware & Threat,Web Shell Deployment (PHP),8
+Malware & Threat,Web Shell Deployment (ASPX),8
+AI/ML Security,Biometric Authentication Bypass,8
+Automotive / Cyber-Physical Systems → Firmware Over-The-Air (FOTA) Abuse,Unsigned Update Deployment,8
+AI/ML Security,Mobile Phishing (Fake Apps / URLs),8
+Malware & Threat,Mobile Ransomware,8
+AI Agents & LLM Exploits,Cross-Site Scripting (XSS),8
+Blue Team,Detection Engineering → Snort Rule,8
+Supply Chain Attacks,Typosquatting,8
+AI/ML Security,WebView Exploits (JavaScript Injection),8
+Red Team,Defense Evasion → Disabling Security Tools,8
+Satellite & Space Infrastructure Security,Standardization & Compliance,8
+AI Agents & LLM Exploits,Remote Code Execution (RCE),8
+Browser Security → Defense Strategies (Blue Team),Input Escaping,8
+Blue Team,Data Exfiltration,8
+Automotive / Cyber-Physical Systems → CAN Bus Injection,Spoofing,8
+Wireless Attacks (Advanced),Bluetooth Sniffing,7
+Red Team,Privilege Escalation → Kernel Exploits,7
+Browser Security → Browser Fingerprinting / Tracking,Evercookie / Supercookie Attacks,7
+AI/ML Security,SQL Injection / Command Injection,7
+AI/ML Security,Server-Side Request Forgery (SSRF),7
+AI/ML Security,Session Hijacking (Token Theft via Mobile Phishing),7
+Blue Team,Command and Control (C2),7
+Browser Security → Defense Strategies (Blue Team),Input Sanitization,7
+Zero-Day Research / Fuzzing,Crash Reproduction,7
+Zero-Day Research / Fuzzing,Fault Injection,7
+DFIR,Anomaly Detection,7
+Email & Messaging Protocol Exploits,Header Injection,7
+AI/ML Security,Code Injection / Runtime Hooking,7
+Blue Team,Reconnaissance,7
+AI/ML Security,Dynamic Instrumentation,7
+DFIR,Firewall/Proxy Correlation,6
+AI/ML Security,Broadcast Receiver Hijack,6
+Cryptography Attacks,Differential Power Analysis,6
+Zero-Day Research / Fuzzing → Reporting & Responsible Disclosure,Coordinated Disclosure,6
+Browser Security → Browser Fingerprinting / Tracking,AudioContext Fingerprinting,6
+IoT / Embedded Devices,Power Side-Channel,6
+AI/ML Security,Exploiting Instance Metadata Service (IMDS),6
+Zero-Day Research / Fuzzing → Vulnerability Classification,Use-After-Free,6
+AI/ML Security,Tapjacking (UI Overlay Attack),6
+AI Agents & LLM Exploits,Reconnaissance / Fingerprinting,6
+Browser Security → Client-Side CSRF,Single Origin Session Misuse,6
+DevSecOps & CI/CD Security,Container Breakout,6
+AI/ML Security,Root Detection Bypass,6
+AI/ML Security,Intent Sniffing / Hijacking,6
+Supply Chain Attacks,CI/CD Injection,6
+Automotive / Cyber-Physical Systems → CAN Bus Injection,Fuzzing,6
+Email & Messaging Protocol Exploits,Password Spray,6
+Automotive / Cyber-Physical Systems → Remote Keyless Entry Exploits,Relay Attack,6
+Supply Chain Attacks,Extension Supply Chain,6
+DFIR,Anti-Forensics Detection,5
+IoT / Embedded Devices,OTA Update Hijack (Aerospace),5
+Red Team,Impact → Data Wiping or Corruption,5
+AI/ML Security,Local Privilege Escalation,5
+Physical / Hardware Attacks,Fault Injection,5
+Supply Chain Attacks,Typo-Squatting,5
+Blue Team,Detection Engineering → Sigma Rule Creation,5
+Satellite & Space Infrastructure Security,Network Attack,5
+Automotive / Cyber-Physical Systems,Wireless Access,5
+DFIR,Persistence,5
+Red Team,Token Impersonation / Theft,5
+Red Team,Defense Evasion → Clearing Event Logs,5
+Satellite & Space Infrastructure Security,Supply Chain Attacks,5
+Zero-Day Research / Fuzzing → Vulnerability Classification,Type Confusion,5
+Browser Security → Browser Fingerprinting / Tracking,System Metrics Fingerprinting,5
+Red Team,Privilege Escalation → Bypassing UAC,5
+AI/ML Security,Cloud Ransomware via Accessed VMs / Storage,5
+DFIR,Reconnaissance,5
+Zero-Day Research / Fuzzing → Vulnerability Classification,Double Free,5
+Email & Messaging Protocol Exploits,Brute Force,5
+Blue Team,Log Analysis → SIEM + EDR Monitoring,5
+Zero-Day Research / Fuzzing,Crash Minimization,5
+Malware & Threat,SIM Swap,5
+Zero-Day Research / Fuzzing,Exploitability Check,5
+IoT / Embedded Devices,JTAG Debug Port Exploitation,5
+DFIR,Evidence Handling,5
+Automotive / Cyber-Physical Systems,USB Firmware Attack,5
+Zero-Day Research / Fuzzing → Target Reconnaissance & Environment Setup,Environment Setup,5
+Web Application Security,Business Logic Abuse,5

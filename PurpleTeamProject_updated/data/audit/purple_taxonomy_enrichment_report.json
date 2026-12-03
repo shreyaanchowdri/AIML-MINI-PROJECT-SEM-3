@@ -1,0 +1,22 @@
+{
+    "source": "data/processed/purple_events.csv",
+    "output": "data/processed/purple_events_taxonomy_enriched.csv",
+    "records": 10000,
+    "original_category_preserved": true,
+    "new_field": "validated_attack_tactic",
+    "mapping": {
+        "T1021": "Lateral Movement",
+        "T1059": "Execution",
+        "T1071": "Command and Control",
+        "T1133": "Persistence",
+        "T1190": "Initial Access",
+        "T1486": "Impact",
+        "T1566": "Initial Access"
+    },
+    "validation_distribution": {
+        "ORIGINAL_CATEGORY_MATCH": 8579,
+        "NORMALIZED_TACTIC_ADDED": 1421
+    },
+    "unmapped_techniques": 0,
+    "source_data_modified": false
+}

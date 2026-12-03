@@ -1,0 +1,15 @@
+{
+  "training_records": 3131,
+  "testing_records": 769,
+  "training_attack_types": 243,
+  "testing_attack_types": 58,
+  "excluded_small_classes": [
+    "INCIDENT_RESPONSE_AND_CONTAINMENT",
+    "THREAT_INTELLIGENCE_AND_INVESTIGATION"
+  ],
+  "conflicting_texts_removed": 0,
+  "best_model_by_macro_f1": "logistic_regression",
+  "best_macro_f1": 0.40471254056301503,
+  "human_approval": "PENDING",
+  "model_status": "PROVISIONAL_EXPERIMENTAL"
+}

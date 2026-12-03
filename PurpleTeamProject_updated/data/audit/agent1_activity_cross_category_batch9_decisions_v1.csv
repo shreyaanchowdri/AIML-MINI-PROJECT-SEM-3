@@ -1,0 +1,31 @@
+Attack_Type,Proposed_Activity_Class,Decision_Type,Human_Approval,Training_Eligibility,Review_Basis
+CPU Cache Side-Channel,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe exploiting cache timing or access patterns to infer sensitive information.
+Clickjacking / UI Redressing,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe deceptive interface manipulation to induce unauthorized user actions.
+Cloud API Abuse,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe exploiting insecure APIs or companion applications to gain unauthorized control.
+Cloud Storage Exposure,SUPPORTING_OR_UNDETERMINED_ACTIVITY,CONTEXT_VALIDATION_REQUIRED,PENDING,NOT_APPROVED,Scenarios describe public or writable storage configuration weaknesses; actor activity is not consistently established.
+Code Execution,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe malicious code execution or exploit execution.
+Code Injection via eval(),OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe executing attacker-controlled code through unsafe evaluation.
+Config File Exploit,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,"Both scenarios describe exploiting unsafe configuration processing, including injection and XXE."
+Config Override,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe unauthorized configuration modification through API reflection or container mounts.
+Control Flow Hijack,PENDING_CONTEXT_VALIDATION,MIXED_REQUIRES_DECOMPOSITION,PENDING,NOT_APPROVED,One scenario describes researcher-led crash-path analysis; the other describes active exploitation through a CFG bypass.
+Covert Exfiltration,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe covertly transmitting data outside the intended security boundary.
+Credential Dumping,PENDING_CONTEXT_VALIDATION,MIXED_REQUIRES_DECOMPOSITION,PENDING,NOT_APPROVED,One scenario simulates credential theft to assess detection; the other describes forensic discovery of credential material and attacker activity.
+Credential Harvesting,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe deceptive credential collection through phishing or rogue authentication infrastructure.
+Credential Leakage,SUPPORTING_OR_UNDETERMINED_ACTIVITY,CONTEXT_VALIDATION_REQUIRED,PENDING,NOT_APPROVED,Scenarios describe credentials exposed in logs or public repositories; the exposure condition does not establish one specific actor activity.
+Credential Phishing,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe phishing users to obtain credentials.
+Credential Stuffing,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe automated reuse of breached credentials against authentication endpoints.
+DLL Execution via Rundll32,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe executing malicious DLL payloads through a trusted Windows utility.
+DLL Injection,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe malicious DLL loading or hijacking for unauthorized execution and persistence.
+DNS Hijacking,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe unauthorized DNS resolution manipulation or redirection.
+Data Exfiltration via DNS,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe covertly transmitting sensitive information through DNS queries.
+Data Integrity Attack,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe malicious alteration or falsification of data affecting system decisions.
+Data Leakage,PENDING_CONTEXT_VALIDATION,MIXED_REQUIRES_DECOMPOSITION,PENDING,NOT_APPROVED,One scenario describes insider data exfiltration; the other describes defensive detection of abnormal sharing.
+Data Obfuscation,PENDING_CONTEXT_VALIDATION,MIXED_REQUIRES_DECOMPOSITION,PENDING,NOT_APPROVED,One scenario describes insider concealment; the other describes detection of encryption used to conceal exfiltrated data.
+Defensive Monitoring,DEFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe monitoring vehicle network traffic to identify malicious or anomalous CAN activity.
+Device Enumeration,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe discovering devices or network assets; authorization context remains a separate dimension.
+DoS,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe exhausting communication resources to deny legitimate service.
+Dynamic Data Exchange Exploit,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe abusing Excel DDE functionality to execute unauthorized commands.
+EEPROM Extraction,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios explicitly describe extracting secrets or configuration from EEPROM through attacker access.
+Electromagnetic Side-Channel,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe inferring sensitive computation information from electromagnetic emissions.
+Encoded Payload Execution,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe hiding or encoding malicious instructions or payloads before execution.
+Fake Credential Prompt,OFFENSIVE_SECURITY,PROVISIONAL_SINGLE_ACTIVITY,PENDING,NOT_APPROVED,Both scenarios describe deceptive prompts designed to collect user credentials.
